@@ -39,15 +39,16 @@ iframe{display:block;width:100%;height:100%;border:0;background:#fff}
 .window>b{border-bottom:2px solid var(--ink);padding:.35em 1em;font-size:16px;font-weight:600}
 @media(max-width:800px){.make,.area{grid-template-columns:minmax(0,1fr)}.make .window{height:300px}.area li>*{grid-template-columns:62px 1fr auto;padding:10px 6px;font-size:17px}.area a{font-size:19px;padding-inline:10px}}
 
-/* 녹화용 자막 자리: 화면 아래 14%를 비운다. 전체 화면에서는 메뉴도 숨기고, 마우스를 아래로 내리면 나타난다 */
+/* 녹화용: 메뉴는 위에 두고 화면 아래 14%는 자막 자리로 비운다. 전체 화면에서는 메뉴를 숨기고, 마우스를 맨 위로 올리면 나타난다 */
 :root{--caption:14vh}
 @media(min-width:901px){
-.deck .bar{height:var(--caption);align-content:end;align-items:end;border-top:0}
+.deck body{padding-bottom:var(--caption)}
+.deck .bar{border-bottom-color:transparent}
+.deck body:has(.full.on){background:var(--green)}
 .deck body:has(.full.on) .bar{background:var(--green);color:#fff}
 .deck body:has(.full.on) .bar :is(a,button):hover{background:#0b472f}
 .deck body:has(.full.on) .bar [aria-current]{background:#fff;color:var(--green)}
-}
-@media(min-width:901px){
+.scene .fill{height:auto;margin-bottom:3.4rem}
 .record.deck .bar>*{opacity:0}
 .record.deck .bar:hover>*,.record.deck .bar:has(:focus-visible)>*{opacity:1}
 .record .home{padding-bottom:var(--caption)}
@@ -56,14 +57,14 @@ iframe{display:block;width:100%;height:100%;border:0;background:#fff}
 
 /* 강의 화면: 16:9 화면에 맞춰 전체가 같은 비율로 커진다 */
 html.deck{font-size:min(calc(100vw/80),calc(100vh/45))}
-.deck body{height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden;font-size:1.3rem}
+.deck body{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden;font-size:1.3rem}
 .deck main{overflow:auto;min-height:0}
-.scene{display:none;height:100%;width:100%;max-width:80rem;margin:auto;padding:2rem 4.5rem .4rem;grid-template-rows:auto minmax(0,1fr);gap:1.4rem}
+.scene{display:none;height:100%;width:100%;max-width:80rem;margin:auto;padding:.8rem 4.5rem .4rem;grid-template-rows:auto minmax(0,1fr);gap:1.4rem}
 .scene.on{display:grid}
 .scene h2{font-size:2.7rem;line-height:1.25;letter-spacing:-.02em}
 .scene .window>b{font-size:1.05rem}
 .scene .body{align-self:center}
-.scene .fill{align-self:stretch;height:100%}
+.scene .fill{align-self:stretch}
 [data-step]:not(.on):not(.pick){visibility:hidden}
 [data-step].on:not(.pick){animation:show .3s}
 @keyframes show{from{opacity:0}}
@@ -103,7 +104,7 @@ code,.code{font-family:Consolas,"D2Coding",ui-monospace,monospace}
 .result{border:2px solid var(--ink);border-radius:.7rem;overflow:hidden}
 
 table{width:100%;border-collapse:collapse;font-size:1.55rem}
-th,td{text-align:left;padding:.75rem 1rem;border-bottom:1px solid var(--line);font-weight:400}
+th,td{text-align:left;padding:.62rem 1rem;border-bottom:1px solid var(--line);font-weight:400}
 thead th{font-weight:700;border-bottom:3px solid var(--ink)}
 .who td{width:20%;text-align:center;font-weight:700}.who thead th:not(:first-child){text-align:center}
 .who td span{display:block;border-radius:.5rem;padding:.15rem}
@@ -129,12 +130,12 @@ table.body{font-size:1.75rem}
 .chat .window>div{height:100%}
 .chat>div:first-child{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:1rem;height:100%}
 .chat{grid-template-rows:minmax(0,1fr)}
-.log{overflow:auto;min-height:0;display:grid;gap:1rem;align-content:start}
-.turn{display:none;gap:.7rem}.turn.on{display:grid}
-.me,.bot{border-radius:1rem;padding:.8rem 1.2rem;font-size:1.35rem;max-width:88%}
+.log{overflow:auto;min-height:0;display:grid;gap:.6rem;align-content:start}
+.turn{display:none;gap:.6rem}.turn.on{display:grid}
+.me,.bot{border-radius:1rem;padding:.5rem 1.1rem;font-size:1.3rem;line-height:1.4;max-width:92%}
 .me{justify-self:end;background:var(--green);color:#fff}
 .bot{background:var(--bluewash);color:#152a94}
-.compose{border:2px solid var(--ink);border-radius:1rem;padding:.8rem .8rem .8rem 1.2rem;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;min-height:6.6rem}
+.compose{border:2px solid var(--ink);border-radius:1rem;padding:.6rem .8rem .6rem 1.2rem;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;min-height:6.3rem;line-height:1.4}
 .note{font-size:1.1rem;color:var(--soft)}
 
 .steps{counter-reset:s;display:grid;gap:1rem}
@@ -142,7 +143,7 @@ table.body{font-size:1.75rem}
 .steps li:before{content:counter(s);font-size:2.2rem;font-weight:700;color:var(--green)}
 .copy{display:grid;gap:1rem;justify-items:start}
 
-.letter{font-family:var(--hand);font-weight:700;font-size:2.2rem;line-height:2;border:2px solid var(--grid);border-radius:1rem;background:#fff;padding:1.6rem 2.2rem}
+.letter{font-family:var(--hand);font-weight:700;font-size:2.2rem;line-height:1.8;border:2px solid var(--grid);border-radius:1rem;background:#fff;padding:1.2rem 2.2rem}
 .letter .pick{font:inherit;padding:0 .25em;border-radius:.3rem}
 .letter .pick:hover{background:var(--wash)}
 .letter .pick.on{background:var(--redwash);color:var(--red);text-decoration:line-through;text-decoration-thickness:.18rem}
@@ -165,7 +166,7 @@ table.body{font-size:1.75rem}
 .sum li:first-child{border-top:3px solid var(--green)}
 .sum mark{background:linear-gradient(transparent 62%,#bfe3cd 62%);color:inherit}
 
-.bar{display:flex;align-items:center;gap:.4rem;border-top:1px solid var(--line);padding:.35rem 1rem;font-size:1rem;background:#fff}
+.bar{display:flex;align-items:center;gap:.4rem;border-bottom:1px solid var(--line);padding:.35rem 1rem;font-size:1rem;background:#fff}
 .bar a,.bar button{padding:.35rem .8rem;border-radius:.4rem;text-decoration:none;white-space:nowrap}
 .bar a:hover,.bar button:hover{background:var(--wash)}
 .bar nav{display:flex;margin:0 auto 0 1rem}
