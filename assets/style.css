@@ -39,11 +39,26 @@ iframe{display:block;width:100%;height:100%;border:0;background:#fff}
 .window>b{border-bottom:2px solid var(--ink);padding:.35em 1em;font-size:16px;font-weight:600}
 @media(max-width:800px){.make,.area{grid-template-columns:minmax(0,1fr)}.make .window{height:300px}.area li>*{grid-template-columns:62px 1fr auto;padding:10px 6px;font-size:17px}.area a{font-size:19px;padding-inline:10px}}
 
+/* 녹화용 자막 자리: 화면 아래 14%를 비운다. 전체 화면에서는 메뉴도 숨기고, 마우스를 아래로 내리면 나타난다 */
+:root{--caption:14vh}
+@media(min-width:901px){
+.deck .bar{height:var(--caption);align-content:end;align-items:end;border-top:0}
+.deck body:has(.full.on) .bar{background:var(--green);color:#fff}
+.deck body:has(.full.on) .bar :is(a,button):hover{background:#0b472f}
+.deck body:has(.full.on) .bar [aria-current]{background:#fff;color:var(--green)}
+}
+@media(min-width:901px){
+.record.deck .bar>*{opacity:0}
+.record.deck .bar:hover>*,.record.deck .bar:has(:focus-visible)>*{opacity:1}
+.record .home{padding-bottom:var(--caption)}
+.record .home:after{content:"";position:fixed;inset:auto 0 0;height:var(--caption);background:#fff}
+}
+
 /* 강의 화면: 16:9 화면에 맞춰 전체가 같은 비율로 커진다 */
 html.deck{font-size:min(calc(100vw/80),calc(100vh/45))}
 .deck body{height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden;font-size:1.3rem}
 .deck main{overflow:auto;min-height:0}
-.scene{display:none;height:100%;width:100%;max-width:80rem;margin:auto;padding:2.8rem 4.5rem 2.2rem;grid-template-rows:auto minmax(0,1fr);gap:2rem}
+.scene{display:none;height:100%;width:100%;max-width:80rem;margin:auto;padding:2rem 4.5rem .4rem;grid-template-rows:auto minmax(0,1fr);gap:1.4rem}
 .scene.on{display:grid}
 .scene h2{font-size:2.7rem;line-height:1.25;letter-spacing:-.02em}
 .scene .window>b{font-size:1.05rem}
@@ -155,7 +170,7 @@ table.body{font-size:1.75rem}
 .bar a:hover,.bar button:hover{background:var(--wash)}
 .bar nav{display:flex;margin:0 auto 0 1rem}
 .bar nav [aria-current]{background:var(--green);color:#fff;font-weight:700}
-.bar output{min-width:4.2rem;text-align:center;font-variant-numeric:tabular-nums}
+.bar output{padding:.35rem 0;min-width:4.2rem;text-align:center;font-variant-numeric:tabular-nums}
 
 @media(max-width:900px){
 html.deck{font-size:16px}
