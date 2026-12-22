@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>번호 뽑기 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700\&family=IBM+Plex+Sans+KR:wght@400;500;600;700\&display=swap">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="center">
+<h1>번호 뽑기</h1>
+<p id="number" class="num" role="status">?</p>
+<div style="display:flex;gap:.7rem"><button class="main" id="go">뽑기</button><button id="reset">처음부터 다시</button></div>
+<p>지금까지 뽑힌 번호</p>
+<p id="history" style="min-height:4.4rem;font-weight:700;font-size:1.2rem">아직 없습니다</p>
+<script>
+const get = id => document.getElementById(id);
+let rest, picked;
+function reset() {
+  rest = Array.from({ length: 25 }, (_, i) => i + 1);
+  picked = [];
+  get('number').textContent = '?';
+  get('history').textContent = '아직 없습니다';
+  get('go').disabled = false;
+}
+get('go').onclick = () => {
+  const [n] = rest.splice(Math.floor(Math.random() * rest.length), 1);
+  picked.push(n);
+  get('number').textContent = n;
+  get('history').textContent = picked.join(', ');
+  get('go').disabled = !rest.length;
+};
+get('reset').onclick = reset;
+reset();
+</script>
+<script src="keys.js"></script>
+</body>
+</html>

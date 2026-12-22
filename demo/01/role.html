@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>역할 조회</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700\&family=IBM+Plex+Sans+KR:wght@400;500;600;700\&display=swap">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<h1>우리 반 역할 찾기</h1>
+<form id="form" style="display:grid;grid-template-columns:1fr auto;gap:.6rem">
+  <input id="number" inputmode="numeric" placeholder="번호 (1-8)" aria-label="번호" autocomplete="off">
+  <button class="main">찾기</button>
+</form>
+<div id="result" role="status" style="min-height:7.5rem;display:grid;align-content:center;background:#eef6f1;border-radius:.7rem;padding:1rem 1.3rem">번호를 넣고 찾기를 누르세요.</div>
+<script>
+const roles = ['칠판 정리', '창문 여닫기', '분리배출', '준비물 나누기', '체육 도구 정리', '우유 당번', '화분 돌보기', '전등 끄기'];
+document.getElementById('form').onsubmit = e => {
+  e.preventDefault();
+  const n = Number(document.getElementById('number').value);
+  const role = roles[n - 1];
+  document.getElementById('result').innerHTML = role
+    ? `<span>학생0${n}</span><b style="font-size:2.3rem">${role}</b>`
+    : '<b class="no">없는 번호입니다. 1부터 8까지 넣어 주세요.</b>';
+};
+</script>
+<script src="keys.js"></script>
+</body>
+</html>

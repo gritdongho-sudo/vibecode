@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>맞춤법 퀴즈</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700\&family=IBM+Plex+Sans+KR:wght@400;500;600;700\&display=swap">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<p id="count"></p>
+<h1 id="question"></h1>
+<div id="options" style="display:grid;grid-template-columns:1fr 1fr;gap:.8rem"></div>
+<p id="answer" role="status" style="min-height:1.5em"></p>
+<button class="main" id="go">다음 문제</button>
+<script>
+const quiz = [
+  ['"오늘이 몇 월 ( )이지?"', ['며칠', '몇일'], 0],
+  ['"친구를 ( ) 만났다."', ['오랫만에', '오랜만에'], 1],
+  ['"밥을 먹고 ( )를 했다."', ['설거지', '설겆이'], 0]
+];
+let index = 0, score = 0;
+const get = id => document.getElementById(id);
+function draw() {
+  if (index === quiz.length) {
+    get('count').textContent = '퀴즈 끝';
+    get('question').textContent = `${quiz.length}문제 가운데 ${score}문제를 맞혔습니다.`;
+    get('options').replaceChildren();
+    get('answer').textContent = '';
+    get('go').textContent = '처음부터 다시';
+    get('go').disabled = false;
+    return;
+  }
+  const [question, options, correct] = quiz[index];
+  get('count').textContent = `${index + 1} / ${quiz.length}`;
+  get('question').textContent = question;
+  get('answer').textContent = '';
+  get('go').textContent = index === quiz.length - 1 ? '결과 보기' : '다음 문제';
+  get('go').disabled = true;
+  get('go').style.opacity = .35;
+  get('options').replaceChildren(...options.map((text, i) => {
+    const button = document.createElement('button');
+    button.textContent = text;
+    button.onclick = () => {
+      const right = i === correct;
+      if (right) score++;
+      get('answer').textContent = right ? '맞았습니다.' : `아쉬워요. 바른 표기는 '${options[correct]}'입니다.`;
+      get('answer').className = right ? 'ok' : 'no';
+      get('options').querySelectorAll('button').forEach(b => b.disabled = true);
+      get('go').disabled = false;
+      get('go').style.opacity = 1;
+    };
+    return button;
+  }));
+}
+get('go').onclick = () => {
+  if (index === quiz.length) index = score = 0; else index++;
+  draw();
+};
+draw();
+</script>
+<script src="keys.js"></script>
+</body>
+</html>

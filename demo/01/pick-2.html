@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>번호 뽑기 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700\&family=IBM+Plex+Sans+KR:wght@400;500;600;700\&display=swap">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="center">
+<h1>번호 뽑기</h1>
+<p id="number" class="num" role="status">?</p>
+<button class="main" id="go">뽑기</button>
+<script>
+let rest = Array.from({ length: 25 }, (_, i) => i + 1);
+document.getElementById('go').onclick = e => {
+  const [picked] = rest.splice(Math.floor(Math.random() * rest.length), 1);
+  document.getElementById('number').textContent = picked;
+  if (!rest.length) { e.target.disabled = true; e.target.textContent = '모두 뽑았습니다'; }
+};
+</script>
+<script src="keys.js"></script>
+</body>
+</html>

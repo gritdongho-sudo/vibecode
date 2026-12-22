@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>번호 뽑기 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700\&family=IBM+Plex+Sans+KR:wght@400;500;600;700\&display=swap">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="center">
+<h1>번호 뽑기</h1>
+<p id="number" role="status" style="font-size:2rem;min-height:3rem">?</p>
+<button class="main" id="go">뽑기</button>
+<script>
+document.getElementById('go').onclick = () => {
+  document.getElementById('number').textContent = Math.floor(Math.random() * 25) + 1;
+};
+</script>
+<script src="keys.js"></script>
+</body>
+</html>

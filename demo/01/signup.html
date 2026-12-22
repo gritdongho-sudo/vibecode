@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>행사 신청</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700\&family=IBM+Plex+Sans+KR:wght@400;500;600;700\&display=swap">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<h1>학교 행사 신청</h1>
+<div id="events" style="display:grid;gap:.6rem"></div>
+<form id="form" style="display:grid;grid-template-columns:1fr auto;gap:.6rem">
+  <select id="who" aria-label="이름"></select>
+  <button class="main">신청하기</button>
+</form>
+<p id="message" role="status" style="min-height:1.5em"></p>
+<script>
+const events = [['책갈피 만들기', 2], ['과학 체험', 1], ['보드게임', 3]];
+const joined = {};
+let choice = 0;
+const get = id => document.getElementById(id);
+get('who').innerHTML = [1, 2, 3, 4, 5, 6].map(n => `<option>학생0${n}</option>`).join('');
+const left = i => events[i][1] - Object.values(joined).filter(x => x === i).length;
+function draw() {
+  get('events').replaceChildren(...events.map(([name], i) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.style.cssText = 'display:flex;justify-content:space-between' + (i === choice ? ';background:#0f5a3c;border-color:#0f5a3c;color:#fff' : '');
+    button.setAttribute('aria-pressed', i === choice);
+    button.innerHTML = `<b>${name}</b><span>${left(i) ? `남은 자리 ${left(i)}` : '마감'}</span>`;
+    button.onclick = () => { choice = i; draw(); };
+    return button;
+  }));
+}
+get('form').onsubmit = e => {
+  e.preventDefault();
+  const who = get('who').value;
+  let text, ok = false;
+  if (who in joined) text = `${who}: 이미 '${events[joined[who]][0]}'에 신청했습니다.`;
+  else if (!left(choice)) text = `'${events[choice][0]}' 신청은 마감되었습니다. 다른 행사를 골라 주세요.`;
+  else { joined[who] = choice; ok = true; text = `${who}, '${events[choice][0]}' 신청 완료`; }
+  get('message').textContent = text;
+  get('message').className = ok ? 'ok' : 'no';
+  draw();
+};
+draw();
+</script>
+<script src="keys.js"></script>
+</body>
+</html>
