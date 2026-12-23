@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배드민턴 규칙 퀴즈</title>
+<style>
+* { box-sizing: border-box; }
+html { font-size: clamp(14px, min(3vw, 4.3vh), 32px); }
+body { margin: 0; min-height: 100vh; padding: .8rem 1.4rem; display: flex; flex-direction: column; justify-content: center; gap: .6rem; font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; line-height: 1.45; word-break: keep-all; color: #17211c; }
+h1 { margin: 0; font-size: 1.1rem; color: #0f5a3c; }
+p { margin: 0; }
+#stage { display: flex; gap: .4rem; margin-bottom: .2rem; }
+#stage span { flex: 1; height: .5rem; background: #cfdcd4; }
+#stage .done { background: #0f5a3c; }
+#situation { font-size: 1.35rem; font-weight: 700; }
+#options { display: grid; gap: .4rem; }
+button { padding: .4rem 1rem; border: 2px solid #17211c; border-radius: .5rem; background: white; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+button.right { background: #0f5a3c; border-color: #0f5a3c; color: white; }
+button.wrong { background: #fff0f0; border-color: #cf1f2e; color: #cf1f2e; }
+button:disabled { cursor: default; }
+#next { background: #17211c; color: white; font-weight: 700; text-align: center; }
+#next:disabled { visibility: hidden; }
+#reason { min-height: 1.45em; }
+</style>
+</head>
+<body>
+<h1>배드민턴 규칙 퀴즈</h1>
+<div id="stage"></div>
+<p id="situation"></p>
+<div id="options"></div>
+<p id="reason" role="status"></p>
+<button id="next">다음 스테이지</button>
+
+<script>
+const stages = [
+  { situation: '상대가 친 셔틀콕이 우리 코트의 라인 위에 떨어졌다. 어떻게 판정할까?', options: ['인', '아웃', '다시 하기'], answer: 0, reason: '라인에 닿은 셔틀콕은 인이다.' },
+  { situation: '단식 경기에서 내 점수는 4점이고 내가 서브할 차례다. 어디에서 서브할까?', options: ['왼쪽 서비스 코트', '오른쪽 서비스 코트', '아무 곳이나'], answer: 1, reason: '점수가 0점이거나 짝수이면 오른쪽에서 서브한다.' },
+  { situation: '오른쪽 서비스 코트에서 서브를 넣는다. 어디로 보내야 할까?', options: ['바로 앞쪽 서비스 코트', '상대 코트 어디든', '대각선 방향 서비스 코트'], answer: 2, reason: '서브는 대각선 방향의 서비스 코트로 넣는다.' },
+  { situation: '랠리를 하던 중 내 라켓이 네트에 닿았다. 어떻게 될까?', options: ['상대가 1점을 얻는다', '그대로 계속한다', '다시 서브한다'], answer: 0, reason: '경기 중 라켓이나 몸이 네트에 닿으면 반칙이다.' },
+  { situation: '랠리 중 내가 친 셔틀콕이 네트 위를 스치고 상대 코트 안에 떨어졌다. 어떻게 될까?', options: ['반칙이다', '내가 1점을 얻는다', '다시 서브한다'], answer: 1, reason: '네트를 스쳐도 상대 코트 안에 떨어지면 득점이다.' }
+];
+const get = id => document.getElementById(id);
+let now = 0, score = 0;
+
+function draw() {
+  get('stage').innerHTML = stages.map((s, i) => `<span class="${i < now ? 'done' : ''}"></span>`).join('');
+  get('options').innerHTML = '';
+  get('reason').textContent = '';
+  if (now === stages.length) {
+    get('situation').textContent = `${stages.length}문제 가운데 ${score}문제를 맞혔습니다.`;
+    get('next').textContent = '처음부터 다시';
+    get('next').disabled = false;
+    return;
+  }
+  get('situation').textContent = `${now + 1}. ${stages[now].situation}`;
+  get('next').textContent = now === stages.length - 1 ? '결과 보기' : '다음 스테이지';
+  get('next').disabled = true;
+  stages[now].options.forEach((text, i) => {
+    const button = document.createElement('button');
+    button.textContent = text;
+    button.onclick = () => choose(i);
+    get('options').append(button);
+  });
+}
+
+function choose(i) {
+  const { answer, reason } = stages[now];
+  if (i === answer) score++;
+  [...get('options').children].forEach((button, n) => {
+    button.disabled = true;
+    if (n === answer) button.className = 'right';
+    else if (n === i) button.className = 'wrong';
+  });
+  get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요. ') + reason;
+  get('next').disabled = false;
+}
+
+get('next').onclick = () => {
+  if (now === stages.length) now = score = 0;
+  else now++;
+  draw();
+};
+draw();
+
+// 강의 화면 안에서 열렸을 때 방향키로 강의를 넘기기 위한 부분
+addEventListener('keydown', e => {
+  if (parent !== window && ['ArrowRight', 'ArrowLeft', 'PageUp', 'PageDown'].includes(e.key)) parent.postMessage({ lessonKey: e.key }, '*');
+});
+</script>
+</body>
+</html>

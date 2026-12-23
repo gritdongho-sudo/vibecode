@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko" class="deck">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2차시 웹페이지 파일은 무엇일까?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="bar">
+  <a href="../index.html">차시 목록</a>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="2-1">2-1 파일과 인터넷 창</button><button data-part="2-2">2-2 퀴즈 요청서</button><button data-part="2-3">2-3 저장하고 열기</button><button data-part="end">정리하기</button></nav>
+  <button id="prev">이전</button><output></output><button id="next">다음</button>
+  <button id="full">전체 화면</button>
+</header>
+<main>
+
+<section class="scene full" data-part="start">
+  <p>바이브 코딩으로 나만의 웹앱 만들기, 2차시</p>
+  <h1 class="genko">웹페이지 파일은|무엇일까?</h1>
+</section>
+
+<section class="scene" data-part="start">
+  <h2>학습목표</h2>
+  <ol class="goals body">
+    <li><b>1</b>웹페이지 파일과 인터넷 창(브라우저)의 관계를 말할 수 있다.</li>
+    <li><b>2</b>AI에게 퀴즈 앱을 만들 때 필요한 조건을 정리해 요청할 수 있다.</li>
+    <li><b>3</b>웹페이지 파일을 저장하고 내 컴퓨터에서 열어 볼 수 있다.</li>
+  </ol>
+</section>
+
+<section class="scene" data-part="start">
+  <h2>학습내용</h2>
+  <ol class="goals wide body">
+    <li><b>2-1</b><span>웹페이지 파일(html)과 인터넷 창<small>한글 파일과 견주어 보기, HTML, CSS, JS가 하는 일</small></span></li>
+    <li><b>2-2</b><span>퀴즈 요청서 쓰기<small>대상, 문항 수, 정답 처리, 화면 구성 정하기</small></span></li>
+    <li><b>2-3</b><span>파일로 저장하고 열어 보기<small>메모장으로 저장하기, Gemini에서 내보내기, 더블클릭으로 열기</small></span></li>
+  </ol>
+</section>
+
+<section class="scene full" data-part="2-1">
+  <p>2-1</p>
+  <h2 class="genko">웹페이지 파일(html)과|인터넷 창</h2>
+</section>
+
+<section class="scene" data-part="2-1">
+  <h2>지금 보는 웹앱은 어떻게 만들어진 것일까요?</h2>
+  <div class="stack body">
+    <div class="kinds">
+      <figure><svg viewBox="0 0 90 100" aria-hidden="true"><path d="M8 3h50l24 24v70H8z" fill="#fff" stroke="#17211c" stroke-width="4"/><path d="M58 3v24h24" fill="none" stroke="#17211c" stroke-width="4"/><path d="M0 48h90v28H0z" fill="#516058"/><text x="45" y="69" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" font-family="sans-serif">.hwpx</text></svg><b>한글 문서 파일</b><p>한글 프로그램에서 열린다</p></figure>
+      <figure data-step><svg viewBox="0 0 90 100" aria-hidden="true"><path d="M8 3h50l24 24v70H8z" fill="#fff" stroke="#17211c" stroke-width="4"/><path d="M58 3v24h24" fill="none" stroke="#17211c" stroke-width="4"/><path d="M0 48h90v28H0z" fill="#516058"/><text x="45" y="69" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" font-family="sans-serif">.pptx</text></svg><b>발표 자료 파일</b><p>파워포인트에서 열린다</p></figure>
+      <figure class="key" data-step><svg viewBox="0 0 90 100" aria-hidden="true"><path d="M8 3h50l24 24v70H8z" fill="#fff" stroke="#17211c" stroke-width="4"/><path d="M58 3v24h24" fill="none" stroke="#17211c" stroke-width="4"/><path d="M0 48h90v28H0z" fill="#0f5a3c"/><text x="45" y="69" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" font-family="sans-serif">.html</text></svg><b>웹페이지 파일</b><p>인터넷 창(브라우저)에서 열린다</p></figure>
+    </div>
+    <p class="define" data-step>우리가 보는 웹앱 화면도 <b>.html 파일</b>을 인터넷 창이 열어서 보여 주는 것이다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="2-1">
+  <h2>HTML 파일 하나에 내용, 디자인, 기능이 담깁니다</h2>
+  <div class="filebox body">
+    <b>퀴즈.html</b>
+    <ul>
+      <li><b>HTML</b><span>제목, 글, 버튼 같은 내용과 구조를 적는다<small>HyperText Markup Language</small></span></li>
+      <li data-step><b>CSS</b><span>색, 글꼴, 배치 같은 디자인을 꾸민다<small>Cascading Style Sheets</small></span></li>
+      <li data-step><b>JS</b><span>누르면 반응하고 화면이 바뀌는 기능을 만든다<small>JavaScript, 자바스크립트</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="scene" data-part="2-1">
+  <h2>사람에 비유하면 뼈대, 옷, 근육과 뇌입니다</h2>
+  <div class="kinds body">
+    <figure><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="20" r="13"/><path d="M60 33v52M42 46h36M46 58h28M49 69h22M42 46L26 86M78 46l16 40M60 85h-14l-4 50M60 85h14l4 50"/></svg><b>HTML은 뼈대</b><p>웹페이지의 구조와 내용 작성</p></figure>
+    <figure data-step><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="20" r="13" fill="#fff"/><path d="M47 17q13-16 26 0" stroke-width="8"/><path d="M26 86l-1 5M94 86l1 5M42 128l-1 9M78 128l1 9"/><path d="M44 38h32l20 44-11 5-9-20v26H44V67l-9 20-11-5z" fill="#0f5a3c" stroke="#0f5a3c"/><path d="M45 93h30l5 36H66l-6-24-6 24H40z" fill="#17211c"/></svg><b>CSS는 옷과 화장</b><p>색상, 글꼴, 배치 등 디자인 꾸미기</p></figure>
+    <figure data-step><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="24" r="13" fill="#fff"/><path d="M47 21q13-16 26 0" stroke-width="8"/><path d="M44 46L24 18M40 122l-12 8M86 118l14 2"/><path d="M44 42h32l24 20-7 9-17-12v32H44V60L24 28l9-6z" fill="#0f5a3c" stroke="#0f5a3c"/><path d="M45 91h30l16 25-11 7-20-20-16 23-13-7z" fill="#17211c"/><path d="M8 30q-4-14 6-24M106 40q10 6 10 18M108 128h10" stroke="#cf1f2e" stroke-width="4"/></svg><b>JavaScript는 근육과 뇌</b><p>버튼 클릭, 화면 전환, 데이터 통신 등 기능 구현</p></figure>
+  </div>
+</section>
+
+<section class="scene" data-part="2-1" id="layers">
+  <h2>하나씩 더하면 화면이 이렇게 달라집니다</h2>
+  <div class="layers fill">
+    <div class="pieces">
+      <div><h3>HTML: 뼈대</h3><pre class="code"></pre></div>
+      <div data-step><h3>CSS: 옷</h3><pre class="code"></pre></div>
+      <div data-step><h3>JS: 움직임</h3><pre class="code"></pre></div>
+    </div>
+    <div class="window"><b id="layerName"></b><iframe id="layerRun" title="코드 실행 결과"></iframe></div>
+  </div>
+</section>
+
+<section class="scene full" data-part="2-2">
+  <p>2-2</p>
+  <h2 class="genko">퀴즈 요청서 쓰기</h2>
+</section>
+
+<section class="scene" data-part="2-2">
+  <h2>요청하기 전에 네 가지를 정합니다</h2>
+  <table class="body">
+    <thead><tr><th style="width:18%">정할 것</th><th style="width:38%">스스로 묻기</th><th>예: 배드민턴 퀴즈</th></tr></thead>
+    <tbody>
+      <tr><td><b>대상</b></td><td>누가, 어떤 내용을 푸나?</td><td data-step>중학생, 배드민턴 기본 규칙</td></tr>
+      <tr><td><b>문항 수</b></td><td>몇 문제가 알맞나?</td><td data-step>5문제</td></tr>
+      <tr><td><b>정답 처리</b></td><td>맞거나 틀리면 무엇을 보여 주나?</td><td data-step>바로 정답과 이유를 보여 준다</td></tr>
+      <tr><td><b>화면 구성</b></td><td>한 화면에 무엇이 나오나?</td><td data-step>스테이지마다 상황 하나, 끝에 점수</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="scene" data-part="2-2">
+  <h2>퀴즈 웹앱 요청서, 이렇게 씁니다</h2>
+  <div class="stack body">
+    <ul class="ask">
+      <li><q><span id="subject">[내가 가르치는 과목-범위]</span>의 기본 개념 학습을 위한 웹앱을 만들고 싶어.</q><b data-step>대상과 범위</b></li>
+      <li><q>스테이지별로 다양한 상황이 나오고,</q><b data-step>화면 구성</b></li>
+      <li><q>그 상황에 따라 의사결정 및 문제를 제대로 풀었는지 평가하고 싶어.</q><b data-step>정답 처리</b></li>
+      <li><q>총 5문제를 풀게 하고 싶어.</q><b data-step>문항 수</b></li>
+      <li><q>HTML 코드로 작성해 줘.</q><b data-step>파일 종류</b></li>
+    </ul>
+    <div class="fill-in"><label for="subjectInput">내 과목과 범위 넣기</label><input id="subjectInput" placeholder="예: 중학교 체육-배드민턴 기본 규칙" autocomplete="off"><button class="go" id="copy">요청서 복사</button></div>
+  </div>
+</section>
+
+<section class="scene" data-part="2-2">
+  <h2>요청서로 만든 퀴즈 웹앱을 풀어 봅시다</h2>
+  <div class="try fill">
+    <div>
+      <div><h3>요청서에 넣은 과목과 범위</h3><p class="quote">중학교 체육-배드민턴 기본 규칙</p></div>
+      <div><h3>풀어 보며 확인할 점</h3><ul class="dots"><li>스테이지마다 다른 상황이 나오나요?</li><li>고르면 정답과 이유가 나오나요?</li><li>모두 5문제인가요?</li><li>정답과 설명이 정말 맞나요?</li></ul></div>
+    </div>
+    <div class="window"><b>강의용으로 미리 만든 예시 앱</b><iframe src="../demo/02/quiz.html" title="배드민턴 규칙 퀴즈"></iframe></div>
+  </div>
+</section>
+
+<section class="scene" data-part="2-2">
+  <h2>이 퀴즈 앱의 코드를 들여다봅시다</h2>
+  <div class="read body">
+    <div><pre class="code">&lt;h1&gt;배드민턴 규칙 퀴즈&lt;/h1&gt;
+&lt;p id="situation"&gt;&lt;/p&gt;
+&lt;button id="next"&gt;다음 스테이지&lt;/button&gt;</pre><p><b>HTML</b>제목, 상황 글, 버튼 자리</p></div>
+    <div data-step><pre class="code">#situation { font-size: 1.35rem; font-weight: 700; }
+#options { display: grid; gap: .4rem; }</pre><p><b>CSS</b>글자 크기와 보기 배치</p></div>
+    <div data-step><pre class="code">if (i === answer) score++;
+get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요. ') + reason;</pre><p><b>JS</b>맞으면 점수를 올리고 이유 보여 주기</p></div>
+    <p class="define" data-step><a href="../demo/02/quiz.html" target="_blank" rel="noopener"><b>퀴즈를 새 창으로 열기</b></a> 빈 곳을 오른쪽 클릭하고 '페이지 소스 보기'를 누르면 전체 코드가 나온다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="2-2">
+  <h2>내 컴퓨터에 있는 파일은 인터넷 없이도 열립니다</h2>
+  <div class="places body">
+    <div><h3>내 컴퓨터에 저장한 파일</h3><p class="url"><b>파일</b>C:/Users/선생님/Downloads/퀴즈.html</p><p>주소창에 내 컴퓨터 안의 위치가 보인다. 인터넷이 끊겨도 열린다.</p></div>
+    <div data-step><h3>인터넷에 올린 웹페이지</h3><p class="url"><b>웹</b>https://example.com/quiz.html</p><p>https로 시작한다. 인터넷이 있어야 새로 열 수 있다.</p></div>
+    <p class="define" data-step><b>주의</b>: 코드가 인터넷의 글꼴, 그림, 꾸미기 도구를 불러오면 그 부분은 인터넷 없이 안 나올 수 있다. "외부 자료 없이 파일 하나로 만들어 줘"라고 덧붙인다.</p>
+  </div>
+</section>
+
+<section class="scene full" data-part="2-3">
+  <p>2-3</p>
+  <h2 class="genko">파일로 저장하고|열어 보기</h2>
+</section>
+
+<section class="scene" data-part="2-3">
+  <h2>방법 1. 메모장에 붙여 넣고 .html로 저장합니다</h2>
+  <div class="two body">
+    <ol class="steps">
+      <li>AI가 써 준 코드를 전부 복사한다</li>
+      <li>메모장을 열어 붙여 넣는다</li>
+      <li>'다른 이름으로 저장'을 누른다</li>
+      <li>이름 끝에 .html을 붙여 저장한다</li>
+    </ol>
+    <div>
+      <div class="save"><b>다른 이름으로 저장</b><dl>
+        <dt>파일 이름</dt><dd class="on">퀴즈.html</dd>
+        <dt>파일 형식</dt><dd class="on">모든 파일 (*.*)</dd>
+        <dt>인코딩</dt><dd class="on">UTF-8</dd>
+      </dl></div>
+      <ul class="dots" data-step><li>이름이 퀴즈.html.txt가 되면 메모장으로 열린다</li><li>한글이 깨져 보이면 인코딩을 확인한다</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene" data-part="2-3">
+  <h2>방법 2. Gemini에서 내보내기로 저장합니다</h2>
+  <div class="two body">
+    <ol class="steps">
+      <li>Canvas에서 퀴즈 앱을 만든다</li>
+      <li>오른쪽 위 '공유 및 내보내기'를 누른다</li>
+      <li>다운로드가 보이면 눌러 저장한다</li>
+      <li>이름 끝이 .html인지 확인한다</li>
+    </ol>
+    <div data-step>
+      <h3>다운로드가 보이지 않으면</h3>
+      <p class="quote">'콘텐츠 복사'를 눌러 코드를 복사하고, 방법 1처럼 메모장에 붙여 .html로 저장한다.</p>
+      <p class="note">메뉴 이름과 위치는 서비스가 바뀌면 달라질 수 있습니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" data-part="2-3" id="desk">
+  <h2>저장한 파일을 더블클릭하면 인터넷 창이 열립니다</h2>
+  <div class="try fill">
+    <div>
+      <ol class="steps"><li>저장한 폴더로 간다</li><li>퀴즈.html을 더블클릭한다</li><li>주소창과 화면을 확인한다</li></ol>
+      <p class="note">오른쪽은 강의용으로 만든 연습 화면입니다. 파일을 더블클릭해 보세요.</p>
+    </div>
+    <div class="desk">
+      <button id="file"><svg viewBox="0 0 90 100" aria-hidden="true"><path d="M8 3h50l24 24v70H8z" fill="#fff" stroke="#17211c" stroke-width="4"/><path d="M58 3v24h24" fill="none" stroke="#17211c" stroke-width="4"/><path d="M0 48h90v28H0z" fill="#17211c"/><text x="45" y="69" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" font-family="sans-serif">.html</text></svg>퀴즈.html</button>
+      <div id="opened" data-step><p class="url"><b>파일</b>C:/Users/선생님/Downloads/퀴즈.html</p><iframe id="openedRun" title="파일로 연 퀴즈 앱"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene" data-part="2-3">
+  <h2>아직 내 컴퓨터에서만 보입니다</h2>
+  <div class="places body">
+    <div><h3>내 컴퓨터</h3><p class="url"><b>열림</b>C:/Users/선생님/Downloads/퀴즈.html</p></div>
+    <div data-step><h3>같은 주소를 받은 학생의 휴대폰</h3><p class="url bad"><b>안 열림</b>C:/Users/선생님/Downloads/퀴즈.html</p><p>이 주소는 내 컴퓨터 안의 위치라서 다른 기기에서는 찾을 수 없다.</p></div>
+    <p class="define" data-step>주소 하나로 모두가 열게 하려면 파일을 <b>인터넷에 올려야</b> 한다. 6차시에서 직접 올려 본다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="end">
+  <h2>정리하기: 웹페이지 파일(html)과 인터넷 창</h2>
+  <ul class="sum body">
+    <li>.html은 <mark>인터넷 창(브라우저)에서 열리는</mark> 웹페이지 파일이다.</li>
+    <li>HTML은 <mark>뼈대</mark>, CSS는 <mark>옷</mark>, JavaScript는 <mark>근육과 뇌</mark>이다.</li>
+    <li>세 가지를 <mark>파일 하나</mark>에 담을 수 있다.</li>
+  </ul>
+</section>
+
+<section class="scene" data-part="end">
+  <h2>정리하기: 퀴즈 요청서 쓰기</h2>
+  <ul class="sum body">
+    <li><mark>대상, 문항 수, 정답 처리, 화면 구성</mark>을 먼저 정한다.</li>
+    <li>요청서 끝에 <mark>HTML 코드로 작성해 줘</mark>라고 적는다.</li>
+    <li>만든 퀴즈의 <mark>정답과 설명은 교사가 확인</mark>한다.</li>
+  </ul>
+</section>
+
+<section class="scene" data-part="end">
+  <h2>정리하기: 파일로 저장하고 열어 보기</h2>
+  <ul class="sum body">
+    <li>코드를 메모장에 붙여 넣고 <mark>이름 끝에 .html</mark>을 붙여 저장한다.</li>
+    <li>파일을 <mark>더블클릭</mark>하면 인터넷 창에서 열린다.</li>
+    <li>저장한 파일은 <mark>아직 내 컴퓨터에서만</mark> 보인다.</li>
+  </ul>
+</section>
+
+<section class="scene full" data-part="end">
+  <p>다음 3차시</p>
+  <h2 class="genko">웹페이지의 골격,|옷, 움직임</h2>
+  <a class="go" href="../index.html">차시 목록으로</a>
+</section>
+
+</main>
+<script src="../assets/genko.js"></script>
+<script src="../assets/record.js"></script>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/lesson02.js"></script>
+</body>
+</html>
