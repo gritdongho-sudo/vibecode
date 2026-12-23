@@ -34,7 +34,7 @@
 <section class="scene" data-part="start">
   <h2>학습내용</h2>
   <ol class="goals wide body">
-    <li><b>2-1</b><span>웹페이지 파일(html)과 인터넷 창<small>한글 파일과 견주어 보기, HTML, CSS, JS가 하는 일</small></span></li>
+    <li><b>2-1</b><span>웹페이지 파일(html)과 인터넷 창<small>한글 파일과 견주어 보기, HTML 파일에 담기는 것</small></span></li>
     <li><b>2-2</b><span>퀴즈 요청서 쓰기<small>대상, 문항 수, 정답 처리, 화면 구성 정하기</small></span></li>
     <li><b>2-3</b><span>파일로 저장하고 열어 보기<small>메모장으로 저장하기, Gemini에서 내보내기, 더블클릭으로 열기</small></span></li>
   </ol>
@@ -58,64 +58,18 @@
 </section>
 
 <section class="scene" data-part="2-1">
-  <h2>HTML 파일 하나에 내용, 디자인, 기능이 담깁니다</h2>
-  <div class="filebox body">
-    <b>퀴즈.html</b>
-    <ul>
-      <li><b>HTML</b><span>제목, 글, 버튼 같은 내용과 구조를 적는다<small>HyperText Markup Language</small></span></li>
-      <li data-step><b>CSS</b><span>색, 글꼴, 배치 같은 디자인을 꾸민다<small>Cascading Style Sheets</small></span></li>
-      <li data-step><b>JS</b><span>누르면 반응하고 화면이 바뀌는 기능을 만든다<small>JavaScript, 자바스크립트</small></span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="scene" data-part="2-1">
-  <h2>사람에 비유하면 뼈대, 옷, 근육과 뇌입니다</h2>
-  <div class="kinds body">
-    <figure><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="20" r="13"/><path d="M60 33v52M42 46h36M46 58h28M49 69h22M42 46L26 86M78 46l16 40M60 85h-14l-4 50M60 85h14l4 50"/></svg><b>HTML은 뼈대</b><em>명사: 무엇이 있는지</em><p>웹페이지의 구조와 내용 작성</p></figure>
-    <figure data-step><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="20" r="13" fill="#fff"/><path d="M47 17q13-16 26 0" stroke-width="8"/><path d="M26 86l-1 5M94 86l1 5M42 128l-1 9M78 128l1 9"/><path d="M44 38h32l20 44-11 5-9-20v26H44V67l-9 20-11-5z" fill="#0f5a3c" stroke="#0f5a3c"/><path d="M45 93h30l5 36H66l-6-24-6 24H40z" fill="#17211c"/></svg><b>CSS는 옷과 화장</b><em>형용사: 어떻게 보이는지</em><p>색상, 글꼴, 배치 등 디자인 꾸미기</p></figure>
-    <figure data-step><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="24" r="13" fill="#fff"/><path d="M47 21q13-16 26 0" stroke-width="8"/><path d="M44 46L24 18M40 122l-12 8M86 118l14 2"/><path d="M44 42h32l24 20-7 9-17-12v32H44V60L24 28l9-6z" fill="#0f5a3c" stroke="#0f5a3c"/><path d="M45 91h30l16 25-11 7-20-20-16 23-13-7z" fill="#17211c"/><path d="M8 30q-4-14 6-24M106 40q10 6 10 18M108 128h10" stroke="#cf1f2e" stroke-width="4"/></svg><b>JavaScript는 근육과 뇌</b><em>동사: 무엇을 하는지</em><p>버튼 클릭, 화면 전환, 데이터 통신 등 기능 구현</p></figure>
-  </div>
-</section>
-
-<section class="scene" data-part="2-1" id="layers">
-  <h2>AI에게 이렇게 말하면 하나씩 더해집니다</h2>
-  <div class="layers fill">
-    <div class="pieces">
-      <div><h3>HTML <q>"이름 세 개와 칭찬하기 버튼을 만들어 줘."</q></h3><pre class="code"></pre></div>
-      <div data-step><h3>CSS <q>"제목은 초록색, 이름은 카드처럼 꾸며 줘."</q></h3><pre class="code"></pre></div>
-      <div data-step><h3>JS <q>"누르면 스티커가 하나씩 올라가게 해 줘."</q></h3><pre class="code"></pre></div>
-    </div>
-    <div class="window"><b id="layerName"></b><iframe id="layerRun" title="코드 실행 결과"></iframe></div>
-  </div>
-</section>
-
-<section class="scene" data-part="2-1">
-  <h2>HTML, CSS, JavaScript는 쓰임이 서로 다릅니다</h2>
+  <h2>웹앱 화면은 HTML 파일 하나에 담을 수 있습니다</h2>
   <div class="stack body">
-    <table class="body">
-      <thead><tr><th style="width:19%">언어</th><th style="width:32%">하는 일</th><th>말로 바꾸면</th></tr></thead>
-      <tbody>
-        <tr><td><b>HTML</b></td><td>구조를 표시한다</td><td>"여기는 제목, 여기는 문단이야."</td></tr>
-        <tr data-step><td><b>CSS</b></td><td>모양의 규칙을 정한다</td><td>"제목은 빨간색, 크기는 20px로 해 줘."</td></tr>
-        <tr data-step><td><b>JavaScript</b></td><td>조건을 따지고 계산한다</td><td>"버튼을 누르면 숫자를 1 더해 줘."</td></tr>
-      </tbody>
-    </table>
-    <p class="define" data-step>한 언어로 모두 처리하면 너무 복잡해진다. 그래서 <b>역할을 나누어 쓴다.</b> 이것을 '관심사의 분리'라고 한다.</p>
+    <div class="filebox">
+      <b>퀴즈.html</b>
+      <ul>
+        <li><b>내용</b><span>제목, 글, 버튼</span></li>
+        <li data-step><b>디자인</b><span>색, 크기, 배치</span></li>
+        <li data-step><b>기능</b><span>버튼을 눌렀을 때의 반응</span></li>
+      </ul>
+    </div>
+    <p class="define" data-step><b>HTML</b>은 HyperText Markup Language의 줄임말로, 웹페이지를 만드는 언어이다. 세 부분이 어떻게 나뉘는지는 3차시에서 자세히 본다.</p>
   </div>
-</section>
-
-<section class="scene" data-part="2-1">
-  <h2>역할을 나누면 고치기도, 함께 일하기도 쉽습니다</h2>
-  <table class="body">
-    <thead><tr><th style="width:24%">좋은 점</th><th>예를 들면</th></tr></thead>
-    <tbody>
-      <tr data-step><td><b>고치기 쉽다</b></td><td>색과 배치만 바꿀 때는 CSS만 고치면 된다</td></tr>
-      <tr data-step><td><b>나누어 일한다</b></td><td>한 사람은 화면을, 다른 사람은 기능을 동시에 만든다</td></tr>
-      <tr data-step><td><b>다시 쓴다</b></td><td>CSS 파일 하나를 여러 페이지가 함께 써서 빨리 열린다</td></tr>
-      <tr data-step><td><b>누구나 쓴다</b></td><td>화면 낭독기가 HTML 구조를 따라 내용을 읽어 준다</td></tr>
-    </tbody>
-  </table>
 </section>
 
 <section class="scene full" data-part="2-2">
@@ -173,16 +127,17 @@
 </section>
 
 <section class="scene" data-part="2-2">
-  <h2>이 퀴즈 앱의 코드를 들여다봅시다</h2>
-  <div class="read body">
-    <div><pre class="code">&lt;h1&gt;배드민턴 규칙 퀴즈&lt;/h1&gt;
+  <h2>같은 파일도 여는 프로그램에 따라 다르게 보입니다</h2>
+  <div class="layers fill">
+    <div class="window"><b>메모장으로 열면: 코드</b><pre class="code plain">&lt;!DOCTYPE html&gt;
+&lt;html lang="ko"&gt;
+&lt;title&gt;배드민턴 규칙 퀴즈&lt;/title&gt;
+...
+&lt;h1&gt;배드민턴 규칙 퀴즈&lt;/h1&gt;
 &lt;p id="situation"&gt;&lt;/p&gt;
-&lt;button id="next"&gt;다음 스테이지&lt;/button&gt;</pre><p><b>HTML</b>제목, 상황 글, 버튼 자리</p></div>
-    <div data-step><pre class="code">#situation { font-size: 1.35rem; font-weight: 700; }
-#options { display: grid; gap: .4rem; }</pre><p><b>CSS</b>글자 크기와 보기 배치</p></div>
-    <div data-step><pre class="code">if (i === answer) score++;
-get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요. ') + reason;</pre><p><b>JS</b>맞으면 점수를 올리고 이유 보여 주기</p></div>
-    <p class="define" data-step><a href="../demo/02/quiz.html" target="_blank" rel="noopener"><b>퀴즈를 새 창으로 열기</b></a> 빈 곳을 오른쪽 클릭하고 '페이지 소스 보기'를 누르면 전체 코드가 나온다.</p>
+&lt;button id="next"&gt;다음 스테이지&lt;/button&gt;
+...</pre></div>
+    <div class="window" data-step><b>인터넷 창으로 열면: 화면</b><iframe src="../demo/02/quiz.html" title="배드민턴 규칙 퀴즈"></iframe></div>
   </div>
 </section>
 
@@ -264,8 +219,8 @@ get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요.
   <h2>정리하기: 웹페이지 파일(html)과 인터넷 창</h2>
   <ul class="sum body">
     <li>.html은 <mark>인터넷 창(브라우저)에서 열리는</mark> 웹페이지 파일이다.</li>
-    <li>HTML은 <mark>뼈대</mark>, CSS는 <mark>옷</mark>, JavaScript는 <mark>근육과 뇌</mark>이다.</li>
-    <li>세 가지를 <mark>파일 하나</mark>에 담을 수 있다.</li>
+    <li>웹앱의 <mark>내용, 디자인, 기능</mark>을 HTML 파일 하나에 담을 수 있다.</li>
+    <li>같은 파일을 메모장으로 열면 <mark>코드</mark>, 인터넷 창으로 열면 <mark>화면</mark>이 보인다.</li>
   </ul>
 </section>
 
