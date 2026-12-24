@@ -261,4 +261,42 @@ textarea.code:focus{outline-offset:-4px}
 .layers .window{height:360px}.desk{height:520px}#opened{inset:130px 10px 10px}
 .save dl{grid-template-columns:84px 1fr;font-size:15px}.save dd{overflow-wrap:anywhere}
 }
+/* 3차시 */
+@media(min-width:901px){.trio{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:minmax(0,1fr);gap:1.4rem}}
+.sort{display:grid;grid-template-rows:auto minmax(0,1fr);gap:1.2rem}
+.card{border:3px solid var(--ink);border-radius:1rem;padding:.8rem 1.6rem;text-align:center}
+.card small{font-size:1.15rem;color:var(--soft)}
+.card p{font-family:var(--hand);font-weight:700;font-size:2.2rem;line-height:1.4}
+.codey .card p,.codey .bins li{font-family:Consolas,"D2Coding",ui-monospace,monospace}
+.card.miss{border-color:var(--red);background:var(--redwash);animation:shake .35s}
+.card.finish{border-color:var(--green);background:var(--wash);color:var(--green)}
+@keyframes shake{25%{transform:translateX(-.6rem)}50%{transform:translateX(.6rem)}75%{transform:translateX(-.3rem)}}
+.bins{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.bins>div{border:2px solid var(--line);border-radius:1rem;overflow:hidden}
+.bins button{width:100%;background:var(--green);color:#fff;font-weight:700;font-size:1.6rem;padding:.6rem;text-align:center}
+.bins button:hover{background:#0b472f}
+.bins li{font-size:1.3rem;line-height:1.35;padding:.7rem 1rem .7rem 2.6rem;border-bottom:1px solid var(--line);position:relative;overflow-wrap:anywhere}
+.bins li:before{content:"";position:absolute;left:1.1rem;top:.85rem;width:.5rem;height:.9rem;border:solid var(--green);border-width:0 .22rem .22rem 0;transform:rotate(45deg)}
+.bins .new{animation:drop .45s;background:var(--wash)}
+@keyframes drop{from{opacity:0;transform:translateY(-5rem) scale(1.15)}}
+td code{font-size:1.5rem;color:#152a94}
+.asks li{display:grid;grid-template-columns:9rem 1fr auto;gap:1.4rem;align-items:center;border-bottom:1px solid var(--line);padding:.9rem 0}
+.asks li>b{font-size:1.5rem;color:var(--green)}
+.asks q{quotes:none;font-family:var(--hand);font-weight:700;font-size:1.5rem;line-height:1.5}
+.keep li{display:grid;grid-template-columns:8rem 1fr;align-items:center;border-bottom:1px solid var(--line);padding:1.1rem 0}
+.keep span{font-size:1.7rem;font-weight:700}
+.keep code{font-size:1.65rem;overflow-wrap:anywhere}
+.keep mark{background:#bfe3cd;color:inherit;border-radius:.3rem;padding:.1rem .4rem}
+.lab{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:minmax(0,1fr);gap:2rem}
+.lab>div:first-child{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:.9rem}
+.lab p{font-size:1.45rem;line-height:1.4}.lab .tips{font-size:1.25rem;color:var(--soft)}
+.lab .code{font-size:1.5rem}
+.reset{float:right;text-decoration:underline}
+@media(max-width:900px){
+.trio .window{height:380px;margin-bottom:14px}
+.bins{grid-template-columns:minmax(0,1fr);gap:10px}.card p{font-size:20px}.bins li{font-size:16px}
+.asks li,.keep li,.lab{grid-template-columns:minmax(0,1fr);gap:8px}
+.asks q,.keep code,.lab .code{font-size:16px}.lab .window{height:300px}
+.asks .go{justify-self:start}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
