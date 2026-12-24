@@ -38,7 +38,7 @@ codes.forEach((c, i) => c.textContent = layers[i]);
 $('#layers').addEventListener('steps', e => {
   const n = e.detail;
   $('#layerRun').srcdoc = `<style>html{zoom:${Math.max(1, $('#layerRun').clientWidth / 430)}}${n > 0 ? layers[1] : ''}</style>${layers[0]}${n > 1 ? `<script>${layers[2]}</script>` : ''}${forwardKeys}`;
-  $('#layerName').textContent = ['HTML만 있을 때: 눌러도 아무 일이 없다', 'CSS를 더하면: 보기 좋지만 아직 반응이 없다', 'JS까지 더하면: 스티커가 올라간다'][n];
+  $('#layerName').textContent = ['HTML만 있을 때: 눌러도 아무 일이 없습니다', 'CSS를 더하면: 보기 좋지만 아직 반응이 없습니다', 'JS까지 더하면: 스티커가 올라갑니다'][n];
 });
 
 // 골격, 옷, 움직임 찾기: 맞는 칸을 누르거나 방향키를 누르면 다음 문제로 간다
