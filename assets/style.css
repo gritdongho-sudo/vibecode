@@ -217,7 +217,7 @@ table,table.body{font-size:15px}th,td{padding:8px 6px}
 .code.plain{border-radius:0;height:100%;color:var(--ink);background:#fff;font-size:1.35rem}
 textarea.code{width:100%;border:0;resize:none;display:block}
 textarea.code:focus{outline-offset:-4px}
-#drawn{pointer-events:none}
+#drawn,#gym{pointer-events:none}
 .scene .two>.floors{display:flex;flex-direction:column-reverse;gap:.5rem;align-items:stretch}
 .floors p{border:2px solid var(--ink);border-radius:.6rem;padding:1.1rem 1rem;text-align:center;font-size:1.7rem;font-weight:700}
 .floors p:nth-child(2){background:var(--wash);border-color:var(--green);margin-inline:1.6rem}
@@ -338,6 +338,7 @@ td code{font-size:1.5rem;color:#152a94}
 #console .empty{background:none;color:var(--soft);border:0;font-family:var(--sans)}
 #console small{display:block;font-size:1.05rem;color:var(--soft)}
 .note a{color:var(--blue);font-weight:700}
+.links{display:flex;flex-wrap:wrap;gap:1rem}.go.line{background:#fff;color:var(--ink);outline:2px solid var(--ink);outline-offset:-2px}.go.line:hover{background:var(--wash)}
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.8rem;counter-reset:f}
 .flow li{position:relative;border:2px solid var(--green);border-radius:.8rem;background:var(--wash);padding:1.3rem 1.1rem;font-size:1.4rem;line-height:1.45}
 .flow b{display:block;font-size:1.9rem;color:var(--green);margin-bottom:.4rem}
