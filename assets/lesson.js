@@ -62,4 +62,4 @@ document.querySelector('#prev').addEventListener('click', prev);
 document.querySelector('#next').addEventListener('click', next);
 document.querySelector('#full').addEventListener('click', fullscreen);
 document.querySelector('.bar').addEventListener('click', e => { if (e.detail) document.activeElement.blur(); });
-queueMicrotask(() => show((parseInt(location.hash.slice(1)) || 1) - 1));
+addEventListener('DOMContentLoaded', () => show((parseInt(location.hash.slice(1)) || 1) - 1));
