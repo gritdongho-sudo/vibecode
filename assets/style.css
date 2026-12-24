@@ -218,6 +218,10 @@ table,table.body{font-size:15px}th,td{padding:8px 6px}
 textarea.code{width:100%;border:0;resize:none;display:block}
 textarea.code:focus{outline-offset:-4px}
 #drawn{pointer-events:none}
+.scene .two>.floors{display:flex;flex-direction:column-reverse;gap:.5rem;align-items:stretch}
+.floors p{border:2px solid var(--ink);border-radius:.6rem;padding:1.1rem 1rem;text-align:center;font-size:1.7rem;font-weight:700}
+.floors p:nth-child(2){background:var(--wash);border-color:var(--green);margin-inline:1.6rem}
+.floors .top{background:var(--green);border-color:var(--green);color:#fff;margin-inline:3.2rem}
 .scene .two>.tree{gap:.7rem;justify-items:stretch;font-size:1.6rem;font-weight:700}
 .tree p{border-left:.4rem solid var(--ink);padding:.35rem 1rem;background:#f2f5f3}
 .tree .d1{margin-left:2rem}.tree .d2{margin-left:4rem;border-color:var(--green);background:var(--wash)}
