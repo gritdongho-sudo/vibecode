@@ -1,8 +1,3 @@
-const $ = s => document.querySelector(s);
-const forwardKeys = `<script>addEventListener('keydown',e=>{if(['ArrowRight','ArrowLeft','PageUp','PageDown'].includes(e.key))parent.postMessage({lessonKey:e.key},'*')})</script>`;
-const base = 'body{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif}';
-const zoom = (frame, width) => `html{zoom:${Math.max(1, frame.clientWidth / width)}}`;
-
 // 설문지: HTML만, CSS 추가, JS 추가
 const survey = {
   html: `<h1>체험 활동 신청</h1>
@@ -40,48 +35,6 @@ $('#layers').addEventListener('steps', e => {
   $('#layerRun').srcdoc = `<style>html{zoom:${Math.max(1, $('#layerRun').clientWidth / 430)}}${n > 0 ? layers[1] : ''}</style>${layers[0]}${n > 1 ? `<script>${layers[2]}</script>` : ''}${forwardKeys}`;
   $('#layerName').textContent = ['HTML만 있을 때: 눌러도 아무 일이 없습니다', 'CSS를 더하면: 보기 좋지만 아직 반응이 없습니다', 'JS까지 더하면: 스티커가 올라갑니다'][n];
 });
-
-// 골격, 옷, 움직임 찾기: 맞는 칸을 누르거나 방향키를 누르면 다음 문제로 간다
-document.querySelectorAll('.sort').forEach(sort => {
-  const items = sort.dataset.items.split('|').map(x => x.split('~'));
-  const card = sort.querySelector('.card');
-  const bins = [...sort.querySelectorAll('[data-bin]')];
-  let done = 0;
-  sort.closest('.scene').addEventListener('steps', e => {
-    done = e.detail;
-    bins.forEach(bin => bin.nextElementSibling.replaceChildren(...items.slice(0, done)
-      .filter(([kind]) => kind === bin.dataset.bin)
-      .map(([, text]) => {
-        const li = document.createElement('li');
-        li.textContent = text;
-        if (text === items[done - 1][1]) li.className = 'new';
-        return li;
-      })));
-    card.querySelector('p').textContent = done < items.length ? items[done][1] : '모두 찾았습니다!';
-    card.querySelector('.left').textContent = `${Math.min(done + 1, items.length)} / ${items.length}`;
-    card.classList.remove('miss');
-    card.classList.toggle('finish', done === items.length);
-  });
-  bins.forEach(bin => bin.addEventListener('click', () => {
-    if (done === items.length) return;
-    if (items[done][0] === bin.dataset.bin) return next();
-    card.classList.remove('miss');
-    void card.offsetWidth;
-    card.classList.add('miss');
-  }));
-});
-
-document.querySelectorAll('#asks .go').forEach(button => button.addEventListener('click', async () => {
-  const q = button.previousElementSibling;
-  try {
-    await navigator.clipboard.writeText(q.textContent);
-    button.textContent = '복사됨';
-  } catch {
-    getSelection().selectAllChildren(q);
-    button.textContent = 'Ctrl+C';
-  }
-  setTimeout(() => button.textContent = '복사', 2000);
-}));
 
 // 직접 바꿔 보기: 한 부분만 고치고 나머지는 그대로 둔다
 const parts = {

@@ -299,4 +299,54 @@ td code{font-size:1.5rem;color:#152a94}
 .asks q,.keep code,.lab .code{font-size:16px}.lab .window{height:300px}
 .asks .go{justify-self:start}
 }
+/* 4차시 */
+.moth{width:100%;height:auto;display:block}
+.scene .two>div>.moth{width:25rem;max-width:100%}
+.scene .try>.tight{gap:.9rem}.tight h3{margin-bottom:.2rem}
+.order{font-size:2.3rem;font-weight:700;line-height:1.3}.order.bad{color:var(--red)}
+.report{display:grid;grid-template-columns:1fr 1.15fr;gap:2.6rem;align-items:center}
+.report>div:first-child{display:grid;gap:1.2rem}
+.report label{display:grid;gap:.4rem;font-size:1.45rem;font-weight:700;color:var(--green)}
+.report input{font:inherit;font-weight:400;color:var(--ink);border:2px solid var(--ink);border-radius:.5rem;padding:.6rem .9rem;width:100%}
+#message,.quote.pre{white-space:pre-line;width:100%;font-size:1.5rem}
+.duo>.wide{grid-column:1/-1}
+.ends{font-size:1.5rem}.ends mark{background:#bfe3cd;color:inherit}.ends.cut mark{background:#ffd3d3;color:var(--red)}
+.scene .two>.puzzle{display:grid;gap:.5rem;justify-items:stretch}
+.puzzle p{position:relative;border:2px solid var(--ink);border-radius:.5rem;background:#fff;padding:1.1rem 1rem;text-align:center;font-size:1.6rem;font-weight:700}
+.puzzle p:after{content:"";position:absolute;left:calc(50% - .9rem);bottom:-.95rem;width:1.8rem;height:1rem;border:2px solid var(--ink);border-top:0;border-radius:0 0 1rem 1rem;background:inherit;z-index:1}
+.puzzle>p:last-child:after{display:none}
+.scene .two>.puzzle{overflow-x:clip;overflow-clip-margin:4px}
+.slot{position:relative;border:2px dashed var(--line);border-radius:.5rem}
+.slot p{margin:-2px;transition:transform .5s,opacity .5s}
+.slot .old{background:var(--redwash);border-color:var(--red);color:var(--red)}
+.slot .fix{position:absolute;inset:0;background:var(--wash);border-color:var(--green);color:var(--green);transform:translateX(-60%);opacity:0}
+.slot.out .old{transform:translateX(60%) rotate(6deg);opacity:0}
+.slot.in .fix{transform:none;opacity:1}
+.patch{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:minmax(0,1fr);gap:1.6rem}
+.patch>div:nth-child(2){display:grid;grid-template-rows:auto minmax(0,1fr);gap:1rem}
+.patch .code{font-size:1.2rem;line-height:1.65}
+.answer{background:var(--bluewash);border-radius:.8rem;padding:.8rem 1.1rem;display:grid;gap:.5rem}
+.answer>p{font-size:1.3rem;font-weight:600;color:#152a94;line-height:1.4}
+.answer small{display:block;font-size:1.05rem;color:var(--soft)}
+.answer code{display:block;font-size:1.08rem;line-height:1.4;border-radius:.3rem;padding:.2rem .5rem;overflow-wrap:anywhere}
+.was{background:#ffdcdc}.now{background:#cdebd8}
+.patch[data-kind=add] .was{background:#fff}
+.acts{display:flex;gap:.8rem}.acts .go{padding:.35rem 1rem;font-size:1.2rem}
+.state{color:var(--red)}.state.good{color:var(--green)}
+#console{padding:.6rem 0;overflow:auto;font-family:Consolas,"D2Coding",ui-monospace,monospace}
+#console li{background:var(--redwash);color:var(--red);border-bottom:1px solid #f3c4c4;padding:.7rem 1.1rem;font-size:1.35rem;line-height:1.45;overflow-wrap:anywhere}
+#console .empty{background:none;color:var(--soft);border:0;font-family:var(--sans)}
+#console small{display:block;font-size:1.05rem;color:var(--soft)}
+.note a{color:var(--blue);font-weight:700}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.8rem;counter-reset:f}
+.flow li{position:relative;border:2px solid var(--green);border-radius:.8rem;background:var(--wash);padding:1.3rem 1.1rem;font-size:1.4rem;line-height:1.45}
+.flow b{display:block;font-size:1.9rem;color:var(--green);margin-bottom:.4rem}
+.flow li+li:before{content:"";position:absolute;left:-1.35rem;top:calc(50% - .5rem);width:.8rem;height:.8rem;border:solid var(--green);border-width:.22rem .22rem 0 0;transform:rotate(45deg)}
+@media(min-width:901px){.layers.even{grid-template-columns:1fr 1fr}.layers .both{grid-column:1/-1;margin-top:-1rem}}
+@media(max-width:900px){
+.report,.patch,.flow{grid-template-columns:minmax(0,1fr);gap:14px}
+.order{font-size:26px}.puzzle p,.flow li,#console li{font-size:16px}#message,.quote.pre,.report label{font-size:16px}
+.patch .window{height:330px}.patch .code,.ends{font-size:14px}.answer>p,.answer code,.acts .go{font-size:15px}.acts .go{min-height:44px}
+.flow li+li:before{left:50%;top:-14px;transform:rotate(135deg)}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
