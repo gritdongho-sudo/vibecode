@@ -19,3 +19,8 @@ const openFile = () => { if (!$('#opened').classList.contains('on')) next(); };
 $('#file').addEventListener('dblclick', openFile);
 $('#file').addEventListener('keydown', e => { if (e.key === 'Enter') openFile(); });
 $('#desk').addEventListener('steps', e => { if (e.detail && !$('#openedRun').src) $('#openedRun').src = '../demo/02/quiz.html'; });
+
+const drawStyle = '<style>html{zoom:1.8}@media(max-width:400px){html{zoom:1}}body{font-family:"Malgun Gothic",sans-serif;padding:8px}</style>';
+const drawPage = () => $('#drawn').srcdoc = drawStyle + $('#source').value;
+$('#source').addEventListener('input', drawPage);
+drawPage();

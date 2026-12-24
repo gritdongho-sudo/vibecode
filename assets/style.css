@@ -215,6 +215,13 @@ table,table.body{font-size:15px}th,td{padding:8px 6px}
 .pieces h3{font-size:1.25rem;line-height:1.3;margin-bottom:.25rem}
 .pieces .code{font-size:1.08rem;line-height:1.5;padding:.55rem .9rem}
 .code.plain{border-radius:0;height:100%;color:var(--ink);background:#fff;font-size:1.35rem}
+textarea.code{width:100%;border:0;resize:none;display:block}
+textarea.code:focus{outline-offset:-4px}
+#drawn{pointer-events:none}
+.scene .two>.tree{gap:.7rem;justify-items:stretch;font-size:1.6rem;font-weight:700}
+.tree p{border-left:.4rem solid var(--ink);padding:.35rem 1rem;background:#f2f5f3}
+.tree .d1{margin-left:2rem}.tree .d2{margin-left:4rem;border-color:var(--green);background:var(--wash)}
+.tree small{display:block;font-size:1.2rem;font-weight:400;color:var(--soft)}
 .ask{display:grid;gap:.7rem}
 .ask li{display:grid;grid-template-columns:1fr 11rem;gap:1.5rem;align-items:center}
 .ask q{quotes:none;font-family:var(--hand);font-weight:700;font-size:1.75rem;line-height:1.45;border-left:.4rem solid var(--grid);padding-left:1.1rem}

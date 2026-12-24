@@ -34,9 +34,9 @@
 <section class="scene" data-part="start">
   <h2>학습내용</h2>
   <ol class="goals wide body">
-    <li><b>2-1</b><span>웹페이지 파일(html)과 인터넷 창<small>한글 파일과 견주어 보기, HTML 파일에 담기는 것</small></span></li>
-    <li><b>2-2</b><span>퀴즈 요청서 쓰기<small>대상, 문항 수, 정답 처리, 화면 구성 정하기</small></span></li>
-    <li><b>2-3</b><span>파일로 저장하고 열어 보기<small>메모장으로 저장하기, Gemini에서 내보내기, 더블클릭으로 열기</small></span></li>
+    <li><b>2-1</b><span>웹페이지 파일(html)과 인터넷 창<small>한글 파일과 견주어 보기, 확장자, 인터넷 창이 하는 일</small></span></li>
+    <li><b>2-2</b><span>퀴즈 요청서 쓰기<small>네 가지 조건 정하기, 요청서 쓰기, 정답 확인하기</small></span></li>
+    <li><b>2-3</b><span>파일로 저장하고 열어 보기<small>저장하는 두 가지 방법, 안 열릴 때 확인할 점</small></span></li>
   </ol>
 </section>
 
@@ -58,6 +58,28 @@
 </section>
 
 <section class="scene" data-part="2-1">
+  <h2>파일 이름의 끝을 보면 여는 프로그램을 알 수 있습니다</h2>
+  <div class="parts body">
+    <p class="sentence">
+      <span><small>내가 정하는 이름</small>배드민턴퀴즈</span>
+      <span data-step><small>파일의 종류, 확장자</small>.html</span>
+    </p>
+    <ul class="dots" data-step><li>확장자가 .html이면 컴퓨터가 인터넷 창으로 연다</li><li>확장자가 .txt이면 같은 내용이라도 메모장으로 연다</li></ul>
+    <p class="define" data-step><b>확장자가 안 보이면</b>: 윈도우 11 파일 탐색기에서 보기, 표시, 파일 확장명을 차례로 누른다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="2-1" id="draw">
+  <h2>인터넷 창은 코드를 읽어 화면으로 그립니다</h2>
+  <div class="layers fill">
+    <div class="window"><b>코드: 글자를 직접 고쳐 보세요</b><textarea id="source" class="code plain" spellcheck="false" aria-label="고쳐 볼 코드">&lt;h1&gt;배드민턴 퀴즈&lt;/h1&gt;
+&lt;p&gt;규칙을 알아봅시다.&lt;/p&gt;
+&lt;button&gt;시작하기&lt;/button&gt;</textarea></div>
+    <div class="window" data-step><b>인터넷 창이 그린 화면</b><iframe id="drawn" sandbox title="코드를 그린 화면"></iframe></div>
+  </div>
+</section>
+
+<section class="scene" data-part="2-1">
   <h2>웹앱 화면은 HTML 파일 하나에 담을 수 있습니다</h2>
   <div class="stack body">
     <div class="filebox">
@@ -72,9 +94,38 @@
   </div>
 </section>
 
+<section class="scene" data-part="2-1">
+  <h2>왜 웹페이지 파일로 만들까요?</h2>
+  <table class="body">
+    <thead><tr><th style="width:32%">좋은 점</th><th>수업에서는</th></tr></thead>
+    <tbody>
+      <tr><td><b>설치하지 않는다</b></td><td data-step>프로그램을 깔지 않고 인터넷 창에서 바로 쓴다</td></tr>
+      <tr><td><b>기기를 가리지 않는다</b></td><td data-step>인터넷에 올리면 컴퓨터, 태블릿, 휴대폰에서 열린다</td></tr>
+      <tr><td><b>파일 하나로 끝난다</b></td><td data-step>복사해 두거나 다른 컴퓨터로 옮기기 쉽다</td></tr>
+      <tr><td><b>AI가 잘 만든다</b></td><td data-step>말로 요청하면 코드를 써 주고 바로 미리 볼 수 있다</td></tr>
+    </tbody>
+  </table>
+</section>
+
 <section class="scene full" data-part="2-2">
   <p>2-2</p>
   <h2 class="genko">퀴즈 요청서 쓰기</h2>
+</section>
+
+<section class="scene" data-part="2-2">
+  <h2>조건이 빠지면 AI가 짐작해서 정합니다</h2>
+  <div class="stack body">
+    <p class="vague"><b>아쉬운 요청</b>: "배드민턴 퀴즈 만들어 줘."</p>
+    <table>
+      <thead><tr><th style="width:38%">말하지 않은 것</th><th>생길 수 있는 일</th></tr></thead>
+      <tbody>
+        <tr><td><b>누가 푸는지</b></td><td data-step>선수용 용어가 나와 학생이 읽기 어렵다</td></tr>
+        <tr><td><b>몇 문제인지</b></td><td data-step>너무 적거나 많아 수업 시간에 맞지 않는다</td></tr>
+        <tr><td><b>정답을 어떻게 알려 줄지</b></td><td data-step>점수만 나오고 왜 틀렸는지 알 수 없다</td></tr>
+        <tr><td><b>화면을 어떻게 나눌지</b></td><td data-step>모든 문제가 한 화면에 길게 늘어선다</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 
 <section class="scene" data-part="2-2">
@@ -105,6 +156,33 @@
 </section>
 
 <section class="scene" data-part="2-2">
+  <h2>교과가 달라도 같은 틀을 씁니다</h2>
+  <table class="body">
+    <thead><tr><th style="width:16%">과목</th><th style="width:30%">범위</th><th>스테이지에 나올 상황</th></tr></thead>
+    <tbody>
+      <tr><td><b>국어</b></td><td>속담의 뜻</td><td data-step>친구의 고민에 어울리는 속담 고르기</td></tr>
+      <tr><td><b>사회</b></td><td>지도 읽기</td><td data-step>지도 기호를 보고 가야 할 곳 찾기</td></tr>
+      <tr><td><b>과학</b></td><td>물질의 상태 변화</td><td data-step>젖은 빨래가 마르는 까닭 고르기</td></tr>
+      <tr><td><b>영어</b></td><td>길 안내 표현</td><td data-step>길을 묻는 사람에게 할 말 고르기</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="scene" data-part="2-2">
+  <h2>한 문장씩 덧붙이면 수업에 더 잘 맞습니다</h2>
+  <table class="body">
+    <thead><tr><th style="width:24%">바라는 점</th><th>요청서에 덧붙일 말</th></tr></thead>
+    <tbody>
+      <tr><td><b>난이도</b></td><td data-step>"중학교 1학년이 이해할 수 있는 쉬운 말로 써 줘."</td></tr>
+      <tr><td><b>힌트</b></td><td data-step>"문제마다 힌트 버튼을 하나씩 넣어 줘."</td></tr>
+      <tr><td><b>화면 크기</b></td><td data-step>"휴대폰에서도 글자가 잘 보이게 해 줘."</td></tr>
+      <tr><td><b>개인정보</b></td><td data-step>"이름과 학번은 입력받지 마."</td></tr>
+      <tr><td><b>파일</b></td><td data-step>"외부 자료 없이 HTML 파일 하나로 만들어 줘."</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="scene" data-part="2-2">
   <h2>요청서로 만든 퀴즈 웹앱을 풀어 봅시다</h2>
   <div class="try fill">
     <div>
@@ -113,6 +191,15 @@
     </div>
     <div class="window"><b>강의용으로 미리 만든 예시 앱</b><iframe src="../demo/02/quiz.html" title="배드민턴 규칙 퀴즈"></iframe></div>
   </div>
+</section>
+
+<section class="scene" data-part="2-2">
+  <h2>학생에게 주기 전에 세 가지를 확인합니다</h2>
+  <ol class="goals body">
+    <li><b>1</b><span>정답이 맞는가?<small>교과서나 공식 규칙과 견주어 본다</small></span></li>
+    <li data-step><b>2</b><span>정답이 하나뿐인가?<small>다른 보기도 맞을 수 있는지 살핀다</small></span></li>
+    <li data-step><b>3</b><span>끝까지 풀리는가?<small>일부러 틀려 보고, 점수와 다시 하기도 눌러 본다</small></span></li>
+  </ol>
 </section>
 
 <section class="scene" data-part="2-2">
@@ -192,6 +279,24 @@
   </div>
 </section>
 
+<section class="scene" data-part="2-3">
+  <h2>찾기 쉬운 곳에, 알아보기 쉬운 이름으로 저장합니다</h2>
+  <div class="two body">
+    <div class="tree">
+      <p>문서</p>
+      <p class="d1">바이브코딩</p>
+      <p class="d2">배드민턴퀴즈_1.html<small>처음 만든 파일</small></p>
+      <p class="d2" data-step>배드민턴퀴즈_2.html<small>제한 시간을 넣은 파일</small></p>
+      <p class="d2" data-step>배드민턴퀴즈_3.html<small>틀린 문제 다시 풀기를 넣은 파일</small></p>
+    </div>
+    <ul class="dots">
+      <li>연수용 폴더를 하나 만들어 모아 둔다</li>
+      <li data-step>고칠 때마다 번호를 올려 새로 저장한다</li>
+      <li data-step>새 파일이 잘못되면 앞 번호 파일로 돌아간다</li>
+    </ul>
+  </div>
+</section>
+
 <section class="scene" data-part="2-3" id="desk">
   <h2>저장한 파일을 더블클릭하면 인터넷 창이 열립니다</h2>
   <div class="try fill">
@@ -207,11 +312,36 @@
 </section>
 
 <section class="scene" data-part="2-3">
+  <h2>파일이 잘 안 열릴 때는 이렇게 확인합니다</h2>
+  <table class="body">
+    <thead><tr><th style="width:36%">이럴 때</th><th>이렇게 해 보세요</th></tr></thead>
+    <tbody>
+      <tr><td><b>메모장으로 열린다</b></td><td data-step>이름 끝이 .txt인지 보고 .html로 바꾼다</td></tr>
+      <tr><td><b>화면이 하얗기만 하다</b></td><td data-step>코드가 &lt;/html&gt;까지 복사됐는지 확인한다</td></tr>
+      <tr><td><b>한글이 깨져 보인다</b></td><td data-step>인코딩을 UTF-8로 골라 다시 저장한다</td></tr>
+      <tr><td><b>다른 프로그램으로 열린다</b></td><td data-step>오른쪽 클릭, 연결 프로그램에서 인터넷 창을 고른다</td></tr>
+      <tr><td><b>고친 내용이 안 보인다</b></td><td data-step>저장했는지 확인하고 새로고침(F5)을 누른다</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="scene" data-part="2-3">
   <h2>아직 내 컴퓨터에서만 보입니다</h2>
   <div class="places body">
     <div><h3>내 컴퓨터</h3><p class="url"><b>열림</b>C:/Users/선생님/Downloads/퀴즈.html</p></div>
     <div data-step><h3>같은 주소를 받은 학생의 휴대폰</h3><p class="url bad"><b>안 열림</b>C:/Users/선생님/Downloads/퀴즈.html</p><p>이 주소는 내 컴퓨터 안의 위치라서 다른 기기에서는 찾을 수 없다.</p></div>
     <p class="define" data-step>주소 하나로 모두가 열게 하려면 파일을 <b>인터넷에 올려야</b> 한다. 6차시에서 직접 올려 본다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="2-3">
+  <h2>내 파일을 직접 확인해 봅시다</h2>
+  <div class="check body">
+    <button class="pick" data-step><span>파일 이름이 .html로 끝난다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span>더블클릭하면 인터넷 창에서 열린다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span>주소창에 내 컴퓨터 안의 위치가 보인다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span>인터넷 연결을 끊고 새로고침해도 열린다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span>다섯 문제를 끝까지 풀 수 있다</span><b></b><em>확인했습니다</em></button>
   </div>
 </section>
 
