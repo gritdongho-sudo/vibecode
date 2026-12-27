@@ -350,4 +350,61 @@ td code{font-size:1.5rem;color:#152a94}
 .patch .window{height:330px}.patch .code,.ends{font-size:14px}.answer>p,.answer code,.acts .go{font-size:15px}.acts .go{min-height:44px}
 .flow li+li:before{left:50%;top:-14px;transform:rotate(135deg)}
 }
+/* 8차시 */
+.bins.pair{grid-template-columns:1fr 1fr}
+.routes{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start}
+.routes>div{border:2px solid var(--line);border-radius:1rem;padding:1.3rem 1.5rem}
+.routes .good{border-color:var(--green);background:var(--wash)}
+.routes h3{font-size:1.6rem;margin-bottom:.8rem}
+.routes ol{counter-reset:r;display:grid;gap:.55rem}
+.routes li{counter-increment:r;font-size:1.5rem;line-height:1.4;display:grid;grid-template-columns:2.2rem 1fr}
+.routes li:before{content:counter(r);font-weight:700;color:var(--green)}
+.same{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.cells{font-size:1.3rem;table-layout:fixed}
+.cells td{border:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.cells td:first-child{width:2.6rem;text-align:center;color:var(--soft);background:#f2f5f3}
+.cells td:nth-child(2){width:6rem}
+.cells tr:first-child td{text-align:center;color:var(--soft);background:#f2f5f3}
+.paper{padding:1.2rem 1.5rem;font-size:1.4rem;line-height:1.55;overflow:auto;display:grid;gap:.7rem;align-content:start}
+.paper h3{font-size:1.8rem;line-height:1.3}.paper h3.no,b.no{color:var(--red)}
+#sampleBody,.lines{white-space:pre-wrap}
+.scene .two>.docbox{display:grid;gap:0;justify-items:stretch;height:auto}
+.address{font-size:1.75rem;line-height:1.7;border:2px solid var(--ink);border-radius:1rem;padding:.8rem 1.4rem;overflow-wrap:anywhere;word-break:break-all}
+.address mark{background:none;color:inherit;border-radius:.3rem;transition:background .3s}
+.address.on mark{background:#bfe3cd;font-weight:700}
+.found{font-size:1.5rem;margin-top:.9rem;overflow-wrap:anywhere}.found b{color:var(--green)}
+.share{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.share>div{display:grid;gap:.9rem}.share h3{font-size:1.5rem}
+.seg{display:flex;flex-wrap:wrap;gap:.6rem}
+.seg button{border:2px solid var(--ink);border-radius:.5rem;padding:.5rem 1.1rem;font-size:1.4rem;font-weight:600}
+.seg button:hover:not(:disabled){background:var(--wash)}
+.seg [aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.seg [aria-pressed=true]:hover:not(:disabled){background:#0b472f}
+.seg button:disabled{border-color:var(--line);background:#fff;color:#7d8a83;cursor:default}
+.can li{display:flex;justify-content:space-between;font-size:1.8rem;font-weight:600;border-bottom:1px solid var(--line);padding:.8rem .3rem}
+.can li:after{content:"할 수 있습니다";color:var(--green)}.can .no{color:var(--soft)}.can .no:after{content:"할 수 없습니다";color:var(--red)}
+.verdict{font-size:1.5rem;line-height:1.5;min-height:4.5rem}.verdict.bad{color:var(--red);font-weight:700}
+.relay .stop{border-color:var(--red);background:var(--redwash)}.relay .stop svg{fill:var(--red)}
+.quote mark,.read mark{background:#bfe3cd;color:inherit;border-radius:.3rem;padding:0 .2em}
+.maker{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto minmax(0,1fr);gap:1rem 1.6rem}
+.maker>.fill-in{grid-column:1/-1;margin:0}.maker .fill-in span{color:var(--green);font-weight:700}
+.maker .code{font-size:1.08rem;line-height:1.5;overflow:auto;white-space:pre;overflow-wrap:normal}
+.read p.define{font-size:1.6rem;color:inherit}.read p.define b{display:inline;font-size:inherit;color:inherit}
+.spots .pick,.spots .pick.on{font:inherit;border-radius:.3rem;padding:0 .15em}
+.spots .pick:hover{background:var(--wash)}.spots .pick.on{outline:.22rem solid var(--red);background:var(--redwash)}
+.spots .big{font-size:2.3rem;font-weight:700;justify-self:start}.spots .red{color:var(--red)}.spots .bold{font-weight:700}
+.spots svg{height:3.6rem;width:auto;vertical-align:middle}
+#diff .paper{gap:1rem}
+.paper.edit{grid-template-rows:auto minmax(0,1fr);align-content:stretch;overflow:hidden}
+.paper input,.paper textarea{font:inherit;border:0;border-bottom:2px dashed var(--grid);padding:.1rem .2rem;width:100%;background:none;color:inherit;resize:none}
+.paper input{font-size:1.8rem;font-weight:700}
+.window>b .refresh{float:right;font-size:1.05rem;padding:.05rem .9rem}
+.scene p.state{font-size:1.4rem;font-weight:700}
+@media(min-width:901px){.layers .both.state{margin-top:-1rem}#sync .layers,#wrong .layers,#diff .layers{grid-template-rows:minmax(0,1fr) auto}}
+@media(max-width:900px){
+.bins.pair,.routes,.same,.share,.maker{grid-template-columns:minmax(0,1fr);gap:14px}
+.routes li,.paper,.address,.found,.verdict,.scene p.state{font-size:16px}.routes li{grid-template-columns:26px 1fr}
+.cells{font-size:14px}.seg button{font-size:16px;min-height:44px}.can li{font-size:17px}
+.maker .window{height:320px}.maker .code{font-size:13px}.paper textarea{height:200px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
