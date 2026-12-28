@@ -497,8 +497,8 @@ td code{font-size:1.5rem;color:#152a94}
 .wire.on{border-color:var(--green);border-top-style:solid}
 .net+.pickrow{justify-content:center}.net~.verdict{text-align:center;min-height:0;font-size:1.7rem;font-weight:600}
 .pickrow .seg+b{margin-left:1.6rem}
-.sort .card:has(.pic){display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:1.6rem;text-align:left}
-.sort .card .pic{grid-row:1/3;width:5.4rem;height:5.4rem}
+.sort .card:has(>.pic){display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:1.6rem;text-align:left}
+.sort .card>.pic{grid-row:1/3;width:5.4rem;height:5.4rem}
 .bins button:has(.pic){display:flex;align-items:center;justify-content:center;gap:.8rem}.bins button .pic{width:3.4rem;height:3.4rem;background:#fff;border-radius:.5rem;padding:.25rem}
 .bins.four button{font-size:1.4rem}
 .bins li:has(.pic){display:flex;align-items:center;gap:.6rem;padding-block:.4rem}.bins li:has(.pic):before{top:calc(50% - .65rem)}.bins li .pic{width:2.6rem;height:2.6rem}
@@ -534,7 +534,7 @@ table:not(.matrix) td:has(>.pic){position:relative;padding-left:5.2rem;white-spa
 .say3{display:grid}.say3 .pic,.picsteps .pic,.remedy .pic{width:44px;height:44px}
 .remedy li{grid-template-columns:44px 1fr;gap:4px 12px;font-size:16px}
 .node{width:92px;font-size:14px}.node .pic{width:76px;height:76px}.net{gap:4px}.net~.verdict{font-size:16px}.pickrow .seg+b{margin:0}
-.sort .card .pic{width:48px;height:48px}.bins li .pic,.bins button .pic{width:34px;height:34px}.vote .pic{width:56px;height:56px}
+.sort .card>.pic{width:48px;height:48px}.bins li .pic,.bins button .pic{width:34px;height:34px}.vote .pic{width:56px;height:56px}
 .lines5 .pic,.check .pic,.can .pic,h3 .pic{width:38px;height:38px}.read p .pic,.matrix td .pic,.matrix th .pic{width:44px;height:44px}.matrix td,.matrix th{font-size:15px}
 table:not(.matrix) td:has(>.pic){padding-left:40px;white-space:normal}table:not(.matrix) td>.pic{width:30px;height:30px;left:2px}td code{white-space:normal;overflow-wrap:anywhere}.stage3 .paper>.pic{width:64px;height:64px}.menubar{flex-wrap:wrap;font-size:14px}.drop{font-size:15px;top:76px}
 }
@@ -553,7 +553,7 @@ table:not(.matrix) td:has(>.pic){padding-left:40px;white-space:normal}table:not(
 .window>b .tap{padding-block:0;line-height:1.1;margin-block:-.2em}
 .window>b .tap .pic,.tap .pic{width:1.35em;height:1.35em;margin:0}
 .sort .card,.letter:has(.tap){position:relative}
-.card .tap{position:absolute;right:1rem;top:.8rem;margin:0;font-size:1.2rem}.card.finish .tap{display:none}
+.card .tap{position:absolute;right:1.2rem;top:-1.1rem;margin:0;font-size:1.2rem}.card.finish .tap{display:none}
 .letter .tap{position:absolute;right:1.2rem;top:-1.1rem;margin:0;font-size:1.2rem}
 #file{outline:.28rem solid var(--tap);outline-offset:.2rem;border-radius:.6rem}
 .check .pick{grid-template-columns:2.4rem 1fr auto 17rem}
@@ -565,5 +565,5 @@ table:not(.matrix) td:has(>.pic){padding-left:40px;white-space:normal}table:not(
 .hand:before{content:"";position:absolute;left:-1.3rem;top:-1.3rem;width:2.6rem;height:2.6rem;border-radius:50%;border:.28rem solid var(--tapdark);animation:ripple 1.1s ease-out infinite}
 @keyframes tapping{50%{transform:translate(.7rem,.9rem)}}
 @keyframes ripple{0%{transform:scale(.3);opacity:1}70%,100%{transform:scale(1.25);opacity:0}}
-@media(max-width:900px){.tap,.card .tap,.letter .tap{font-size:13px}.card .tap{position:static;grid-column:1/-1;justify-self:center}.hand .pic{width:44px;height:44px}.check .pick{grid-template-columns:26px 1fr auto}.check .pick:before{width:24px;height:24px}.check .pick em{grid-column:2/-1}}
+@media(max-width:900px){.tap,.card .tap,.letter .tap{font-size:13px}.card .tap{top:-13px;right:12px}.hand .pic{width:44px;height:44px}.check .pick{grid-template-columns:26px 1fr auto}.check .pick:before{width:24px;height:24px}.check .pick em{grid-column:2/-1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
