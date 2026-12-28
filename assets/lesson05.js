@@ -26,11 +26,22 @@ function drawSheet(table, rows, fresh = false) {
 
 // 5-1 파일이 있는 곳
 const where = { place: 0, power: 0 };
+function drawNode(id, pic, hasFile, text, good) {
+  $(id).querySelector('use').setAttribute('href', `#p-${pic}`);
+  $(id).classList.toggle('file', !!hasFile);
+  $(id).querySelector('span').textContent = text;
+  $(id).querySelector('span').className = good ? 'yes' : 'no';
+}
 function drawWhere() {
   segment($('#place'), where.place);
   segment($('#power'), where.power);
-  $('#opens').children[0].className = where.power ? 'no' : 'yes';
-  $('#opens').children[1].className = where.place ? 'yes' : 'no';
+  const { place, power } = where;
+  drawNode('#nLaptop', power ? 'laptopoff' : 'laptop', !place, power ? '안 열립니다' : '열립니다', !power);
+  drawNode('#nServer', 'server', place, place ? '항상 켜짐' : '비어 있음', place);
+  drawNode('#nPhone', place ? 'phoneok' : 'phoneno', false, place ? '열립니다' : '안 열립니다', place);
+  $('#nServer').classList.toggle('dim', !place);
+  $('#w1').classList.toggle('on', !!place && !power);
+  $('#w2').classList.toggle('on', !!place);
   $('#whereSay').textContent = where.place
     ? (where.power ? '내 노트북이 꺼져 있어도 학생은 엽니다. 서버가 켜져 있기 때문입니다.' : '서버는 인터넷에 이어져 있어 학생도 주소로 찾아옵니다.')
     : (where.power ? '노트북을 끄면 나도 열 수 없습니다.' : '노트북이 켜져 있어도 학생은 내 컴퓨터 안의 파일을 찾아올 수 없습니다.');
@@ -71,14 +82,15 @@ $('#play').addEventListener('steps', e => {
 });
 
 // 5-2 한 바퀴
+const draw = name => `<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-${name}"/></svg>`;
 const loopForm = '<h3>이름 적기</h3><p class="blank">학생01</p><p><span class="go">저장</span></p>';
 const loop = [
   ['', '', "학생이 웹앱 주소를 누릅니다. 아직 화면이 비어 있습니다.", -1],
-  ['', '<pre class="code">doGet()</pre><p>화면을 보내 줍니다</p>', "1단계. 안내원 doGet이 깨어나 index.html을 보내 줍니다.", 1],
+  ['', draw('guide') + '<pre class="code">doGet()</pre><p>화면을 보내 줍니다</p>', "1단계. 안내원 doGet이 깨어나 index.html을 보내 줍니다.", 1],
   [loopForm, '', "2단계. 학생이 이름을 쓰고 저장을 누릅니다. 무전기 google.script.run이 code.gs를 부릅니다.", 0],
-  [loopForm, '<pre class="code">saveName(\'학생01\')</pre><p>이름을 받았습니다</p>', "3단계. code.gs가 무전을 받고 내 허락을 받은 권한으로 시트를 엽니다.", 1],
-  [loopForm, '<pre class="code">appendRow([...])</pre><p>한 줄을 적습니다</p>', "3단계. 시트 맨 아래에 이름이 적힙니다.", 2],
-  [loopForm + '<p class="toast">저장했습니다</p>', '<p>끝났다고 알렸습니다</p>', "4단계. 끝났다는 무전이 돌아오고 화면에 '저장했습니다'가 나옵니다.", 0]
+  [loopForm, draw('radio') + '<pre class="code">saveName(\'학생01\')</pre><p>이름을 받았습니다</p>', "3단계. code.gs가 무전을 받고 내 허락을 받은 권한으로 시트를 엽니다.", 1],
+  [loopForm, draw('pencil') + '<pre class="code">appendRow([...])</pre><p>한 줄을 적습니다</p>', "3단계. 시트 맨 아래에 이름이 적힙니다.", 2],
+  [loopForm + '<p class="toast">저장했습니다</p>', draw('bell') + '<p>끝났다고 알렸습니다</p>', "4단계. 끝났다는 무전이 돌아오고 화면에 '저장했습니다'가 나옵니다.", 0]
 ];
 $('#loop').addEventListener('steps', e => {
   const [screen, code, say, active] = loop[e.detail];
@@ -120,6 +132,9 @@ $('#forms').addEventListener('steps', e => {
   pickClub([0, 2, 0][e.detail]);
   drawAnswers();
 });
+
+const mock = $('#menuMock');
+mock.closest('.scene').addEventListener('steps', e => { mock.dataset.at = e.detail; });
 
 $('#places').addEventListener('steps', e => document.querySelectorAll('#editor [data-n]').forEach(x => {
   x.classList.toggle('seen', +x.dataset.n <= e.detail);

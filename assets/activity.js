@@ -4,6 +4,12 @@ const forwardKeys = `<script>addEventListener('keydown',e=>{if(['ArrowRight','Ar
 const base = 'body{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif}';
 const zoom = (frame, width) => `html{zoom:${Math.max(1, frame.clientWidth / width)}}`;
 
+const picture = name => {
+  const box = document.createElement('template');
+  box.innerHTML = name ? `<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-${name}"/></svg>` : '';
+  return box.content;
+};
+
 // 찾기 놀이: 맞는 칸을 누르거나 방향키를 누르면 다음 문제로 간다
 document.querySelectorAll('.sort').forEach(sort => {
   const items = sort.dataset.items.split('|').map(x => x.split('~'));
@@ -14,13 +20,15 @@ document.querySelectorAll('.sort').forEach(sort => {
     done = e.detail;
     bins.forEach(bin => bin.nextElementSibling.replaceChildren(...items.slice(0, done)
       .filter(([kind]) => kind === bin.dataset.bin)
-      .map(([, text]) => {
+      .map(([, text, pic]) => {
         const li = document.createElement('li');
-        li.textContent = text;
+        li.append(picture(pic), text);
         if (text === items[done - 1][1]) li.className = 'new';
         return li;
       })));
     card.querySelector('p').textContent = done < items.length ? items[done][1] : '모두 찾았습니다!';
+    card.querySelector('.pic')?.remove();
+    card.prepend(picture(done < items.length ? items[done][2] : items[0][2] && 'check'));
     card.querySelector('.left').textContent = `${Math.min(done + 1, items.length)} / ${items.length}`;
     card.classList.remove('miss');
     card.classList.toggle('finish', done === items.length);
