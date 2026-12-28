@@ -23,6 +23,27 @@ $('#prompt').addEventListener('steps', e => $('#ptext').querySelectorAll('span')
   if (i === Math.max(0, e.detail - 1)) $('#ptext').scrollTop = part.offsetTop - $('#ptext').offsetTop - 12;
 }));
 
+// 6-2 코드에 적힌 이름과 파일 이름 맞추기
+const fileNames = ['index', 'quiz'];
+let naming = [0, 0];
+function drawNaming() {
+  const [code, file] = naming.map(i => fileNames[i]);
+  segment($('#nameA'), naming[0]);
+  segment($('#nameB'), naming[1]);
+  const mark = document.createElement('mark');
+  mark.textContent = code;
+  $('#nameCode').replaceChildren("HtmlService\n  .createHtmlOutputFromFile('", mark, "')");
+  $('#nameFile').textContent = `${file}.html`;
+  const same = code === file;
+  $('#nameFile').classList.toggle('miss', !same);
+  $('#nameSay').textContent = !same ? `화면이 열리지 않습니다. 코드는 ${code} 파일을 찾는데 ${file} 파일만 있습니다.`
+    : code === 'index' ? '화면이 열립니다. 두 이름이 같습니다.' : '화면이 열립니다. index가 아니어도 두 이름이 같으면 됩니다.';
+  $('#nameSay').className = `both state ${same ? 'good' : ''}`;
+}
+onSegment('#nameA', v => { naming[0] = v; drawNaming(); });
+onSegment('#nameB', v => { naming[1] = v; drawNaming(); });
+$('#naming').closest('.scene').addEventListener('steps', e => { naming = [[0, 0], [0, 1], [1, 1], [0, 0]][e.detail]; drawNaming(); });
+
 document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => copyTo(b, $(`#${b.dataset.copy}`).textContent)));
 document.querySelectorAll('.asks .go').forEach(b => b.addEventListener('click', () => copyTo(b, b.previousElementSibling.textContent)));
 

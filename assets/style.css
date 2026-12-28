@@ -471,6 +471,8 @@ td code{font-size:1.5rem;color:#152a94}
 .picsteps.small{gap:.9rem}.picsteps.small li{font-size:1.45rem}.picsteps.small .pic{width:3.8rem;height:3.8rem}
 .maker.three{grid-template-rows:minmax(0,1fr) auto}
 .maker .both{grid-column:1/-1;padding-right:9rem}
+#naming mark{background:#bfe3cd;color:inherit;border-radius:.3rem;padding:0 .2em;font-weight:700}
+.fileTag{border:2px solid var(--green);background:var(--wash);border-radius:.6rem;padding:.9rem 1.2rem;font-size:1.7rem;font-weight:700;color:var(--green)}.fileTag.miss{border-color:var(--red);background:var(--redwash);color:var(--red)}
 .deploy{position:relative;font-size:1.35rem;overflow:hidden}
 .deploy .tools{display:flex;gap:1rem;padding:.9rem 1.2rem;border-bottom:1px solid var(--line)}
 .deploy .tools span{border:1px solid var(--line);border-radius:.4rem;padding:.25rem .9rem}
@@ -482,7 +484,7 @@ td code{font-size:1.5rem;color:#152a94}
 .dialog .address{font-size:1.15rem;padding:.4rem .8rem}
 #access .node{width:17rem}#access .net{gap:3rem}
 #version .blank{border:2px solid var(--ink);border-radius:.4rem;padding:.3rem .8rem;color:var(--soft)}
-@media(min-width:901px){#version{grid-template-rows:minmax(0,1fr) auto}}
+@media(min-width:901px){#version,#naming{grid-template-rows:minmax(0,1fr) auto}}
 @media(max-width:900px){.promptlay{grid-template-columns:minmax(0,1fr);gap:14px}.promptlay .window,.layers .window:has(.deploy){height:340px}.ptext,.deploy,.picsteps.small li{font-size:15px}.dialog h3{font-size:18px}.dialog .address{font-size:13px}.maker .both{padding:0}#access .node{width:104px}#access .net{gap:6px}.cells.wide{font-size:12px}}
 
 /* 그림 */
@@ -506,7 +508,7 @@ td code{font-size:1.5rem;color:#152a94}
 .vs .dark{border-color:#24302a;background:#24302a;color:#fff}
 .vs .big{display:flex;justify-content:center;gap:1.8rem}.vs .big .pic{width:9.6rem;height:9.6rem}.vs .big:has(+.chain) .pic{width:8.4rem;height:8.4rem}
 .vs .cap{font-size:1.45rem;line-height:1.4}.vs .address{font-size:1.5rem;padding:.2rem 1rem;border-radius:2rem;background:#fff;justify-self:center}
-.big+.mini li:before{display:none}
+.big+.mini li:before,.chain.mini.flat li+li:before{display:none}
 .say3{display:flex;justify-content:space-between;gap:1.4rem;border-top:3px solid var(--ink);padding-top:1.2rem}
 .say3 li{display:flex;align-items:center;gap:.8rem;font-size:1.4rem;font-weight:600;line-height:1.35}.say3 .pic{width:4rem;height:4rem}
 .remedy{display:grid;gap:.7rem}
