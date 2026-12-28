@@ -25,7 +25,7 @@ hand.innerHTML = cuePic('hand');
 document.body.append(hand);
 
 const order = ['input:placeholder-shown, #who', 'button.go, a.go, #file', '.seg button[aria-pressed="false"]', '.check .pick:not(.on)', '.reset[data-copy]'];
-const inOrder = '.acts, #first, #forms, .check'; // 차례대로 눌러야 하는 화면
+const inOrder = '.acts, #first, #forms, #version, .check'; // 차례대로 눌러야 하는 화면
 let used = new Set();
 let cueScene = null;
 const canClick = x => !x.disabled && !used.has(x) && x.checkVisibility({ visibilityProperty: true });
@@ -35,11 +35,19 @@ function cueTarget() {
   if (scene.classList.contains('full')) return;
   if (used.size && !scene.matches(inOrder) && !scene.querySelector(inOrder)) return;
   if (scene.querySelector('#syncState.good')) return;
+  if (scene.querySelector('#version')) return versionCue();
   for (const kind of order) {
     if (used.size && kind.startsWith('.seg')) continue;
     const found = [...scene.querySelectorAll(kind)].find(canClick);
     if (found) return found;
   }
+}
+// 6차시: 고치기, 새로고침, 새 버전 배포, 새로고침 차례로 가리킨다
+function versionCue() {
+  const { code, live, seen } = ver;
+  if (!code) return $('#verEdit');
+  if (live !== seen) return $('#verReload');
+  if (!live) return $('#verSay').textContent === says.old ? $('#verDeploy') : $('#verReload');
 }
 function moveHand() {
   const target = cueTarget();

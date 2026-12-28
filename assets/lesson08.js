@@ -1,15 +1,3 @@
-const copyTo = async (button, text) => {
-  const label = button.textContent;
-  try {
-    await navigator.clipboard.writeText(text);
-    button.textContent = '복사됨';
-  } catch {
-    button.textContent = '직접 골라 복사하세요';
-  }
-  setTimeout(() => button.textContent = label, 2000);
-};
-const segment = (box, value) => box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === String(value)));
-
 // 8-1 안내문 예시
 const sample = `이번 주 안내입니다.
 

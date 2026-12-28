@@ -1,29 +1,3 @@
-const copyTo = async (button, text) => {
-  const label = button.textContent;
-  try {
-    await navigator.clipboard.writeText(text);
-    button.textContent = '복사됨';
-  } catch {
-    button.textContent = '직접 골라 복사하세요';
-  }
-  setTimeout(() => button.textContent = label, 2000);
-};
-const segment = (box, value) => box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === String(value)));
-const onSegment = (id, act) => $(id).addEventListener('click', e => { if (e.target.dataset.v) act(+e.target.dataset.v); });
-// 시트 모양 표: 마지막에 더한 줄을 강조한다
-function drawSheet(table, rows, fresh = false) {
-  table.replaceChildren(...[['', 'A', 'B', 'C'].slice(0, rows[0].length + 1), ...rows.map((r, i) => [i + 1, ...r])].map((cells, i) => {
-    const tr = document.createElement('tr');
-    if (fresh && i === rows.length) tr.className = 'new';
-    tr.append(...cells.map(c => {
-      const td = document.createElement('td');
-      td.textContent = c;
-      return td;
-    }));
-    return tr;
-  }));
-}
-
 // 5-1 파일이 있는 곳
 const where = { place: 0, power: 0 };
 function drawNode(id, pic, hasFile, text, good) {
