@@ -71,7 +71,7 @@
   <div class="trio fill">
     <div class="window"><b>HTML만: 글자와 칸</b><iframe title="HTML만 있는 설문지"></iframe></div>
     <div class="window" data-step><b>CSS 추가: 색과 크기</b><iframe title="CSS를 더한 설문지"></iframe></div>
-    <div class="window" data-step><b>JS 추가: 제출을 눌러 보세요</b><iframe title="JS까지 더한 설문지"></iframe></div>
+    <div class="window" data-step><b>JS 추가: 제출을 눌러 보세요</b><iframe data-tap title="JS까지 더한 설문지"></iframe></div>
   </div>
 </section>
 
@@ -98,7 +98,7 @@
       <div data-step><h3>CSS <q>"제목은 초록색, 이름은 카드처럼 꾸며 줘."</q></h3><pre class="code"></pre></div>
       <div data-step><h3>JS <q>"누르면 스티커가 하나씩 올라가게 해 줘."</q></h3><pre class="code"></pre></div>
     </div>
-    <div class="window"><b id="layerName"></b><iframe id="layerRun" title="코드 실행 결과"></iframe></div>
+    <div class="window"><b id="layerName"></b><iframe data-tap id="layerRun" title="코드 실행 결과"></iframe></div>
   </div>
 </section>
 
@@ -370,5 +370,6 @@ get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요.
 <script src="../assets/lesson.js"></script>
 <script src="../assets/activity.js"></script>
 <script src="../assets/lesson03.js"></script>
+<script src="../assets/cue.js"></script>
 </body>
 </html>

@@ -538,4 +538,32 @@ table:not(.matrix) td:has(>.pic){position:relative;padding-left:5.2rem;white-spa
 .lines5 .pic,.check .pic,.can .pic,h3 .pic{width:38px;height:38px}.read p .pic,.matrix td .pic,.matrix th .pic{width:44px;height:44px}.matrix td,.matrix th{font-size:15px}
 table:not(.matrix) td:has(>.pic){padding-left:40px;white-space:normal}table:not(.matrix) td>.pic{width:30px;height:30px;left:2px}td code{white-space:normal;overflow-wrap:anywhere}.stage3 .paper>.pic{width:64px;height:64px}.menubar{flex-wrap:wrap;font-size:14px}.drop{font-size:15px;top:76px}
 }
+/* 누르는 곳 */
+:root{--tap:#f4c04e;--tapdark:#c08a1c}
+.scene :is(.go,.bins button,.seg button[aria-pressed=false],.say button[aria-pressed=false]):not(:disabled){box-shadow:0 0 0 .24rem var(--tap),0 .5rem 0 .24rem var(--tapdark);transition:transform .1s,box-shadow .1s}
+.scene :is(.go,.bins button,.seg button[aria-pressed=false],.say button[aria-pressed=false]):not(:disabled):active{transform:translateY(.4rem);box-shadow:0 0 0 .24rem var(--tap),0 .1rem 0 .24rem var(--tapdark)}
+.scene .window>b .go,.scene .acts .go,.scene .asks .go{box-shadow:0 0 0 .2rem var(--tap),0 .32rem 0 .2rem var(--tapdark)}
+.scene .bins>div:has(>button){overflow:visible}.scene .bins button{border-radius:.8rem .8rem 0 0}
+.scene .sort:has(.card.finish) .bins button:not(:disabled){box-shadow:none;cursor:default}
+.scene .reset,.scene .define>a,.scene .note>a{background:var(--tap);color:var(--ink);text-decoration:none;font-weight:700;border-radius:.4rem;padding:.05rem .8rem;box-shadow:0 .2rem 0 var(--tapdark)}
+.scene :is(input,select):not([type=checkbox]):not([type=radio]){box-shadow:0 0 0 .24rem var(--tap)}
+.scene .paper.edit input{box-shadow:none}.paper.edit{padding-block:.6rem;gap:.3rem;line-height:1.45}.paper.edit textarea{line-height:1.45}
+.window.live{outline:.28rem solid var(--tap);outline-offset:0}
+.tap{display:inline-flex;align-items:center;gap:.3em;background:var(--tap);color:var(--ink);font:700 1.05rem/1.3 "IBM Plex Sans KR",sans-serif;border-radius:.4rem;padding:.12em .6em;margin-left:.7em;vertical-align:middle;white-space:nowrap}
+.window>b .tap{padding-block:0;line-height:1.1;margin-block:-.2em}
+.window>b .tap .pic,.tap .pic{width:1.35em;height:1.35em;margin:0}
+.sort .card,.letter:has(.tap){position:relative}
+.card .tap{position:absolute;right:1rem;top:.8rem;margin:0;font-size:1.2rem}.card.finish .tap{display:none}
+.letter .tap{position:absolute;right:1.2rem;top:-1.1rem;margin:0;font-size:1.2rem}
+#file{outline:.28rem solid var(--tap);outline-offset:.2rem;border-radius:.6rem}
+.check .pick{grid-template-columns:2.4rem 1fr auto 17rem}
+.check .pick:before{content:"";width:2.2rem;height:2.2rem;border:.2rem solid var(--ink);border-radius:.4rem;box-shadow:0 0 0 .22rem var(--tap);background:#fff center/80% no-repeat}
+.check .pick.on:before{background-color:var(--green);border-color:var(--green);box-shadow:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12l6 6L20 6' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E")}
+.check .wrong.on:before{background-color:var(--red);border-color:var(--red);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 5l14 14M19 5L5 19' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E")}
+.hand{position:fixed;left:0;top:0;z-index:5;pointer-events:none}.hand[hidden]{display:none}
+.hand .pic{width:3.4rem;height:3.4rem;margin:-.2rem 0 0 -1rem;animation:tapping 1.1s ease-in-out infinite;filter:drop-shadow(0 .15rem .2rem #0005)}
+.hand:before{content:"";position:absolute;left:-1.3rem;top:-1.3rem;width:2.6rem;height:2.6rem;border-radius:50%;border:.28rem solid var(--tapdark);animation:ripple 1.1s ease-out infinite}
+@keyframes tapping{50%{transform:translate(.7rem,.9rem)}}
+@keyframes ripple{0%{transform:scale(.3);opacity:1}70%,100%{transform:scale(1.25);opacity:0}}
+@media(max-width:900px){.tap,.card .tap,.letter .tap{font-size:13px}.card .tap{position:static;grid-column:1/-1;justify-self:center}.hand .pic{width:44px;height:44px}.check .pick{grid-template-columns:26px 1fr auto}.check .pick:before{width:24px;height:24px}.check .pick em{grid-column:2/-1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}

@@ -48,8 +48,8 @@
 <section class="scene" data-part="4-1" id="kinds">
   <h2>AI가 만들어도 오류는 분명히 생깁니다</h2>
   <div class="layers even fill">
-    <div class="window"><b>작동하지 않는 오류: 버튼을 눌러도 반응이 없습니다</b><iframe data-app="dead" title="버튼이 반응하지 않는 앱"></iframe></div>
-    <div class="window" data-step><b>내 뜻과 다른 오류: 10초를 거꾸로 세어 달라고 했습니다</b><iframe data-app="timer" title="거꾸로 세지 않는 타이머"></iframe></div>
+    <div class="window"><b>작동하지 않는 오류: 버튼을 눌러도 반응이 없습니다</b><iframe data-tap data-app="dead" title="버튼이 반응하지 않는 앱"></iframe></div>
+    <div class="window" data-step><b>내 뜻과 다른 오류: 10초를 거꾸로 세어 달라고 했습니다</b><iframe data-tap data-app="timer" title="거꾸로 세지 않는 타이머"></iframe></div>
   </div>
 </section>
 
@@ -93,7 +93,7 @@
       <div data-step><h3>실제 결과</h3><p class="order bad">95, 9, 80, 100</p></div>
       <p class="note" data-step>숫자를 글자로 여기고 첫 글자부터 견주어서 생긴 오류입니다.</p>
     </div>
-    <div class="window"><b>오류를 일부러 넣은 연습용 앱</b><iframe data-app="sort" title="점수 정렬 앱"></iframe></div>
+    <div class="window"><b>오류를 일부러 넣은 연습용 앱</b><iframe data-tap data-app="sort" title="점수 정렬 앱"></iframe></div>
   </div>
 </section>
 
@@ -291,7 +291,7 @@
 <section class="scene" data-part="4-3" id="watch">
   <h2>제출하기를 눌러 오류를 찾아봅시다</h2>
   <div class="layers even fill">
-    <div class="window"><b>오류를 일부러 넣은 연습용 앱</b><iframe id="broken" title="오류가 있는 앱"></iframe></div>
+    <div class="window"><b>오류를 일부러 넣은 연습용 앱</b><iframe data-tap id="broken" title="오류가 있는 앱"></iframe></div>
     <div class="window"><b>오류 알림 창: 실제로 난 오류를 옮겨 보여 줍니다</b><ul id="console" aria-live="polite"></ul></div>
     <p class="note both">실제 F12로 보려면 <a href="../demo/04/broken.html" target="_blank" rel="noopener">연습용 앱을 새 창으로 열기</a></p>
   </div>
@@ -446,5 +446,6 @@
 <script src="../assets/lesson.js"></script>
 <script src="../assets/activity.js"></script>
 <script src="../assets/lesson04.js"></script>
+<script src="../assets/cue.js"></script>
 </body>
 </html>

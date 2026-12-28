@@ -27,7 +27,7 @@ document.querySelectorAll('.sort').forEach(sort => {
         return li;
       })));
     card.querySelector('p').textContent = done < items.length ? items[done][1] : '모두 찾았습니다!';
-    card.querySelector('.pic')?.remove();
+    card.querySelector(':scope > .pic')?.remove();
     card.prepend(picture(done < items.length ? items[done][2] : items[0][2] && 'check'));
     card.querySelector('.left').textContent = `${Math.min(done + 1, items.length)} / ${items.length}`;
     card.classList.remove('miss');
