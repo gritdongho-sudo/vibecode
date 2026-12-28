@@ -487,6 +487,16 @@ td code{font-size:1.5rem;color:#152a94}
 @media(min-width:901px){#version,#naming{grid-template-rows:minmax(0,1fr) auto}}
 @media(max-width:900px){.promptlay{grid-template-columns:minmax(0,1fr);gap:14px}.promptlay .window,.layers .window:has(.deploy){height:340px}.ptext,.deploy,.picsteps.small li{font-size:15px}.dialog h3{font-size:18px}.dialog .address{font-size:13px}.maker .both{padding:0}#access .node{width:104px}#access .net{gap:6px}.cells.wide{font-size:12px}}
 
+/* 10차시 */
+.slip p{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.35rem 0}.slip span{color:var(--soft)}
+#orderGot,#rGot{font-size:1.45rem;line-height:1.5}
+.meter{display:grid;grid-template-columns:auto 1fr 12rem;align-items:center;gap:1.6rem}.meter .pic{width:7rem;height:7rem}
+.meter>div{height:2.6rem;border:2px solid var(--ink);border-radius:2rem;overflow:hidden}.meter i{display:block;height:100%;background:var(--green);transition:width .4s}.meter .high{background:var(--red)}.meter b{font-size:2rem}
+.read .badmark{background:#f9c9cf}.code.wrap{white-space:pre-wrap;font-size:1.2rem}
+.dialog .row{min-height:3rem}.dialog.here{background:var(--wash);border-color:var(--green)}.dialog p.here{border-radius:.4rem;padding:.3rem .8rem}
+@media(min-width:901px){#order,#hard,#trial:has(.both),#roles10{grid-template-rows:minmax(0,1fr) auto}}
+@media(max-width:900px){.meter{grid-template-columns:auto 1fr;gap:12px}.meter .pic{width:56px;height:56px}.meter b{grid-column:1/-1;font-size:19px}#orderGot,#rGot{font-size:16px}.code.wrap{font-size:14px}}
+
 /* 그림 */
 .pic{display:block;flex:none;width:5rem;height:5rem;overflow:visible}
 .goals.drawn li{grid-template-columns:4.6rem 1fr 5rem}.goals.drawn.wide li{grid-template-columns:7rem 1fr 5rem}.goals.drawn .pic{width:4.6rem;height:4.6rem}
