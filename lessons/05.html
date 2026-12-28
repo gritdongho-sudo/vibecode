@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ko" class="deck">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5차시 항상 켜진 컴퓨터, 구글 앱스크립트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-box" viewBox="0 0 48 48"><path fill-rule="evenodd" d="M3 6h42v11H3zm3 14h36v23H6zm12 4v5h12v-5z"/></symbol>
+  <symbol id="i-door" viewBox="0 0 48 48"><path d="M24 2l19 7v13c0 12-8 20-19 24C13 42 5 34 5 22V9z"/><path d="M15 23l7 7 12-13" fill="none" stroke="#fff" stroke-width="5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 48 48"><path fill-rule="evenodd" d="M12 20v-6a12 12 0 0 1 24 0v6h4v26H8V20zm6 0h12v-6a6 6 0 0 0-12 0z"/></symbol>
+  <symbol id="i-shop" viewBox="0 0 48 48"><path fill-rule="evenodd" d="M6 4h36l4 14H2zm0 17h36v23H6zm5 5v18h11V26zm16 0v10h10V26z"/></symbol>
+</svg>
+<header class="bar">
+  <a href="../index.html">차시 목록</a>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="5-1">5-1 서버와 배포</button><button data-part="5-2">5-2 작동방법</button><button data-part="5-3">5-3 첫 명령</button><button data-part="end">정리하기</button></nav>
+  <button id="prev">이전</button><output></output><button id="next">다음</button>
+  <button id="full">전체 화면</button>
+</header>
+<main>
+
+<section class="scene full" data-part="start">
+  <p>바이브 코딩으로 나만의 웹앱 만들기, 5차시</p>
+  <h1 class="genko">항상 켜진 컴퓨터,|구글 앱스크립트</h1>
+</section>
+
+<section class="scene" data-part="start">
+  <h2>학습목표</h2>
+  <ol class="goals body">
+    <li><b>1</b>서버(항상 켜진 컴퓨터)와 배포(인터넷에 올리기)의 뜻을 말할 수 있다.</li>
+    <li><b>2</b>구글 시트에서 앱스크립트(명령 공간)를 열 수 있다.</li>
+    <li><b>3</b>앱스크립트로 하기 좋은 일과 어려운 일을 구분할 수 있다.</li>
+  </ol>
+</section>
+
+<section class="scene" data-part="start">
+  <h2>학습내용</h2>
+  <ol class="goals wide body">
+    <li><b>5-1</b><span>내 컴퓨터 파일은 왜 학생이 못 열까?<small>서버와 배포의 뜻, 구글이 빌려주는 컴퓨터</small></span></li>
+    <li><b>5-2</b><span>앱스크립트 작동방법 이해하기<small>스크립트와 HTML의 차이, 화면에서 시트까지 가는 길</small></span></li>
+    <li><b>5-3</b><span>첫 명령 실행하기<small>시트에서 앱스크립트 열기, 정해진 코드로 연결하기</small></span></li>
+  </ol>
+</section>
+
+<section class="scene full" data-part="5-1">
+  <p>5-1</p>
+  <h2 class="genko">내 컴퓨터 파일은|왜 학생이 못 열까?</h2>
+</section>
+
+<section class="scene" data-part="5-1" id="where">
+  <h2>퀴즈 파일을 어디에 두어야 학생이 열 수 있을까요?</h2>
+  <div class="share body">
+    <div><h3>퀴즈 파일이 있는 곳</h3><div class="seg" id="place"><button data-v="0">내 컴퓨터</button><button data-v="1">서버</button></div><h3>내 노트북</h3><div class="seg" id="power"><button data-v="0">켜짐</button><button data-v="1">꺼짐</button></div></div>
+    <div><ul class="can" id="opens"><li>내 노트북에서</li><li>학생 휴대폰에서</li></ul><p class="verdict" id="whereSay" aria-live="polite"></p></div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-1">
+  <h2>서버는 항상 켜진 컴퓨터입니다</h2>
+  <div class="stack body">
+  <table>
+    <thead><tr><th style="width:24%"></th><th style="width:34%">로컬 (내 컴퓨터)</th><th>온라인 (서버)</th></tr></thead>
+    <tbody>
+      <tr><td><b>파일이 있는 곳</b></td><td>내 노트북 안</td><td>인터넷에 연결된 다른 컴퓨터</td></tr>
+      <tr data-step><td><b>열 수 있는 사람</b></td><td>나</td><td>주소를 받은 사람</td></tr>
+      <tr data-step><td><b>노트북을 끄면</b></td><td>열 수 없습니다</td><td>계속 열립니다</td></tr>
+      <tr data-step><td><b>쉽게 말하면</b></td><td>내 책상 서랍 속 학습지</td><td>언제나 열려 있는 학교 누리집</td></tr>
+    </tbody>
+  </table>
+    <p class="define" data-step>서버도 컴퓨터입니다. <b>꺼지지 않고, 인터넷에 이어져 있고, 부탁을 받으면 답한다</b>는 점이 다릅니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="5-1">
+  <h2>웹앱에는 보이는 앞면과 보이지 않는 뒤쪽이 있습니다</h2>
+  <div class="stack body">
+    <div class="routes">
+      <div class="good"><h3>눈에 보이는 앞면</h3><ul class="dots"><li>제목, 글, 버튼, 입력칸</li><li>"예쁜 화면 만들어 줘"라고 하면 나옵니다</li><li>프론트엔드라고 부릅니다</li></ul></div>
+      <div data-step><h3>눈에 보이지 않는 뒤쪽</h3><ul class="dots"><li>저장하고, 확인하고, 숨기는 일</li><li>서버가 맡아서 합니다</li><li>백엔드라고 부릅니다</li></ul></div>
+    </div>
+    <p class="define" data-step>서버는 <b>눈에 보이지 않는 뒤쪽 창고이자 금고</b>입니다. 앞면만 있으면 새로고침할 때 적은 내용이 사라질 수 있습니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="5-1">
+  <h2>서버는 네 가지 일을 합니다</h2>
+  <div class="roles body">
+    <figure><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-box"/></svg><figcaption><b>창고</b><em>기억하기</em>휴대폰을 껐다 켜도 쓴 글과 점수가 남아 있습니다</figcaption></figure>
+    <figure data-step><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-door"/></svg><figcaption><b>문지기</b><em>신분 확인</em>회원이 맞는지, 글 주인이 맞는지 확인합니다</figcaption></figure>
+    <figure data-step><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-lock"/></svg><figcaption><b>금고</b><em>비밀 지키기</em>비밀번호와 AI 사용 열쇠(API 키)를 숨겨 둡니다</figcaption></figure>
+    <figure data-step><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-shop"/></svg><figcaption><b>24시간 가게</b><em>문 열어 두기</em>내 노트북을 꺼도 누구나 주소로 들어옵니다</figcaption></figure>
+  </div>
+</section>
+
+<section class="scene" data-part="5-1">
+  <h2>서버의 네 가지 일 가운데 무엇일까요?</h2>
+  <div class="sort fill" data-items="a~어제 쓴 글이 오늘도 남아 있습니다|b~내가 쓴 글은 나만 지울 수 있습니다|d~밤 11시에도 과제를 볼 수 있습니다|c~AI 사용 열쇠가 화면에 나오지 않습니다|a~휴대폰을 바꿔도 점수가 그대로입니다|b~로그인해야 들어갈 수 있습니다">
+    <div class="card"><small>웹앱에서 겪는 일 <span class="left"></span></small><p aria-live="polite"></p></div>
+    <div class="bins four">
+      <div><button data-bin="a">창고</button><ul></ul></div>
+      <div><button data-bin="b">문지기</button><ul></ul></div>
+      <div><button data-bin="c">금고</button><ul></ul></div>
+      <div><button data-bin="d">24시간 가게</button><ul></ul></div>
+    </div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-1">
+  <h2>값을 보내면 서버가 답을 돌려줍니다</h2>
+  <div class="stack body">
+    <ol class="flow">
+      <li><b>입력</b>학생이 답 '3번'을 고릅니다</li>
+      <li data-step><b>요청</b>화면이 서버로 답을 보냅니다</li>
+      <li data-step><b>처리</b>서버가 채점하고 점수를 적습니다</li>
+      <li data-step><b>응답</b>'정답입니다'가 화면에 나옵니다</li>
+    </ol>
+    <p class="define" data-step>보내는 것을 <b>요청</b>, 돌려받는 것을 <b>응답</b>이라고 합니다. 답이 돌아오지 않으면 이 네 곳 가운데 한 곳이 막힌 것입니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="5-1" id="votes">
+  <h2>모두가 같은 결과를 보아야 합니다</h2>
+  <div class="twin fill">
+    <div class="pickrow"><b>표를 세는 곳</b><div class="seg" id="keeper"><button data-v="0">각자의 휴대폰</button><button data-v="1">서버 한 곳</button></div></div>
+    <div class="window"><b>학생 A의 화면</b><div class="paper vote"><p>먹고 싶은 급식: 비빔밥</p><strong id="voteA">0</strong><button class="go" data-vote="A">한 표 주기</button></div></div>
+    <div class="window"><b>학생 B의 화면</b><div class="paper vote"><p>먹고 싶은 급식: 비빔밥</p><strong id="voteB">0</strong><button class="go" data-vote="B">한 표 주기</button></div></div>
+    <p class="state" id="voteSay" aria-live="polite"></p>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-1">
+  <h2>배포는 인터넷에 올려 링크를 만드는 것입니다</h2>
+  <div class="stack body">
+    <div class="routes">
+      <div><h3>배포 전: 집 부엌</h3><ul class="dots"><li>혼자 요리를 만들고 맛을 봅니다</li><li>다른 사람은 먹을 수 없습니다</li><li>웹앱을 만들고 시험하는 때입니다</li></ul></div>
+      <div class="good" data-step><h3>배포 후: 문을 연 식당</h3><ul class="dots"><li>주소를 알리고 손님을 맞이합니다</li><li>찾아온 사람은 누구나 먹습니다</li><li>링크를 받은 학생이 웹앱을 씁니다</li></ul></div>
+    </div>
+    <p class="define" data-step><b>배포(Deploy)</b>는 내 컴퓨터에서만 되던 웹앱을 서버에 올려 다른 사람도 쓰게 하는 일입니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="5-1">
+  <h2>배포하기 전과 후는 이렇게 다릅니다</h2>
+  <div class="stack body">
+  <table>
+    <thead><tr><th style="width:24%"></th><th style="width:34%">배포 전</th><th>배포 후</th></tr></thead>
+    <tbody>
+      <tr><td><b>볼 수 있는 곳</b></td><td>내 노트북 화면</td><td>학생 휴대폰, 친구 컴퓨터</td></tr>
+      <tr data-step><td><b>주소의 모양</b></td><td>localhost:3000</td><td>https://내사이트.com</td></tr>
+      <tr data-step><td><b>켜져 있는 시간</b></td><td>내가 켜 둔 동안</td><td>하루 24시간</td></tr>
+      <tr data-step><td><b>코드가 있는 곳</b></td><td>내 노트북</td><td>서버</td></tr>
+    </tbody>
+  </table>
+    <p class="define" data-step><b>localhost</b>는 '바로 이 컴퓨터'라는 뜻입니다. AI가 이 주소를 주면 학생에게 보내도 열리지 않습니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="5-1">
+  <h2>앱스크립트는 구글이 빌려주는 항상 켜진 컴퓨터입니다</h2>
+  <div class="stack body">
+  <table>
+    <thead><tr><th style="width:26%">필요한 것</th><th style="width:38%">따로 준비할 때</th><th>앱스크립트로 할 때</th></tr></thead>
+    <tbody>
+      <tr><td><b>코드가 일하는 서버</b></td><td>Vercel, Firebase 같은 서비스</td><td>앱스크립트</td></tr>
+      <tr data-step><td><b>기록을 모으는 곳</b></td><td>Supabase, Firebase 같은 서비스</td><td>구글 시트</td></tr>
+      <tr data-step><td><b>링크 만들기</b></td><td>서비스마다 정해진 방법</td><td>배포 버튼</td></tr>
+      <tr data-step><td><b>준비</b></td><td>가입하고 서로 이어 줍니다</td><td>구글 계정 하나면 됩니다</td></tr>
+    </tbody>
+  </table>
+    <p class="define" data-step>새로 가입하거나 설치하지 않고 <b>서버, 저장, 배포를 한곳에서</b> 합니다. 처음 배우기에 알맞습니다.</p>
+  </div>
+</section>
+
+<section class="scene full" data-part="5-2">
+  <p>5-2</p>
+  <h2 class="genko">앱스크립트|작동방법 이해하기</h2>
+</section>
+
+<section class="scene" data-part="5-2" id="play">
+  <h2>스크립트는 컴퓨터가 읽는 대본입니다</h2>
+  <div class="layers even fill">
+    <div class="window"><b>대본(Script): 위에서부터 차례대로</b><ol class="paper lines5" id="script"><li>시트를 연다</li><li>맨 아래 줄에 오늘 날짜를 적는다</li><li>그 옆에 '학생01'을 적는다</li><li>'저장했습니다'라고 알린다</li></ol></div>
+    <div class="window"><b>컴퓨터가 한 일</b><div class="paper"><table class="cells" id="playSheet"></table><p class="toast" id="playToast">저장했습니다</p></div></div>
+    <p class="note both">배우가 대본대로 연기하듯, 컴퓨터는 적힌 명령을 한 줄씩 그대로 합니다.</p>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-2">
+  <h2>스크립트에는 이런 특징이 있습니다</h2>
+  <div class="stack body">
+  <table>
+    <thead><tr><th style="width:27%">특징</th><th>이런 뜻입니다</th></tr></thead>
+    <tbody>
+      <tr><td><b>자동으로 합니다</b></td><td>누르고, 복사하고, 붙여 넣던 일을 컴퓨터가 대신합니다</td></tr>
+      <tr data-step><td><b>짧고 가볍습니다</b></td><td>큰 프로그램을 새로 설치하지 않습니다</td></tr>
+      <tr data-step><td><b>얹혀서 돌아갑니다</b></td><td>인터넷 창이나 구글 시트처럼 이미 있는 프로그램 안에서 일합니다</td></tr>
+    </tbody>
+  </table>
+    <p class="define" data-step>자바스크립트는 인터넷 창에게 <b>"버튼을 누르면 알림을 띄워"</b>, 앱스크립트는 구글에게 <b>"설문이 들어오면 시트에 적어"</b>라고 시킵니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="5-2">
+  <h2>HTML은 보여 주고, 스크립트는 일합니다</h2>
+  <table class="body">
+    <thead><tr><th style="width:24%"></th><th style="width:38%">HTML</th><th>스크립트</th></tr></thead>
+    <tbody>
+      <tr><td><b>정하는 것</b></td><td>무엇을 보여 줄까</td><td>무슨 일을 시킬까</td></tr>
+      <tr data-step><td><b>낱말로 치면</b></td><td>명사: 제목, 버튼, 입력칸</td><td>동사: 저장한다, 알린다, 보낸다</td></tr>
+      <tr data-step><td><b>말로 바꾸면</b></td><td>"제목 아래에 파란 버튼을 놓아"</td><td>"버튼을 누르면 저장하고 알려 줘"</td></tr>
+      <tr data-step><td><b>가게에 비유하면</b></td><td>메뉴판과 주문서</td><td>주문을 받아 요리하는 직원</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="scene" data-part="5-2">
+  <h2>HTML일까요, 스크립트일까요?</h2>
+  <div class="sort fill" data-items="h~화면 맨 위에 제목을 놓습니다|s~이름을 시트에 적습니다|h~이름을 쓰는 네모 칸을 놓습니다|s~신청이 들어오면 메일을 보냅니다|s~점수를 더해 합계를 냅니다|h~맨 아래에 제출 버튼을 놓습니다">
+    <div class="card"><small>하는 일 <span class="left"></span></small><p aria-live="polite"></p></div>
+    <div class="bins pair">
+      <div><button data-bin="h">HTML: 보여 줍니다</button><ul></ul></div>
+      <div><button data-bin="s">스크립트: 일합니다</button><ul></ul></div>
+    </div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-2">
+  <h2>같은 스크립트라도 일하는 곳이 다릅니다</h2>
+  <div class="stack body">
+    <div class="routes">
+      <div class="good"><h3>index.html: 손님 손에 있는 주문서</h3><ul class="dots"><li>HTML, CSS, 화면용 자바스크립트가 함께 있습니다</li><li>학생의 휴대폰으로 가서 일합니다</li><li>버튼 색을 바꾸고 입력칸을 보여 줍니다</li></ul></div>
+      <div data-step><h3>code.gs: 주방에 있는 금고 열쇠</h3><ul class="dots"><li>앱스크립트 명령이 있습니다</li><li>구글 서버 안에서 일합니다</li><li>내 시트를 열고 내용을 적습니다</li></ul></div>
+    </div>
+    <p class="define" data-step>문법은 둘 다 자바스크립트입니다. <b>어디에서 일하느냐</b>가 다릅니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="5-2">
+  <h2>주문서에 금고 열쇠를 달면 안 됩니다</h2>
+  <div class="sort fill" data-items="h~안내 문구와 버튼|g~내 시트를 여는 명령|h~글자 크기와 배경색|g~AI 사용 열쇠(API 키)|g~모든 학생의 점수를 읽는 명령|h~빈칸이 있으면 알려 주는 기능">
+    <div class="card"><small>어디에 둘까요? <span class="left"></span></small><p aria-live="polite"></p></div>
+    <div class="bins pair">
+      <div><button data-bin="h">index.html: 보여도 됩니다</button><ul></ul></div>
+      <div><button data-bin="g">code.gs: 숨겨야 합니다</button><ul></ul></div>
+    </div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-2" id="loop">
+  <h2>저장 버튼을 누르면 이렇게 한 바퀴를 돕니다</h2>
+  <div class="stage3 fill">
+    <div class="window" id="st0"><b>index.html: 화면</b><div class="paper"></div></div>
+    <div class="window" id="st1"><b>code.gs: 구글 서버</b><div class="paper"></div></div>
+    <div class="window" id="st2"><b>구글 시트</b><div class="paper"><table class="cells" id="loopSheet"></table></div></div>
+    <p class="say" id="loopSay" aria-live="polite"></p>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-2">
+  <h2>코드에서 이 이름들을 찾아봅시다</h2>
+  <div class="stack body">
+  <table>
+    <thead><tr><th style="width:33%">명령</th><th style="width:42%">맡은 일</th><th>비유하면</th></tr></thead>
+    <tbody>
+      <tr><td><b>doGet</b></td><td>주소를 누르면 화면을 보내 줍니다</td><td>안내원</td></tr>
+      <tr data-step><td><b>google.script.run</b></td><td>화면에서 code.gs의 명령을 부릅니다</td><td>무전기</td></tr>
+      <tr data-step><td><b>appendRow</b></td><td>시트 맨 아래에 한 줄을 적습니다</td><td>장부에 적는 직원</td></tr>
+      <tr data-step><td><b>withSuccessHandler</b></td><td>일이 끝나면 화면에 알려 줍니다</td><td>완료 무전</td></tr>
+    </tbody>
+  </table>
+    <p class="define" data-step>앱스크립트 웹앱 만들기는 <b>앞면을 그리고, 뒷면에 할 일을 적고, 무전기로 잇는 일</b>입니다. 외우지 않아도 됩니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="5-2">
+  <h2>앱스크립트로 하기 좋은 일은 무엇일까요?</h2>
+  <div class="sort fill" data-items="y~동아리 신청을 받아 시트에 모읍니다|n~수천 명이 한꺼번에 접속합니다|y~설문이 들어오면 메일로 알립니다|n~여럿이 실시간으로 겨루는 게임을 합니다|y~출석을 적고 자동으로 셉니다|n~긴 영상을 올리고 바꿉니다">
+    <div class="card"><small>하고 싶은 일 <span class="left"></span></small><p aria-live="polite"></p></div>
+    <div class="bins pair">
+      <div><button data-bin="y">하기 좋은 일</button><ul></ul></div>
+      <div><button data-bin="n">어려운 일</button><ul></ul></div>
+    </div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-2">
+  <h2>빌려 쓰는 컴퓨터라서 정해진 한도가 있습니다</h2>
+  <div class="stack body">
+  <table>
+    <thead><tr><th style="width:50%">항목</th><th>한도</th></tr></thead>
+    <tbody>
+      <tr><td><b>명령 한 번에 일하는 시간</b></td><td>최대 6분</td></tr>
+      <tr data-step><td><b>한 계정이 동시에 실행하는 수</b></td><td>30개</td></tr>
+      <tr data-step><td><b>하루에 메일을 받는 사람 수</b></td><td>일반 계정은 100명</td></tr>
+    </tbody>
+  </table>
+    <p class="define" data-step>2026년 12월에 확인한 값이며 바뀔 수 있습니다. <b>우리 반, 우리 학년이 쓰는 도구</b>에 잘 맞습니다.</p>
+  </div>
+</section>
+
+<section class="scene full" data-part="5-3">
+  <p>5-3</p>
+  <h2 class="genko">첫 명령|실행하기</h2>
+</section>
+
+<section class="scene" data-part="5-3" id="forms">
+  <h2>구글 설문지를 떠올려 봅시다</h2>
+  <div class="layers even fill">
+    <div class="window"><b>보이는 설문지: 제출해 보세요</b><form class="paper" id="survey5"><h3>동아리 신청</h3><label>이름 <input id="who" autocomplete="off" maxlength="12"></label><div class="seg" id="club"><button type="button" data-v="0">축구</button><button type="button" data-v="1">배구</button><button type="button" data-v="2">연극</button></div><button class="go">제출</button></form></div>
+    <div class="window"><b>뒤에서 일어나는 일</b><div class="paper"><table class="cells" id="surveySheet"></table><p class="toast" id="surveyToast" aria-live="polite"></p></div></div>
+    <p class="note both"><b>제목, 입력칸, 버튼은 HTML</b>이 하는 일, <b>시트에 적고 알리는 것은 스크립트</b>가 하는 일과 같습니다.</p>
+    <i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-3">
+  <h2>구글 시트에서 앱스크립트를 엽니다</h2>
+  <div class="two body">
+    <ol class="steps">
+      <li>구글 시트에서 새 시트를 만듭니다</li>
+      <li>첫 줄에 '시각', '이름'을 적습니다</li>
+      <li>위쪽 메뉴에서 확장 프로그램을 누릅니다</li>
+      <li>Apps Script를 누릅니다</li>
+      <li>새 탭에 명령 공간이 열립니다</li>
+    </ol>
+    <div data-step>
+      <h3>메뉴가 보이지 않으면</h3>
+      <ul class="dots"><li>휴대폰 앱이 아니라 컴퓨터 인터넷 창에서 엽니다</li><li>내가 만든 시트인지 확인합니다</li><li>학교 계정에서 막혀 있으면 개인 계정으로 해 봅니다</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene" data-part="5-3" id="places">
+  <h2>명령 공간에서 다섯 곳을 찾습니다</h2>
+  <div class="layers fill">
+    <div class="window"><b>명령 공간 (설명용 그림)</b><div class="editor" id="editor">
+      <div class="tools"><span data-n="3">저장</span><span data-n="4">실행</span><span>firstCommand</span></div>
+      <div class="files"><span data-n="1">code.gs</span></div>
+      <pre class="code" data-n="2">function firstCommand() {
+
+}</pre>
+      <div class="log" data-n="5">실행 로그</div>
+    </div></div>
+    <ol class="steps self">
+      <li data-step>파일 목록: 여러 파일을 고릅니다</li>
+      <li data-step>코드 칸: 명령을 붙여 넣습니다</li>
+      <li data-step>저장: 고친 뒤 꼭 누릅니다</li>
+      <li data-step>실행: 고른 명령을 시작합니다</li>
+      <li data-step>실행 로그: 결과와 오류가 나옵니다</li>
+    </ol>
+  </div>
+</section>
+
+<section class="scene" data-part="5-3">
+  <h2>첫 명령은 시트에 한 줄 적기입니다</h2>
+  <div class="read body">
+    <div><pre class="code">function <mark>firstCommand</mark>() {</pre><p><b>명령의 이름</b>이 이름을 골라 실행합니다</p></div>
+    <div data-step><pre class="code">  const file = SpreadsheetApp.<mark>getActiveSpreadsheet</mark>();
+  const sheet = file.getSheets()[0];</pre><p><b>시트 열기</b>지금 시트의 첫 번째 탭을 고릅니다</p></div>
+    <div data-step><pre class="code">  sheet.<mark>appendRow</mark>([new Date(), '학생01']);
+}</pre><p><b>한 줄 적기</b>지금 시각과 이름을 적습니다</p></div>
+    <p data-step><button class="go" id="copyFirst">첫 명령 코드 복사</button></p>
+  </div>
+</section>
+
+<section class="scene" data-part="5-3" id="first">
+  <h2>실행을 누르고 시트를 확인합니다</h2>
+  <div class="layers even fill">
+    <div class="window"><b>명령 공간 (연습 화면) <button class="go refresh" id="run">실행</button></b><div class="paper"><pre class="code" id="runCode"></pre><p class="ask5" id="ask" hidden>이 명령이 내 시트를 고치려고 합니다. <button class="go" id="allow">허용</button></p><p class="log5" id="log" aria-live="polite"></p></div></div>
+    <div class="window"><b>구글 시트</b><div class="paper"><table class="cells" id="runSheet"></table></div></div>
+    <p class="note both">권한은 <b>처음 실행할 때</b> 묻습니다. 코드가 새로운 일을 하게 되면 다시 물을 수 있습니다.</p>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-3">
+  <h2>처음 실행하면 권한을 묻습니다</h2>
+  <div class="two body">
+    <ol class="steps">
+      <li>권한 검토를 누릅니다</li>
+      <li>내 구글 계정을 고릅니다</li>
+      <li>확인되지 않은 앱이라는 안내가 나올 수 있습니다</li>
+      <li>고급을 누르고 내 프로젝트로 이동합니다</li>
+      <li>내용을 읽고 허용합니다</li>
+    </ol>
+    <div data-step>
+      <h3>허용하기 전에 확인합니다</h3>
+      <ul class="dots"><li>내가 만들고 내용을 아는 코드일 때만 허용합니다</li><li>남이 보낸 코드는 AI에게 무슨 일을 하는지 먼저 묻습니다</li><li>시트만 쓰는데 메일 권한을 달라고 하면 멈춥니다</li><li>화면의 문구와 순서는 조금 다를 수 있습니다</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene" data-part="5-3" id="maker">
+  <h2>이번에는 설문지처럼 화면과 시트를 잇습니다</h2>
+  <div class="maker bare fill">
+    <div class="window"><b>code.gs: 뒤에서 일합니다 <button class="reset" data-copy="gs">복사</button></b><pre class="code plain" id="gs"></pre></div>
+    <div class="window"><b>index.html: 눈에 보입니다 <button class="reset" data-copy="page">복사</button></b><pre class="code plain" id="page"></pre></div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="5-3">
+  <h2>정해진 코드를 넣어서 연결합니다</h2>
+  <div class="two body">
+    <ol class="steps">
+      <li>code.gs의 내용을 지우고 새 코드를 넣습니다</li>
+      <li>파일 옆 더하기에서 HTML을 고릅니다</li>
+      <li>이름을 index로 하고 코드를 넣습니다</li>
+      <li>모두 저장하고 openForm을 실행합니다</li>
+      <li>시트 탭으로 가면 신청 창이 떠 있습니다</li>
+    </ol>
+    <div data-step>
+      <h3>이렇게 확인합니다</h3>
+      <ul class="dots"><li>이름을 쓰고 저장을 누릅니다</li><li>'저장했습니다'가 나옵니다</li><li>시트 맨 아래에 한 줄이 늘어납니다</li></ul>
+      <p class="vague" data-step>아직 <b>내 시트 안에서만</b> 열립니다. 학생에게 줄 링크는 6차시에 만듭니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" data-part="5-3">
+  <h2>안 될 때는 이렇게 확인합니다</h2>
+  <table class="body">
+    <thead><tr><th style="width:38%">보이는 모습</th><th>확인할 것</th></tr></thead>
+    <tbody>
+      <tr><td><b>실행해도 아무 일이 없습니다</b></td><td>시트 탭으로 돌아가서 봅니다. 신청 창은 시트에 뜹니다</td></tr>
+      <tr data-step><td><b>index를 찾지 못합니다</b></td><td>HTML 파일의 이름이 index인지 봅니다</td></tr>
+      <tr data-step><td><b>고친 내용이 그대로입니다</b></td><td>저장을 눌렀는지 봅니다</td></tr>
+      <tr data-step><td><b>권한 오류가 나옵니다</b></td><td>다시 실행해 권한을 허용합니다</td></tr>
+      <tr data-step><td><b>뜻을 모르는 빨간 글이 나옵니다</b></td><td>글을 그대로 복사해 AI에게 묻습니다</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="scene" data-part="5-3">
+  <h2>오늘 한 일을 확인합니다</h2>
+  <div class="check body">
+    <button class="pick" data-step><span>서버와 배포의 뜻을 말할 수 있습니다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span>시트에서 앱스크립트를 열었습니다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span>첫 명령으로 시트에 한 줄을 적었습니다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span>신청 창에서 쓴 이름이 시트에 들어갔습니다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span>앱스크립트로 하고 싶은 일을 하나 정했습니다</span><b></b><em>확인했습니다</em></button>
+  </div>
+</section>
+
+<section class="scene" data-part="end">
+  <h2>정리하기: 서버와 배포</h2>
+  <ul class="sum body">
+    <li>서버는 <mark>항상 켜진 컴퓨터</mark>입니다.</li>
+    <li>배포는 <mark>인터넷에 올려 링크를 만드는 것</mark>입니다.</li>
+    <li>앱스크립트는 <mark>구글이 빌려주는</mark> 항상 켜진 컴퓨터입니다.</li>
+  </ul>
+</section>
+
+<section class="scene" data-part="end">
+  <h2>정리하기: 앱스크립트 작동방법</h2>
+  <ul class="sum body">
+    <li>HTML은 <mark>보여 주고</mark>, 스크립트는 <mark>일합니다</mark>.</li>
+    <li>남에게 보이면 안 되는 것은 <mark>code.gs</mark>에 둡니다.</li>
+    <li>화면과 서버는 <mark>google.script.run</mark>이 이어 줍니다.</li>
+  </ul>
+</section>
+
+<section class="scene" data-part="end">
+  <h2>정리하기: 첫 명령 실행하기</h2>
+  <ul class="sum body">
+    <li>시트의 <mark>확장 프로그램</mark>에서 앱스크립트를 엽니다.</li>
+    <li>처음 실행할 때 <mark>내용을 읽고</mark> 권한을 허용합니다.</li>
+    <li>신청을 모으고 알리는 일은 좋고, <mark>많은 사람이 한꺼번에</mark> 쓰는 일은 어렵습니다.</li>
+  </ul>
+</section>
+
+<section class="scene full" data-part="end">
+  <p>다음 6차시</p>
+  <h2 class="genko">내 퀴즈를|인터넷에 올리기</h2>
+  <a class="go" href="../index.html">차시 목록으로</a>
+</section>
+
+</main>
+<script src="../assets/genko.js"></script>
+<script src="../assets/record.js"></script>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/activity.js"></script>
+<script src="../assets/lesson05.js"></script>
+</body>
+</html>
