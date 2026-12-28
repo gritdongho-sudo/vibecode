@@ -41,8 +41,8 @@
   <h2>학습내용</h2>
   <ol class="goals drawn wide body">
     <li><b>5-1</b><span>내 컴퓨터 파일은 왜 학생이 못 열까?<small>서버와 배포의 뜻, 구글이 빌려주는 컴퓨터</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneno"/></svg></li>
-    <li><b>5-2</b><span>앱스크립트 작동방법 이해하기<small>스크립트와 HTML의 차이, 화면에서 시트까지 가는 길</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg></li>
-    <li><b>5-3</b><span>첫 명령 실행하기<small>시트에서 앱스크립트 열기, 정해진 코드로 연결하기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg></li>
+    <li><b>5-2</b><span>앱스크립트 작동방법 이해하기<small>컴퓨터가 읽는 대본, 화면에서 시트까지 가는 길</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg></li>
+    <li><b>5-3</b><span>첫 명령 실행하기<small>설문지로 보는 HTML과 스크립트, 정해진 코드로 연결하기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg></li>
   </ol>
 </section>
 
@@ -252,76 +252,11 @@
   </div>
 </section>
 
-<section class="scene" data-part="5-2">
-  <h2>HTML은 보여 주고, 스크립트는 일합니다</h2>
-  <div class="stack body">
-    <div class="vs">
-      <div class=""><h3>HTML: 메뉴판과 주문서</h3>
-      <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg></p>
-    <ol class="chain mini" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>제목</b></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-input"/></svg><b>입력칸</b></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>버튼</b></li>
-    </ol>
-      </div>
-      <div class="good" data-step><h3>스크립트: 일하는 직원</h3>
-      <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cook"/></svg></p>
-    <ol class="chain mini" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>저장한다</b></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg><b>알린다</b></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-mail"/></svg><b>보낸다</b></li>
-    </ol>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="scene" data-part="5-2">
-  <h2>HTML일까요, 스크립트일까요?</h2>
-  <div class="sort fill" data-items="h~화면 맨 위에 제목을 놓습니다~title|s~이름을 시트에 적습니다~sheetnew|h~이름을 쓰는 네모 칸을 놓습니다~input|s~신청이 들어오면 메일을 보냅니다~mail|s~점수를 더해 합계를 냅니다~calc|h~맨 아래에 제출 버튼을 놓습니다~button">
-    <div class="card"><small>하는 일 <span class="left"></span></small><p aria-live="polite"></p></div>
-    <div class="bins pair">
-      <div><button data-bin="h"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg>HTML: 보여 줍니다</button><ul></ul></div>
-      <div><button data-bin="s"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cook"/></svg>스크립트: 일합니다</button><ul></ul></div>
-    </div>
-    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
-  </div>
-</section>
-
-<section class="scene" data-part="5-2">
-  <h2>같은 스크립트라도 일하는 곳이 다릅니다</h2>
-  <div class="stack body">
-    <div class="vs">
-      <div class=""><h3>index.html</h3>
-      <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg></p>
-      <p class="cap">손님 손에 있는 <b>주문서</b></p>
-      </div>
-      <div class="good" data-step><h3>code.gs</h3>
-      <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></p>
-      <p class="cap">주방에 있는 <b>금고 열쇠</b></p>
-      </div>
-    </div>
-    <p class="define" data-step>둘 다 자바스크립트를 씁니다. <b>어디에서 일하느냐</b>가 다릅니다.</p>
-  </div>
-</section>
-
-<section class="scene" data-part="5-2">
-  <h2>주문서에 금고 열쇠를 달면 안 됩니다</h2>
-  <div class="sort fill" data-items="h~안내 문구와 버튼~button|g~내 시트를 여는 명령~sheet|h~글자 크기와 배경색~palette|g~AI 사용 열쇠(API 키)~key|g~모든 학생의 점수를 읽는 명령~safe|h~빈칸이 있으면 알려 주는 기능~alert">
-    <div class="card"><small>어디에 둘까요? <span class="left"></span></small><p aria-live="polite"></p></div>
-    <div class="bins pair">
-      <div><button data-bin="h"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg>index.html: 보여도 됩니다</button><ul></ul></div>
-      <div><button data-bin="g"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg>code.gs: 숨겨야 합니다</button><ul></ul></div>
-    </div>
-    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
-  </div>
-</section>
-
 <section class="scene" data-part="5-2" id="loop">
   <h2>저장 버튼을 누르면 이렇게 한 바퀴를 돕니다</h2>
   <div class="stage3 fill">
-    <div class="window" id="st0"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg>index.html: 화면</b><div class="paper"></div></div>
-    <div class="window" id="st1"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg>code.gs: 구글 서버</b><div class="paper"></div></div>
+    <div class="window" id="st0"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg>index.html: 보이는 화면</b><div class="paper"></div></div>
+    <div class="window" id="st1"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg>code.gs: 뒤쪽 구글 서버</b><div class="paper"></div></div>
     <div class="window" id="st2"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>구글 시트</b><div class="paper"><table class="cells" id="loopSheet"></table></div></div>
     <p class="say" id="loopSay" aria-live="polite"></p>
     <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
@@ -368,6 +303,42 @@
 <section class="scene full" data-part="5-3">
   <p>5-3</p>
   <h2 class="genko">첫 명령|실행하기</h2>
+</section>
+
+<section class="scene" data-part="5-3">
+  <h2>HTML은 보여 주고, 스크립트는 일합니다</h2>
+  <div class="stack body">
+    <div class="vs">
+      <div class=""><h3>HTML: 메뉴판과 주문서</h3>
+      <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg></p>
+    <ol class="chain mini" style="--n:3">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>제목</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-input"/></svg><b>입력칸</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>버튼</b></li>
+    </ol>
+      </div>
+      <div class="good" data-step><h3>스크립트: 일하는 직원</h3>
+      <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cook"/></svg></p>
+    <ol class="chain mini" style="--n:3">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>저장한다</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg><b>알린다</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-mail"/></svg><b>보낸다</b></li>
+    </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene" data-part="5-3">
+  <h2>HTML일까요, 스크립트일까요?</h2>
+  <div class="sort fill" data-items="h~화면 맨 위에 제목을 놓습니다~title|s~이름을 시트에 적습니다~sheetnew|h~이름을 쓰는 네모 칸을 놓습니다~input|s~신청이 들어오면 메일을 보냅니다~mail|s~점수를 더해 합계를 냅니다~calc|h~맨 아래에 제출 버튼을 놓습니다~button">
+    <div class="card"><small>하는 일 <span class="left"></span></small><p aria-live="polite"></p></div>
+    <div class="bins pair">
+      <div><button data-bin="h"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg>HTML: 보여 줍니다</button><ul></ul></div>
+      <div><button data-bin="s"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cook"/></svg>스크립트: 일합니다</button><ul></ul></div>
+    </div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
 </section>
 
 <section class="scene" data-part="5-3" id="forms">
@@ -514,10 +485,10 @@
   <h2>정리하기: 앱스크립트 작동방법</h2>
   <div class="stack body">
     <ol class="tiles" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg><b>HTML</b><span>보여 줍니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cook"/></svg><b>스크립트</b><span>일합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>google.<wbr>script.run</b><span>둘을 이어 줍니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>code.gs</b><span>숨길 것을 둡니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>스크립트</b><span>순서대로 읽는 대본</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>google.<wbr>script.run</b><span>화면과 서버를 잇는 무전기</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>좋은 일</b><span>모으고 알리기</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>어려운 일</b><span>한꺼번에 많은 사람</span></li>
     </ol>
   </div>
 </section>
@@ -526,10 +497,10 @@
   <h2>정리하기: 첫 명령 실행하기</h2>
   <div class="stack body">
     <ol class="tiles" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-plug"/></svg><b>확장 프로그램</b><span>앱스크립트를 엽니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg><b>HTML</b><span>보여 줍니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cook"/></svg><b>스크립트</b><span>일합니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-plug"/></svg><b>확장 프로그램</b><span>앱스크립트를 엽니다</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><b>권한</b><span>읽고 허용합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>좋은 일</b><span>모으고 알리기</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>어려운 일</b><span>한꺼번에 많은 사람</span></li>
     </ol>
   </div>
 </section>

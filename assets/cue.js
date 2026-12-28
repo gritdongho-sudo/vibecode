@@ -24,7 +24,7 @@ hand.className = 'hand';
 hand.innerHTML = cuePic('hand');
 document.body.append(hand);
 
-const order = ['input:placeholder-shown, #who', '.go, #file', '.seg button[aria-pressed="false"]', '.check .pick:not(.on)', '.reset[data-copy]'];
+const order = ['input:placeholder-shown, #who', 'button.go, a.go, #file', '.seg button[aria-pressed="false"]', '.check .pick:not(.on)', '.reset[data-copy]'];
 const inOrder = '.acts, #first, #forms, .check'; // 차례대로 눌러야 하는 화면
 let used = new Set();
 let cueScene = null;
