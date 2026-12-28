@@ -301,8 +301,42 @@
   </div>
 </section>
 
+<section class="scene" data-part="10-3">
+  <h2>스크립트 속성은 이름표가 붙은 보관함입니다</h2>
+  <div class="stack body">
+    <div class="same">
+      <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>스크립트 속성</b><table class="cells props"><tr><td>속성 (이름)</td><td>값</td></tr><tr class="new"><td>GEMINI_API_KEY</td><td>●●●●●●●●</td></tr><tr><td>SHEET_ID</td><td>1a2B3c4D...</td></tr><tr><td>SCHOOL_NAME</td><td>가상중학교</td></tr></table></div>
+      <div class="window" data-step><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg>code.gs</b><div class="paper"><pre class="code">.getProperty('<mark>GEMINI_API_KEY</mark>')</pre><p>이름을 말하면 값을 꺼내 줍니다.</p><p>6차시의 시트 번호도 여기에 넣었습니다.</p></div></div>
+    </div>
+    <p class="define" data-step><b>이름과 값을 짝지어</b> 코드와 따로 저장합니다. 다른 웹 개발에서는 .env 파일이 비슷한 일을 합니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="10-3">
+  <h2>스크립트 속성에는 세 가지 특징이 있습니다</h2>
+  <div class="stack body">
+    <ol class="tiles" style="--n:3">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg><b>코드와 따로</b><span>키를 코드에 적지 않습니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>계속 남음</b><span>실행이 끝나도 지워지지 않습니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>함께 씀</b><span>이 프로젝트의 코드가 모두 읽고 씁니다</span></li>
+    </ol>
+    <p class="define" data-step>다른 프로젝트에서는 읽지 못합니다. 새 프로젝트를 만들면 <b>키도 새로 넣습니다.</b></p>
+  </div>
+</section>
+
+<section class="scene" data-part="10-3">
+  <h2>실행이 끝나도 값이 남아 있을까요?</h2>
+  <div class="twin fill" id="keepval">
+    <div class="pickrow"><button class="go" id="keepRun">명령 실행하기</button><b id="keepCount"></b></div>
+    <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg>일반 변수: let count = 0</b><div class="paper vote"><p>실행할 때 1을 더하면</p><strong id="keepVar"></strong><p id="keepVarSay"></p></div></div>
+    <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>스크립트 속성: COUNT</b><div class="paper vote"><p>실행할 때 1을 더하면</p><strong id="keepProp"></strong><p id="keepPropSay"></p></div></div>
+    <p class="state" id="keepSay" aria-live="polite"></p>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
 <section class="scene" data-part="10-3" id="propmake">
-  <h2>비밀번호 보관함은 스크립트 속성입니다</h2>
+  <h2>스크립트 속성에 키를 넣습니다</h2>
   <div class="layers fill">
     <div class="window"><b>앱스크립트 프로젝트 설정 (설명용 그림)</b><div class="deploy" id="propMock"></div></div>
     <ol class="picsteps small">

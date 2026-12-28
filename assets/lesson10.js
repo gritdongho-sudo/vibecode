@@ -38,6 +38,20 @@ $('#propmake').addEventListener('steps', e => {
   $('#propMock').innerHTML = `<p class="tools"><span>편집기</span><span>실행</span><span class="${at ? '' : 'here'}">프로젝트 설정</span></p><div class="dialog${at === 1 ? ' here' : ''}"><h3>스크립트 속성</h3>${line('속성', at > 1 ? 'GEMINI_API_KEY' : '', at === 2)}${line('값', at > 2 ? '●●●●●●●●●●' : '', at === 3)}<p class="${at === 4 ? 'here' : ''}">${at === 4 ? '저장했습니다' : '스크립트 속성 저장'}</p></div>`;
 });
 
+// 10-3 실행이 끝나도 남는 값
+let keepRuns = 0;
+function drawKeep() {
+  $('#keepCount').textContent = keepRuns ? `${keepRuns}번 실행했습니다` : '아직 실행하지 않았습니다';
+  $('#keepVar').textContent = keepRuns ? 1 : 0;
+  $('#keepProp').textContent = keepRuns;
+  $('#keepVarSay').textContent = keepRuns ? '끝나면 사라져서 늘 0부터 시작합니다' : '';
+  $('#keepPropSay').textContent = keepRuns ? '지난번 값에 이어서 더합니다' : '';
+  $('#keepSay').textContent = keepRuns > 1 ? '스크립트 속성만 지난 값을 기억합니다. 그래서 키도 한 번만 넣으면 됩니다.' : keepRuns ? '한 번 더 실행해 보세요.' : '명령을 여러 번 실행해 보세요.';
+  $('#keepSay').className = 'state good';
+}
+$('#keepRun').addEventListener('click', () => { keepRuns++; drawKeep(); });
+$('#keepval').closest('.scene').addEventListener('steps', e => { keepRuns = e.detail; drawKeep(); });
+
 // 10-3 코드를 보여 주면 키도 보이는지
 let hard = [0, 0];
 function drawHard() {
