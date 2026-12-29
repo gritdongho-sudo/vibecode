@@ -572,6 +572,10 @@ td code{font-size:1.5rem;color:#152a94}
 #plan13 .wire11 [data-z="4"]{grid-template-columns:1fr 1fr}#link12 .window>b{padding-block:.12rem}#sheet13{grid-template-columns:1fr 1.5fr}#sheet13 .window:last-of-type{grid-template-rows:auto auto auto minmax(0,1fr)}
 @media(max-width:900px),(max-width:1100px) and (max-aspect-ratio:1/1){.pairlay,.wronglay,#sheet13,#set13,#close13,.maker.files3{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.wronglay .window,.wanted{grid-column:auto}.pairlay .window,.wronglay .window,#set13 .window,#close13 .window{height:480px}.pairlay>.foot{flex-wrap:wrap}.maker.files3 .window{height:300px}.talk p,.pairlay>.foot,#mnSay,.wanted,.wanted b,.wronglay .seg button,.vals p,#clSay,#seatList .go,#seatSay,#both13 .cells{font-size:16px}#both13 .cells{font-size:14px}.wanted strong{font-size:18px}#minus13 .kids{grid-template-columns:repeat(5,1fr)}#minus13 .kids li{font-size:14px}#minus13 .kids .pic{width:42px;height:42px}.talk .pic{width:44px;height:44px}#sheet13 .window{height:auto;min-height:360px}}
 
+/* 첫 화면 왼쪽 아래 접속 주소: 자막 자리 바로 위 */
+.full:has(.visit){position:relative}.full .visit{position:absolute;left:3.5rem;bottom:1.2rem;font-size:2.2rem;font-weight:700;color:#fff;text-underline-offset:.3em;text-decoration-thickness:.08em}
+@media(max-width:900px),(max-width:1100px) and (max-aspect-ratio:1/1){.full .visit{left:max(20px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));font-size:19px;min-height:44px;display:grid;align-items:center}}
+
 /* 1차시 모델과 Canvas */
 #model01,#canvas01{grid-template-columns:1fr 1.25fr}.pickside{display:grid;align-content:center;gap:1.2rem}.pickside .go{justify-self:start}
 #mdPick button{font-size:1.6rem}.feature p{font-size:1.6rem;line-height:1.45}.feature .plan{font-size:1.3rem;font-weight:700;color:var(--blue)}
