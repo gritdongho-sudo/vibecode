@@ -26,12 +26,6 @@ function drawBuild() {
 onSegment('#bPick', v => { picked11 = picked11.includes(v) ? picked11.filter(x => x !== v) : [...picked11, v]; drawBuild(); });
 $('#build').closest('.scene').addEventListener('steps', e => { picked11 = [0, 1, 2, 3].slice(0, e.detail); drawBuild(); });
 
-$('#copyCrit').addEventListener('click', e => copyTo(e.currentTarget, $('#critText').textContent));
-$('#critview').closest('.scene').addEventListener('steps', e => $('#critText').querySelectorAll('span').forEach((part, i) => {
-  part.classList.toggle('here', i === e.detail - 1);
-  if (i === Math.max(0, e.detail - 1)) $('#critText').scrollTop = part.offsetTop - $('#critText').offsetTop - 12;
-}));
-
 // 11-2 화면 설계
 $('#plan11').closest('.scene').addEventListener('steps', e => document.querySelectorAll('#plan11 [data-z]').forEach(z => {
   z.classList.toggle('drawn', +z.dataset.z <= e.detail);
@@ -44,6 +38,7 @@ document.querySelectorAll('.tabbed').forEach(box => {
   const pick = v => {
     segment(box.querySelector('.seg'), v);
     panes.forEach((p, i) => { p.hidden = i !== v; });
+    stageApp(box.querySelector('iframe'), +box.dataset.from + v);
   };
   box.querySelector('.seg').addEventListener('click', e => { if (e.target.dataset.v) pick(+e.target.dataset.v); });
   box.querySelector('[data-tabcopy]').addEventListener('click', e => copyTo(e.currentTarget, panes.find(p => !p.hidden).textContent));
@@ -80,6 +75,20 @@ const caseButtons = box => box.append(...cases.map(([name], i) => {
 }));
 caseButtons($('#tryPick'));
 caseButtons($('#tPick'));
+
+// 요청할 때마다 달라지는 웹앱: 완성 코드의 화면에 단계별 답을 준다
+function stageApp(frame, stage) {
+  const vague = cases[1];
+  const [strength, improvement, nextStep] = vague[4];
+  const answer = [
+    { strength: '(가상) 잘한 점이 여기에 나옵니다.', improvement: '(가상) 보완할 점이 여기에 나옵니다.', nextStep: '(가상) 다음 할 일이 여기에 나옵니다.' },
+    { strength: '좋은 다짐이에요! 정말 멋져요!', improvement: '조금만 더 노력하면 완벽해요!', nextStep: '매일 줄넘기와 달리기를 하면 살도 빠지고 건강해질 거예요!' },
+    { strength, improvement, nextStep }
+  ][Math.min(stage, 3) - 1];
+  const google = `<script>window.google={script:{run:{withSuccessHandler(f){this.ok=f;return this},withFailureHandler(){return this},giveFeedback(){setTimeout(()=>this.ok({feedback:${JSON.stringify(answer)}}),${stage === 1 ? 100 : 1800})}}}};addEventListener('DOMContentLoaded',()=>{const p=document.getElementById('plan');p.value=${JSON.stringify(vague[1])};p.dispatchEvent(new Event('input'))})<\/script>`;
+  const css = stage < 5 ? '<style>#state{visibility:hidden}</style>' : '';
+  frame.srcdoc = $('#page').textContent.replace('<head>', `<head><style>${zoom(frame, 560)}</style>${google}${forwardKeys}`).replace('</head>', `${css}</head>`);
+}
 
 // 11-2 완성 코드의 화면을 그대로 돌려 보기: AI 대신 미리 준비한 답을 준다
 const ready = cases.map(([, text, , , [strength, improvement, nextStep]]) => [text, { strength, improvement, nextStep }]);
@@ -157,6 +166,9 @@ const subjects = [
 function drawSubject(v) {
   segment($('#sPick'), v);
   subjects[v].forEach((text, i) => { $(`#s${i}`).textContent = text; });
+  const [title, writing, who, rule] = subjects[v];
+  $('#sText').textContent = `당신은 중학교 ${who}입니다.\n학생이 쓴 글('${writing}')을 읽고\n다음 기준에 따라 피드백을 작성하세요.\n\n[분석 기준]\n${rule.split(', ').map((x, i) => `${i + 1}. ${x}`).join('\n')}\n\n[작성 조건]\n- 학생이 이해하기 쉬운 존댓말을 쓰세요.\n- 각 항목은 2문장 이내로 쓰세요.\n- 학생이 쓴 내용을 근거로 설명하세요.\n- 쓰지 않은 내용을 추측하지 마세요.\n- 점수를 매기지 마세요.`;
 }
+$('#sCopy').addEventListener('click', e => copyTo(e.currentTarget, $('#sText').textContent));
 onSegment('#sPick', drawSubject);
 $('#subject11').closest('.scene').addEventListener('steps', e => drawSubject([5, 0, 1, 4][e.detail]));

@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="ko" class="deck">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13차시 행정업무가 편해지는 나만의 설문지 웹앱 만들기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="bar">
+  <a href="../index.html">차시 목록</a>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="13-1">13-1 이해하기</button><button data-part="13-2">13-2 만들기</button><button data-part="13-3">13-3 응답 현황</button><button data-part="end">정리하기</button></nav>
+  <button id="prev">이전</button><output></output><button id="next">다음</button>
+  <button id="full">전체 화면</button>
+</header>
+<main>
+
+<section class="scene full" data-part="start">
+  <p>바이브 코딩으로 나만의 웹앱 만들기, 13차시</p>
+  <h1 class="genko">행정업무가 편해지는|나만의 설문지 웹앱</h1>
+</section>
+
+<section class="scene" data-part="start">
+  <h2>학습목표</h2>
+  <ol class="goals drawn body">
+    <li><b>1</b>구글 설문지와 맞춤형 설문지 웹앱을 비교하고 업무에 알맞은 방식을 고를 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg></li>
+    <li><b>2</b>응답이 구글 시트에 자동으로 저장되는 설문지 웹앱을 만들 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg></li>
+    <li><b>3</b>응답 현황, 미응답자 확인, 자동 마감 기능을 넣어 배포할 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg></li>
+  </ol>
+</section>
+
+<section class="scene" data-part="start">
+  <h2>학습내용</h2>
+  <ol class="goals drawn wide body">
+    <li><b>13-1</b><span>설문지 웹앱 이해하기<small>언제 웹앱이 필요한지 고르고 설계하기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg></li>
+    <li><b>13-2</b><span>설문지 웹앱 만들기<small>시트, 설문 화면, 제출, 오류 막기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg></li>
+    <li><b>13-3</b><span>응답 현황 화면 만들기<small>미응답자, 설정, 마감, 배포</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg></li>
+  </ol>
+</section>
+
+<section class="scene full" data-part="13-1">
+  <p>13-1</p>
+  <h2 class="genko">설문지 웹앱|이해하기</h2>
+</section>
+
+<section class="scene" data-part="13-1">
+  <h2>아직 안 낸 학생이 누구죠?</h2>
+  <div class="stack body"><ul class="talk">
+    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><p><small>교감선생님</small>현장체험학습 수요조사 결과가 나왔나요?</p></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><p><small>담임선생님</small>우리 반에서 안 낸 학생 명단을 보내 주세요.</p></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><p><small>학부모</small>어제 냈는데 잘 들어갔나요?</p></li>
+    <li data-step class=mine><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><p><small>담당 선생님</small>잠시만요. 시트를 보고 다시 말씀드리겠습니다.</p></li>
+  </ul>    <p class="define" data-step>설문을 만드는 시간보다 <b>응답을 정리하는 시간</b>이 더 오래 걸립니다.</p>
+</div>
+</section>
+
+<section class="scene" data-part="13-1">
+  <h2>오늘 만들 앱을 먼저 써 봅니다</h2>
+  <div class="pairlay fill" id="first13">
+    <div class="window"><b>휴대폰: 학부모</b><iframe data-tap data-app="form"  title="설문 응답 화면"></iframe></div>
+    <div class="window"><b>컴퓨터: 선생님</b><iframe data-tap data-app="admin"  title="선생님이 보는 응답 현황"></iframe></div>
+    <p class="foot"><button class="go" data-fill="#first13">안 낸 학생 한 명 채우기</button><span>채우고 제출한 뒤, 오른쪽 숫자를 봅니다.</span></p>
+  </div>
+</section>
+
+<section class="scene" data-part="13-1">
+  <h2>무엇으로 만드는 것이 좋을까요?</h2>
+  <div class="sort fill" data-items="g~연수 만족도 조사~star|w~아직 안 낸 학생 찾기~crowd|g~점심 메뉴 투표~bowl|w~정원이 차면 닫히는 신청~stop|w~학생별 코드로 본인 확인~key|g~날짜가 되면 마감하는 설문~clock">
+    <div class="card"><small>이런 설문은 <span class="left"></span></small><p aria-live="polite"></p></div>
+    <div class="bins pair">
+      <div><button data-bin="g"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg>구글 설문지</button><ul></ul></div>
+      <div><button data-bin="w"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg>설문지 웹앱</button><ul></ul></div>
+    </div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="13-1">
+  <h2>안 낸 사람은 명단에서 찾습니다</h2>
+  <div class="stack body" id="minus13">
+    <div class="seg" id="mnPick"><button data-v="0">전체 명단</button><button data-v="1">응답한 사람</button><button data-v="2">명단에서 지우기</button></div>
+    <ul class="kids"><li class="in"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>1번</li><li class="in"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>2번</li><li class="in"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>3번</li><li class="in"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>4번</li><li class="in"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>5번</li><li class="in"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>6번</li><li class="in"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>7번</li><li class="in"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>8번</li><li class="out"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>9번</li><li class="out"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>10번</li></ul>
+    <p id="mnSay" aria-live="polite"></p>
+    <i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="13-1">
+  <h2>응답은 이렇게 지나갑니다</h2>
+  <div class="stack body">
+    <ol class="chain" style="--n:4">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><b>설문 화면</b><span>학부모가 답합니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>code.gs</b><span>코드, 중복, 마감을 봅니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>구글 시트</b><span>한 줄로 쌓입니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><b>응답 현황</b><span>선생님이 봅니다</span></li>
+    </ol>
+    <p class="define" data-step>화면에서만 막으면 뚫릴 수 있습니다. <b>서버가 한 번 더 확인</b>합니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="13-1">
+  <h2>설계 카드로 첫 요청을 만듭니다</h2>
+  <div class="buildlay fill deal" id="deal13">
+    <div class="seg down dealt"><button data-d="0" aria-pressed="false"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><span><b>누가 답하나</b>2학년 학부모 30명</span></button><button data-d="1" aria-pressed="false"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg><span><b>무엇을 묻나</b>꼭 필요한 문항만</span></button><button data-d="2" aria-pressed="false"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><span><b>어떻게 확인하나</b>코드로, 한 번만</span></button><button data-d="3" aria-pressed="false"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-clock"/></svg><span><b>언제 닫나</b>시트에 적은 시각에</span></button><button data-d="4" aria-pressed="false"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><span><b>무엇을 보나</b>안 낸 학생까지</span></button></div>
+    <div class="window"><b>실습 1. Gemini에 보낼 요청 <button class="reset" data-dealcopy>복사</button></b><div class="ptext"><p class="empty">왼쪽 설계 카드를 누르면 여기에 글이 쌓입니다.</p><span hidden>학교에서 쓸 설문 웹앱을 만들고 싶어.
+현장체험학습 수요조사이고
+2학년 3개 반 30명의 학부모가 휴대폰으로 답할 거야.
+Google Apps Script와 구글 시트를 쓸 거야.
+
+</span><span hidden>[문항]
+1. 참가 여부
+2. 희망 장소 (참가할 때만)
+3. 기타 의견 (선택)
+
+</span><span hidden>[본인 확인과 중복]
+- 학급, 번호, 학생별 응답 코드로 확인
+- 한 학생은 한 번만 제출
+
+</span><span hidden>[기간]
+- 시작 일시와 마감 일시를 시트에서 정하기
+- 마감이 지나면 자동으로 닫기
+
+</span><span hidden>[선생님 화면]
+- 학급별 응답률과 희망 장소별 인원
+- 명단과 견주어 아직 안 낸 학생 보여 주기
+- 선생님만 볼 수 있게 하기
+
+바로 코드를 쓰지 말고 설계안을 먼저 보여 줘.</span></div></div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene full" data-part="13-2">
+  <p>13-2</p>
+  <h2 class="genko">설문지 웹앱|만들기</h2>
+</section>
+
+<section class="scene" data-part="13-2">
+  <h2>시트 네 장을 메뉴로 만듭니다</h2>
+  <div class="buildlay fill" id="sheet13">
+    <div class="window"><b>실습 2. Gemini에 보낼 요청 <button class="reset" data-copy="p2">복사</button></b><pre class="ptext" id="p2">설문에 쓸 구글 시트를 준비하는
+Apps Script 코드를 만들어 줘.
+시트 위쪽 메뉴에 '설문 관리'를 만들어 줘.
+
+[메뉴]
+1. 시트 네 장 만들기
+2. 가상 학생 넣기
+3. 가상 응답 넣기
+
+[시트와 제목 줄]
+- 설문설정: 항목, 값
+- 대상자명단: 학생ID, 학년, 반, 번호, 이름, 응답코드
+- 설문응답: 응답ID, 제출일시, 학생ID, 학급, 번호,
+  참가여부, 희망장소, 기타의견
+- 응답현황: 학급, 전체, 응답, 미응답, 응답률
+
+[설문설정 항목]
+학교명, 설문 제목, 안내 문구, 시작 일시,
+마감 일시, 설문 열기, 희망 장소, 완료 문구
+
+[가상 데이터]
+- 2학년 1반부터 3반까지 10명씩 30명
+- 학생마다 여섯 자리 응답 코드
+- 가상 응답 24건: 1반 10명, 2반 8명, 3반 6명
+
+[지킬 것]
+- 이미 있는 시트와 데이터는 지우지 않기
+- 두 번 눌러도 또 넣지 않기
+- 모든 칸을 글자 형식으로 저장하기</pre></div>
+    <div class="window live"><b>요청하고 나면: 구글 시트 (연습)</b><div class="bookbar seg" id="bookMenu"><b>설문 관리</b><button data-v="0" aria-pressed="false">1. 시트 네 장</button><button data-v="1" aria-pressed="false">2. 가상 학생</button><button data-v="2" aria-pressed="false">3. 가상 응답</button></div><p id="bookSay" aria-live="polite"></p><div class="booktable"><div id="bookTabs"></div><table class="cells" id="bookSheet"></table></div></div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="13-2">
+  <h2>설문 화면을 만듭니다</h2>
+  <div class="buildlay fill">
+    <div class="window"><b>실습 3. Gemini에 보낼 요청 <button class="reset" data-copy="p3">복사</button></b><pre class="ptext" id="p3">앞에서 만든 시트와 연결되는
+설문 화면을 만들어 줘.
+code.gs와 index.html로 나누어 줘.
+
+[화면]
+- 학교명, 설문 제목, 안내 문구
+- 학급과 번호 고르기, 응답 코드 넣기
+- 참가 여부, 희망 장소, 기타 의견
+- 큰 제출 버튼
+
+[제출하면]
+- 설문응답 시트에 한 줄로 저장
+- 제출일시와 응답ID는 자동으로
+- 완료 화면 보여 주기
+
+[개인정보]
+- 학생 이름과 응답 코드를 화면으로 보내지 않기
+- 본인 확인은 서버에서 하기
+- 서버 안에서만 쓰는 함수는
+  이름 끝에 _를 붙여 화면에서 부르지 못하게 하기
+- =로 시작하는 글이 수식으로 실행되지 않게 하기
+
+[디자인]
+- 휴대폰에 맞춘 한 줄 구성
+- 흰 배경에 파란색 포인트
+- 고르면 색이 바뀌는 카드형 버튼</pre></div>
+    <div class="window"><b>요청하고 나면: 장소가 늘 보입니다</b><iframe data-tap data-wide="620" data-app="form" data-early="1" title="조건이 없는 설문 화면"></iframe></div>
+  </div>
+</section>
+
+<section class="scene" data-part="13-2">
+  <h2>답에 따라 질문이 달라집니다</h2>
+  <div class="buildlay fill">
+    <div class="window"><b>실습 4. Gemini에 보낼 요청 <button class="reset" data-copy="p4">복사</button></b><pre class="ptext" id="p4">희망 장소 문항을 조건에 따라 보여 줘.
+
+- '참가합니다'를 골랐을 때만 나타나기
+- '참가하지 않습니다'를 고르면 숨기기
+- 숨길 때 이미 고른 장소는 지우기
+- 참가할 때는 장소를 꼭 골라야 제출되기
+- 서버에서도 같은 조건을 다시 확인하기
+
+기존 기능과 디자인은 그대로 두어 줘.</pre></div>
+    <div class="window"><b>요청하고 나면: 참가 여부를 번갈아 눌러 보세요</b><iframe data-tap data-wide="620" data-app="form"  title="조건부 질문이 있는 설문 화면"></iframe></div>
+  </div>
+</section>
+
+<section class="scene" data-part="13-2">
+  <h2>제출하면 시트에 한 줄이 생깁니다</h2>
+  <div class="pairlay fill" id="both13">
+    <div class="window"><b>휴대폰: 학부모</b><iframe data-tap data-app="form"  title="설문 응답 화면"></iframe></div>
+    <div class="window"><b>설문응답 시트</b><div class="paper"><p id="liveCount"></p><table class="cells" id="liveSheet"></table></div></div>
+    <p class="foot"><button class="go" data-fill="#both13">안 낸 학생 한 명 채우기</button><span>응답 코드는 대상자명단 시트에서 가져옵니다.</span></p>
+  </div>
+</section>
+
+<section class="scene" data-part="13-2">
+  <h2>잘못된 제출을 막습니다</h2>
+  <div class="buildlay fill">
+    <div class="window"><b>실습 5. Gemini에 보낼 요청 <button class="reset" data-copy="p5">복사</button></b><pre class="ptext" id="p5">잘못된 제출을 막아 줘.
+
+1. 빈칸이 있으면 무엇이 비었는지 알려 주기
+2. 응답 코드가 틀리면 저장하지 않기
+3. 같은 학생은 한 번만 제출하기
+4. 제출하는 동안 버튼 잠그기
+5. 실패해도 쓴 내용은 그대로 두기
+6. 안내는 쉬운 말로 하기
+
+여러 명이 동시에 내도 한 번만 저장되게
+LockService를 써서
+중복 확인과 저장을 한 번에 처리해 줘.
+기존 기능은 그대로 두어 줘.</pre></div>
+    <div class="window"><b>요청하고 나면: 빈칸으로 제출해 보세요</b><iframe data-tap data-wide="620" data-app="form"  title="오류를 막는 설문 화면"></iframe></div>
+  </div>
+</section>
+
+<section class="scene" data-part="13-2">
+  <h2>일부러 잘못 내 봅시다</h2>
+  <div class="wronglay fill" id="wrong13" data-self>
+    <div class="seg down" id="wrPick"><button data-v="0">빈칸으로 내기</button><button data-v="1">틀린 코드로 내기</button><button data-v="2">장소 없이 내기</button><button data-v="3">두 번 내기</button><button data-v="4">불참으로 내기</button></div>
+    <div class="window"><b>제출하기를 눌러 보세요</b><iframe data-tap data-app="form"  title="일부러 잘못 내 보는 설문 화면"></iframe></div>
+    <div class="wanted" aria-live="polite"><b id="wrDo"></b><p>이렇게 되어야 합니다:<br><span id="wrWant"></span></p><strong id="wrCount"></strong></div>
+    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="13-2">
+  <h2>여러 명이 함께 내도 한 줄로 세웁니다</h2>
+  <div class="stack body">
+    <div class="vs">
+      <div class=""><h3>그냥 저장하면</h3>
+    <ol class="chain mini" style="--n:3">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>동시에 제출</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>같은 칸을 봄</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg><b>겹치거나 두 번</b></li>
+    </ol>
+      <p class="cap">확인하는 사이에 다른 응답이 끼어듭니다</p>
+      </div>
+      <div class="good" data-step><h3>LockService를 쓰면</h3>
+    <ol class="chain mini" style="--n:3">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>동시에 제출</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg><b>한 명씩</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>한 줄씩</b></li>
+    </ol>
+      <p class="cap">확인과 저장을 끝낸 뒤 다음 사람 차례입니다</p>
+      </div>
+    </div>
+    <p class="define" data-step>요청에 한 줄을 더합니다. <b>"LockService로 중복 확인과 저장을 한 번에 처리해 줘."</b></p>
+  </div>
+</section>
+
+<section class="scene full" data-part="13-3">
+  <p>13-3</p>
+  <h2 class="genko">응답 현황|화면 만들기</h2>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>한눈에 볼 것을 먼저 그립니다</h2>
+  <div class="layers fill" id="plan13">
+    <div class="window"><b>응답 현황 설계 (설명용 그림)</b><div class="wire11"><div data-z="1"><span>전체</span><span>응답</span><span>미응답</span><span>응답률</span></div><p data-z="2" class="tall">아직 안 낸 학생 이름</p><p data-z="3">학급 고르기, 명단 복사</p><div data-z="4"><span>학급별 응답률 막대</span><span>희망 장소 막대</span></div></div></div>
+    <ol class="picsteps small">
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg>지금 얼마나 모였는지</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg>누구에게 연락할지</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-copylink"/></svg>담임 선생님께 보낼 명단</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-map"/></svg>어디를 많이 골랐는지</li>
+    </ol>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>응답 현황 화면을 만듭니다</h2>
+  <div class="buildlay fill">
+    <div class="window"><b>실습 6. Gemini에 보낼 요청 <button class="reset" data-copy="p6">복사</button></b><pre class="ptext" id="p6">선생님이 보는 응답 현황 화면을 만들어 줘.
+파일 이름은 admin.html로 해 줘.
+
+[여는 방법]
+- 시트의 '설문 관리' 메뉴에 '응답 현황 보기' 추가
+- 시트 위에 창으로 띄우기
+- 설문 주소로는 볼 수 없게 하기
+- 자료를 불러올 때마다 서버에서
+  선생님인지 다시 확인하기
+
+[숫자]
+- 전체, 응답, 미응답, 응답률
+
+[아직 안 낸 학생]
+- 대상자명단과 설문응답을 학생ID로 견주기
+- 학급별로 골라 보기
+- 명단 복사 버튼
+
+[그래프]
+- 학급별 응답률 막대
+- 희망 장소별 인원 막대
+
+새로고침 버튼과 기준 시각도 넣어 줘.
+기존 설문 기능은 그대로 두어 줘.</pre></div>
+    <div class="window"><b>요청하고 나면: 학급을 고르고 명단을 복사해 보세요</b><iframe data-tap data-app="admin"  title="선생님이 보는 응답 현황"></iframe></div>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>제출하면 미응답 명단에서 사라집니다</h2>
+  <div class="pairlay fill" id="pair13">
+    <div class="window"><b>휴대폰: 학부모</b><iframe data-tap data-app="form"  title="설문 응답 화면"></iframe></div>
+    <div class="window"><b>컴퓨터: 선생님</b><iframe data-tap data-app="admin"  title="선생님이 보는 응답 현황"></iframe></div>
+    <p class="foot"><button class="go" data-fill="#pair13">안 낸 학생 한 명 채우기</button><span>제출하는 순간 오른쪽 명단에서 이름 하나가 빠집니다.</span></p>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>설문은 모두에게, 현황은 선생님만</h2>
+  <div class="stack body">
+    <div class="vs">
+      <div class=""><h3>설문 화면</h3>
+    <ol class="chain mini" style="--n:3">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>설문 주소</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><b>학부모</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>답만 냅니다</b></li>
+    </ol>
+      <p class="cap">이름과 응답 코드는 화면으로 보내지 않습니다</p>
+      </div>
+      <div class="good" data-step><h3>응답 현황</h3>
+    <ol class="chain mini" style="--n:3">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>시트 메뉴</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><b>선생님</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><b>명단을 봅니다</b></li>
+    </ol>
+      <p class="cap">시트를 열 수 있는 사람만 봅니다</p>
+      </div>
+    </div>
+    <p class="define" data-step>설문 주소로 현황을 부르면 <b>서버가 선생님인지 확인하고 막습니다.</b></p>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>설정과 마감을 시트에 맡깁니다</h2>
+  <div class="buildlay fill">
+    <div class="window"><b>실습 7. Gemini에 보낼 요청 <button class="reset" data-copy="p7">복사</button></b><pre class="ptext" id="p7">설문설정 시트의 값으로 앱이 움직이게 해 줘.
+
+[시트에서 불러올 것]
+학교명, 설문 제목, 안내 문구, 시작 일시,
+마감 일시, 설문 열기, 희망 장소, 완료 문구
+- 코드에 설문 내용을 직접 쓰지 않기
+
+[자동 마감]
+- 시작 전: 시작 전이라고 안내
+- 진행 중: 남은 시간 보여 주기
+- 마감 뒤: 입력칸을 닫고 마감 안내
+- '설문 열기'가 '끔'이면 바로 닫기
+
+[지킬 것]
+- 한국 시간, 서버 시각으로 판단하기
+- 제출하는 순간에도 마감인지 다시 확인하기
+- 이미 받은 응답은 그대로 두기</pre></div>
+    <div class="window"><b>요청하고 나면: 남은 시간이 보입니다</b><iframe data-tap data-wide="620" data-app="form"  title="남은 시간이 보이는 설문 화면"></iframe></div>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>코드를 고치지 않고 설문을 바꿉니다</h2>
+  <div class="buildlay fill" id="set13">
+    <div class="form12"><h3><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>설문설정 시트</h3><label>학교명<input data-set="학교명"></label><label>설문 제목<input data-set="설문 제목"></label><label>희망 장소<input data-set="희망 장소"></label><p><button class="go" id="setGo">저장하고 새로고침</button></p></div>
+    <div class="window"><b>설문 화면</b><iframe data-tap data-app="form" data-wide="560" title="설정을 바꾸면 달라지는 설문 화면"></iframe></div>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>시각이 되면 저절로 닫힙니다</h2>
+  <div class="buildlay fill" id="close13" data-self>
+    <div class="form12"><h3><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>설문설정 시트</h3><div class="vals"><p><b>마감 일시</b><span id="clEnd"></span></p><p><b>설문 열기</b><span id="clOn"></span></p></div><div class="seg down" id="clPick"><button data-v="0">일주일 뒤 마감</button><button data-v="1">15초 뒤 마감</button><button data-v="2">설문 열기를 끔으로</button></div><p id="clSay" aria-live="polite"></p></div>
+    <div class="window"><b>설문 화면</b><iframe data-tap data-app="form" data-wide="560" title="마감되면 닫히는 설문 화면"></iframe></div>
+    <i data-step hidden></i><i data-step hidden></i>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>미리 준비한 완성 코드입니다</h2>
+  <div class="maker files3 fill">
+    <div class="window"><b>code.gs <button class="reset" data-copy="gs">복사</button></b><pre class="code plain" id="gs">// 시트 네 장과 제목 줄
+const TABLES = {
+  설문설정: ['항목', '값'],
+  대상자명단: ['학생ID', '학년', '반', '번호', '이름', '응답코드'],
+  설문응답: ['응답ID', '제출일시', '학생ID', '학급', '번호', '참가여부', '희망장소', '기타의견'],
+  응답현황: ['학급', '전체', '응답', '미응답', '응답률']
+};
+
+// ----- 시트 메뉴 -----
+function onOpen() {
+  SpreadsheetApp.getUi().createMenu('설문 관리')
+    .addItem('1. 시트 네 장 만들기', 'makeSheets')
+    .addItem('2. 가상 학생 넣기', 'addStudents')
+    .addItem('3. 가상 응답 넣기', 'addSamples')
+    .addSeparator()
+    .addItem('응답 현황 보기', 'openDashboard')
+    .addToUi();
+}
+
+function makeSheets() {
+  onlyTeacher_();
+  const file = SpreadsheetApp.getActiveSpreadsheet();
+  PropertiesService.getScriptProperties().setProperty('SHEET_ID', file.getId());
+  for (const [name, titles] of Object.entries(TABLES)) {
+    if (file.getSheetByName(name)) continue; // 이미 있으면 건드리지 않습니다
+    const sheet = file.insertSheet(name);
+    sheet.getRange(1, 1, 1, titles.length).setValues([titles])
+      .setBackground('#2b3fc9').setFontColor('#ffffff');
+    sheet.setFrozenRows(1);
+    if (name === '설문설정') addSettings_();
+  }
+}
+
+function addSettings_() {
+  const day = n =&gt; time_(new Date(Date.now() + n * 86400000)).slice(0, 10);
+  [
+    ['학교명', '늘푸른중학교'],
+    ['설문 제목', '현장체험학습 사전 수요조사'],
+    ['안내 문구', '학부모님의 의견을 듣고자 합니다.'],
+    ['시작 일시', day(-1) + ' 09:00'],
+    ['마감 일시', day(7) + ' 16:00'],
+    ['설문 열기', '켬'],
+    ['희망 장소', '놀이공원, 역사문화체험, 자연생태체험, 과학체험관'],
+    ['완료 문구', '소중한 의견을 보내 주셔서 감사합니다.']
+  ].forEach(row =&gt; append_('설문설정', row));
+}
+
+function addStudents() {
+  makeSheets();
+  if (read_('대상자명단').length) return; // 두 번 눌러도 한 번만 넣습니다
+  const names = [
+    '김하늘 이도윤 박서연 한지호 오유나 강민서 윤재이 임수아 조은우 신예린',
+    '최지우 정민준 서지안 권도현 황보름 안시우 송하린 류건우 전소율 홍이준',
+    '문가온 양서준 배나은 백시현 노아름 구본결 남지유 유태오 심다온 허윤슬'
+  ];
+  let count = 0;
+  names.forEach((line, i) =&gt; line.split(' ').forEach((name, j) =&gt; {
+    count += 1;
+    append_('대상자명단', ['S' + String(count).padStart(3, '0'), 2, i + 1, j + 1, name, code_()]);
+  }));
+}
+
+// 헷갈리는 글자(0, O, 1, I)를 뺀 여섯 자리 응답 코드
+function code_() {
+  const letters = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  return Array.from({ length: 6 }, () =&gt; letters[Math.floor(Math.random() * letters.length)]).join('');
+}
+
+function addSamples() {
+  addStudents();
+  if (read_('설문응답').length) return;
+  const wishes = '놀 놀 역 불 놀 자 과 역 놀 자 놀 역 과 놀 불 자 놀 역 놀 과 놀 자 불 역'.split(' ');
+  const places = { 놀: '놀이공원', 역: '역사문화체험', 자: '자연생태체험', 과: '과학체험관' };
+  const early = read_('대상자명단').filter(s =&gt; s.번호 &lt;= { 1: 10, 2: 8, 3: 6 }[s.반]);
+  early.forEach((s, i) =&gt; append_('설문응답', [
+    'A' + String(i + 1).padStart(3, '0'), time_(new Date(Date.now() - (24 - i) * 600000)),
+    s.학생ID, room_(s), s.번호, places[wishes[i]] ? '참가' : '불참', places[wishes[i]] || '', ''
+  ]));
+  writeStatus_();
+}
+
+// ----- 시트 읽고 쓰기: 이름 끝에 _가 있으면 화면에서 부를 수 없습니다 -----
+function open_(name) {
+  const id = PropertiesService.getScriptProperties().getProperty('SHEET_ID');
+  return SpreadsheetApp.openById(id).getSheetByName(name);
+}
+
+function time_(date) {
+  return Utilities.formatDate(date, 'Asia/Seoul', 'yyyy-MM-dd HH:mm');
+}
+
+function read_(name) {
+  const [titles, ...rows] = open_(name).getDataRange().getValues();
+  return rows.map(row =&gt; Object.fromEntries(
+    titles.map((title, i) =&gt; [title, row[i] instanceof Date ? time_(row[i]) : String(row[i])])
+  ));
+}
+
+// 글자 형식으로 넣고, =로 시작하는 글은 수식으로 실행되지 않게 합니다
+function write_(name, rowNumber, values) {
+  const safe = values.map(v =&gt; String(v).replace(/^[=+\-@']/, "'$&amp;"));
+  open_(name).getRange(rowNumber, 1, 1, values.length).setNumberFormat('@').setValues([safe]);
+}
+
+function append_(name, values) {
+  write_(name, open_(name).getLastRow() + 1, values);
+}
+
+function room_(s) {
+  return s.학년 + '-' + s.반;
+}
+
+// ----- 설문 화면 -----
+function doGet() {
+  return HtmlService.createHtmlOutputFromFile('index')
+    .setTitle('설문')
+    .addMetaTag('viewport', 'width=device-width, initial-scale=1');
+}
+
+function settings_() {
+  return Object.fromEntries(read_('설문설정').map(row =&gt; [row.항목, row.값]));
+}
+
+// 시작 전, 진행 중, 마감을 서버 시각으로 판단합니다
+function state_(set) {
+  const when = text =&gt; {
+    const [y, m, d, h, min, sec] = (String(text).match(/\d+/g) || []).map(Number);
+    return Date.UTC(y, m - 1, d, h - 9, min || 0, sec || 0); // 한국 시간
+  };
+  const start = when(set['시작 일시']);
+  const end = when(set['마감 일시']);
+  const now = Date.now();
+  if (!start || !end) return { state: 'closed', message: '시작 일시와 마감 일시를 확인해 주세요.' };
+  if (set['설문 열기'] !== '켬' || now &gt;= end) return { state: 'closed', message: '설문이 마감되었습니다.' };
+  if (now &lt; start) return { state: 'before', message: '아직 설문 시작 전입니다.' };
+  return { state: 'open', left: end - now };
+}
+
+// 화면에는 학급과 번호만 보냅니다. 이름과 응답 코드는 보내지 않습니다
+function getForm() {
+  const set = settings_();
+  const rooms = {};
+  read_('대상자명단').forEach(s =&gt; { (rooms[room_(s)] = rooms[room_(s)] || []).push(s.번호); });
+  return {
+    school: set['학교명'], title: set['설문 제목'], intro: set['안내 문구'],
+    end: set['마감 일시'], places: places_(set), rooms, ...state_(set)
+  };
+}
+
+function places_(set) {
+  return set['희망 장소'].split(',').map(x =&gt; x.trim()).filter(Boolean);
+}
+
+function submitForm(form) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000); // 여러 명이 함께 내도 한 명씩 처리합니다
+  try {
+    const set = settings_();
+    const now = state_(set);
+    if (now.state !== 'open') return { message: now.message, closed: true };
+
+    const student = read_('대상자명단').find(s =&gt;
+      room_(s) === form.room &amp;&amp; s.번호 === String(form.number) &amp;&amp;
+      s.응답코드 === String(form.code).trim().toUpperCase());
+    if (!student) return { message: '학급, 번호, 응답 코드를 다시 확인해 주세요.' };
+
+    const answers = read_('설문응답');
+    if (answers.some(a =&gt; a.학생ID === student.학생ID)) return { message: '이미 제출한 학생입니다.' };
+
+    if (!['참가', '불참'].includes(form.join)) return { message: '참가 여부를 골라 주세요.' };
+    const place = form.join === '참가' ? form.place : '';
+    if (form.join === '참가' &amp;&amp; !places_(set).includes(place)) return { message: '희망 장소를 골라 주세요.' };
+
+    append_('설문응답', [
+      'A' + String(answers.length + 1).padStart(3, '0'), time_(new Date()), student.학생ID,
+      form.room, student.번호, form.join, place, String(form.note || '').slice(0, 300)
+    ]);
+    writeStatus_();
+    return { ok: true, message: set['완료 문구'] };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+// ----- 선생님만 보는 현황 -----
+function onlyTeacher_() {
+  const me = Session.getActiveUser().getEmail();
+  if (!me || me !== Session.getEffectiveUser().getEmail()) throw new Error('선생님만 볼 수 있습니다.');
+}
+
+function openDashboard() {
+  onlyTeacher_();
+  const page = HtmlService.createHtmlOutputFromFile('admin').setWidth(1000).setHeight(680);
+  SpreadsheetApp.getUi().showModelessDialog(page, '응답 현황');
+}
+
+// 명단과 응답을 학생ID로 견주어 안 낸 학생을 찾습니다
+function count_() {
+  const answers = read_('설문응답');
+  const done = new Set(answers.map(a =&gt; a.학생ID));
+  const students = read_('대상자명단');
+  const rooms = [...new Set(students.map(room_))].map(name =&gt; {
+    const all = students.filter(s =&gt; room_(s) === name);
+    return { name, total: all.length, done: all.filter(s =&gt; done.has(s.학생ID)).length };
+  });
+  return { answers, rooms, missing: students.filter(s =&gt; !done.has(s.학생ID)) };
+}
+
+function writeStatus_() {
+  count_().rooms.forEach((r, i) =&gt; write_('응답현황', i + 2, [
+    r.name, r.total, r.done, r.total - r.done, Math.round(r.done / r.total * 100) + '%'
+  ]));
+}
+
+function loadDashboard() {
+  onlyTeacher_();
+  const { answers, rooms, missing } = count_();
+  const set = settings_();
+  const choices = [...places_(set), '불참'];
+  return {
+    title: set['설문 제목'], time: time_(new Date()), open: state_(set).state === 'open', rooms,
+    places: choices.map(name =&gt; [name, answers.filter(a =&gt; (a.희망장소 || a.참가여부) === name).length]),
+    missing: missing.map(s =&gt; ({ room: room_(s), number: s.번호, name: s.이름 })),
+    notes: answers.map(a =&gt; a.기타의견).filter(Boolean)
+  };
+}</pre></div>
+    <div class="window"><b>index.html: 설문 <button class="reset" data-copy="page">복사</button></b><pre class="code plain" id="page">&lt;!DOCTYPE html&gt;
+&lt;html lang="ko"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;설문&lt;/title&gt;
+&lt;style&gt;
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0 auto; padding: 12px 16px 24px; max-width: 520px; font: 16px/1.45 sans-serif; word-break: keep-all; color: #17211c; background: white; }
+h1 { margin: 0; font-size: 20px; }
+p { margin: 4px 0; }
+#school { font-weight: 700; color: #2b3fc9; }
+#state { padding: 6px 12px; margin: 8px 0; border-radius: 10px; background: #edf0ff; font-weight: 700; }
+#state.closed { background: #fbdfe2; color: #a00d22; }
+h2 { margin: 14px 0 6px; font-size: 16px; }
+.row { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 8px; }
+select, input, textarea { width: 100%; padding: 9px; border: 2px solid #17211c; border-radius: 10px; font: inherit; background: white; color: inherit; }
+textarea { height: 58px; resize: vertical; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+button { padding: 10px; border: 2px solid #b9c4ff; border-radius: 12px; background: white; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+button[aria-pressed=true] { border-color: #2b3fc9; background: #2b3fc9; color: white; }
+#send { width: 100%; margin-top: 12px; padding: 13px; border-color: #2b3fc9; background: #2b3fc9; color: white; font-size: 17px; }
+#send:disabled { opacity: .5; }
+#message { min-height: 24px; margin-top: 8px; font-weight: 700; color: #a00d22; }
+#finish { padding: 34px 10px; text-align: center; }
+#finish b { display: block; font-size: 21px; color: #2b3fc9; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;p id="school"&gt;&lt;/p&gt;
+&lt;h1 id="title"&gt;설문을 불러오고 있습니다&lt;/h1&gt;
+&lt;p id="intro"&gt;&lt;/p&gt;
+&lt;div id="state" role="status" hidden&gt;&lt;/div&gt;
+
+&lt;form id="form" hidden&gt;
+  &lt;h2&gt;1. 학생 정보&lt;/h2&gt;
+  &lt;div class="row"&gt;
+    &lt;select id="room" aria-label="학급"&gt;&lt;/select&gt;
+    &lt;select id="number" aria-label="번호"&gt;&lt;/select&gt;
+    &lt;input id="code" aria-label="응답 코드" placeholder="응답 코드" autocomplete="off" maxlength="6"&gt;
+  &lt;/div&gt;
+  &lt;h2&gt;2. 현장체험학습에 참가하나요?&lt;/h2&gt;
+  &lt;div class="choices" id="join"&gt;
+    &lt;button type="button" data-v="참가"&gt;참가합니다&lt;/button&gt;
+    &lt;button type="button" data-v="불참"&gt;참가하지 않습니다&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div id="placeBox" hidden&gt;
+    &lt;h2&gt;3. 어디로 가고 싶나요?&lt;/h2&gt;
+    &lt;div class="choices" id="place"&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;h2&gt;기타 의견 (선택)&lt;/h2&gt;
+  &lt;textarea id="note" maxlength="300" aria-label="기타 의견"&gt;&lt;/textarea&gt;
+  &lt;button id="send"&gt;제출하기&lt;/button&gt;
+  &lt;div id="message" role="alert"&gt;&lt;/div&gt;
+&lt;/form&gt;
+
+&lt;div id="finish" hidden&gt;&lt;b&gt;제출했습니다&lt;/b&gt;&lt;p id="thanks"&gt;&lt;/p&gt;&lt;/div&gt;
+
+&lt;script&gt;
+const get = id =&gt; document.getElementById(id);
+const answer = { join: '', place: '' };
+let data;
+
+// 고른 단추에 색을 칩니다
+function choose(kind, value) {
+  answer[kind] = value;
+  get(kind).querySelectorAll('button').forEach(b =&gt; b.setAttribute('aria-pressed', b.dataset.v === value));
+  if (kind === 'join') {
+    get('placeBox').hidden = value !== '참가';
+    if (value !== '참가') choose('place', ''); // 고른 장소를 지웁니다
+  }
+}
+for (const kind of ['join', 'place']) {
+  get(kind).onclick = e =&gt; { if (e.target.dataset.v) choose(kind, e.target.dataset.v); };
+}
+
+function options(id, title, list) {
+  get(id).replaceChildren(new Option(title, ''), ...list.map(x =&gt; new Option(x, x)));
+}
+get('room').onchange = () =&gt; options('number', '번호', data.rooms[get('room').value] || []);
+
+function close(message) {
+  get('form').hidden = true;
+  get('state').hidden = false;
+  get('state').className = 'closed';
+  get('state').textContent = message;
+}
+
+function countdown() {
+  const end = Date.now() + data.left; // 서버가 알려 준 남은 시간
+  const timer = setInterval(() =&gt; {
+    const left = Math.ceil((end - Date.now()) / 1000);
+    if (left &lt;= 0) {
+      clearInterval(timer);
+      if (!get('form').hidden) close('설문이 마감되었습니다.');
+      return;
+    }
+    const two = n =&gt; String(n).padStart(2, '0');
+    const day = Math.floor(left / 86400);
+    get('state').textContent = '응답할 수 있습니다. 남은 시간 ' + (day ? day + '일 ' : '')
+      + two(Math.floor(left / 3600) % 24) + ':' + two(Math.floor(left / 60) % 60) + ':' + two(left % 60);
+  }, 250);
+}
+
+function show(result) {
+  data = result;
+  get('school').textContent = data.school;
+  get('title').textContent = data.title;
+  get('intro').textContent = data.intro;
+  if (data.state !== 'open') return close(data.message);
+  options('room', '학급', Object.keys(data.rooms));
+  options('number', '번호', []);
+  get('place').replaceChildren(...data.places.map(name =&gt; {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.dataset.v = name;
+    b.textContent = name;
+    return b;
+  }));
+  get('form').hidden = false;
+  get('state').hidden = false;
+  countdown();
+}
+
+get('form').onsubmit = e =&gt; {
+  e.preventDefault();
+  const form = { room: get('room').value, number: get('number').value, code: get('code').value.trim(), ...answer, note: get('note').value };
+  const need = !form.room || !form.number || !form.code ? '학급, 번호, 응답 코드를 넣어 주세요.'
+    : !form.join ? '참가 여부를 골라 주세요.'
+    : form.join === '참가' &amp;&amp; !form.place ? '희망 장소를 골라 주세요.' : '';
+  get('message').textContent = need;
+  if (need) return;
+  get('send').disabled = true; // 두 번 눌리지 않게 잠급니다
+  get('send').textContent = '제출하고 있습니다';
+  const again = message =&gt; { // 쓴 내용은 그대로 둡니다
+    get('send').disabled = false;
+    get('send').textContent = '제출하기';
+    get('message').textContent = message;
+  };
+  google.script.run
+    .withSuccessHandler(result =&gt; {
+      if (result.closed) return close(result.message);
+      if (!result.ok) return again(result.message);
+      get('form').hidden = get('state').hidden = true;
+      get('finish').hidden = false;
+      get('thanks').textContent = result.message;
+      scrollTo(0, 0);
+    })
+    .withFailureHandler(() =&gt; again('인터넷 연결을 확인하고 다시 눌러 주세요.'))
+    .submitForm(form);
+};
+
+google.script.run
+  .withSuccessHandler(show)
+  .withFailureHandler(() =&gt; close('설문을 불러오지 못했습니다. 잠시 뒤에 다시 열어 주세요.'))
+  .getForm();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre></div>
+    <div class="window"><b>admin.html: 현황 <button class="reset" data-copy="admin">복사</button></b><pre class="code plain" id="admin">&lt;!DOCTYPE html&gt;
+&lt;html lang="ko"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;style&gt;
+* { box-sizing: border-box; }
+body { margin: 0; padding: 10px 14px; font: 15px/1.4 sans-serif; word-break: keep-all; color: #17211c; background: white; }
+header { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+header b { font-size: 18px; margin-right: auto; }
+button, select { padding: 6px 12px; border: 2px solid #2b3fc9; border-radius: 10px; background: white; color: #2b3fc9; font: inherit; font-weight: 700; cursor: pointer; }
+.numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0; }
+.numbers div { border-radius: 12px; padding: 6px 12px; background: #edf0ff; }
+.numbers strong { display: block; font-size: 24px; color: #2b3fc9; }
+.numbers .warn { background: #fdf0d2; }
+.numbers .warn strong { color: #7a5200; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+h2 { font-size: 15px; margin: 4px 0; }
+.bar { display: grid; grid-template-columns: 96px 1fr 52px; gap: 8px; align-items: center; margin: 5px 0; }
+.bar span { height: 14px; border-radius: 9px; background: #e6eaf8; overflow: hidden; }
+.bar i { display: block; height: 100%; background: #2b3fc9; transition: width .6s; }
+.missing { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+.missing h2 { margin-right: auto; }
+#names { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+#names span { border: 2px solid #c08a1c; border-radius: 9px; padding: 3px 10px; background: #fdf0d2; }
+ul { margin: 4px 0; padding-left: 18px; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;&lt;b id="title"&gt;응답 현황&lt;/b&gt;&lt;span id="time"&gt;&lt;/span&gt;&lt;button id="again"&gt;새로고침&lt;/button&gt;&lt;/header&gt;
+&lt;div class="numbers"&gt;
+  &lt;div&gt;전체 &lt;strong id="total"&gt;-&lt;/strong&gt;&lt;/div&gt;
+  &lt;div&gt;응답 &lt;strong id="done"&gt;-&lt;/strong&gt;&lt;/div&gt;
+  &lt;div class="warn"&gt;미응답 &lt;strong id="left"&gt;-&lt;/strong&gt;&lt;/div&gt;
+  &lt;div&gt;응답률 &lt;strong id="rate"&gt;-&lt;/strong&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="missing"&gt;
+  &lt;h2 id="missingTitle"&gt;아직 안 낸 학생&lt;/h2&gt;
+  &lt;select id="room" aria-label="학급"&gt;&lt;/select&gt;
+  &lt;button id="copy"&gt;명단 복사&lt;/button&gt;
+&lt;/div&gt;
+&lt;div id="names"&gt;&lt;/div&gt;
+&lt;div class="two" style="margin-top:10px"&gt;
+  &lt;div&gt;&lt;h2&gt;학급별 응답률&lt;/h2&gt;&lt;div id="rooms"&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div&gt;&lt;h2&gt;희망 장소&lt;/h2&gt;&lt;div id="places"&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id="noteBox" hidden&gt;&lt;h2&gt;기타 의견&lt;/h2&gt;&lt;ul id="notes"&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;script&gt;
+const get = id =&gt; document.getElementById(id);
+let data;
+
+function make(tag, text) {
+  const box = document.createElement(tag);
+  box.textContent = text;
+  return box;
+}
+
+function bar(name, part, whole, label) {
+  const box = make('div', '');
+  box.className = 'bar';
+  const track = make('span', '');
+  const fill = make('i', '');
+  fill.style.width = (whole ? part / whole * 100 : 0) + '%';
+  track.append(fill);
+  box.append(make('b', name), track, make('em', label));
+  return box;
+}
+
+function draw(result) {
+  data = result;
+  const total = data.rooms.reduce((n, r) =&gt; n + r.total, 0);
+  const done = data.rooms.reduce((n, r) =&gt; n + r.done, 0);
+  get('title').textContent = data.title + (data.open ? ' (진행 중)' : ' (마감)');
+  get('time').textContent = data.time + ' 기준';
+  get('total').textContent = total + '명';
+  get('done').textContent = done + '명';
+  get('left').textContent = total - done + '명';
+  get('rate').textContent = (total ? Math.round(done / total * 1000) / 10 : 0) + '%';
+  get('rooms').replaceChildren(...data.rooms.map(r =&gt; bar(r.name, r.done, r.total, r.done + '/' + r.total)));
+  get('places').replaceChildren(...data.places.map(([name, n]) =&gt; bar(name, n, done, n + '명')));
+  const keep = get('room').value;
+  get('room').replaceChildren(new Option('모든 학급', ''), ...data.rooms.map(r =&gt; new Option(r.name, r.name)));
+  get('room').value = keep;
+  get('noteBox').hidden = !data.notes.length;
+  get('notes').replaceChildren(...data.notes.map(n =&gt; make('li', n)));
+  drawMissing();
+}
+
+const picked = () =&gt; data.missing.filter(s =&gt; !get('room').value || s.room === get('room').value);
+
+function drawMissing() {
+  get('missingTitle').textContent = '아직 안 낸 학생 ' + picked().length + '명';
+  get('names').replaceChildren(...(picked().length
+    ? picked().map(s =&gt; make('span', s.room + ' ' + s.number + '번 ' + s.name))
+    : [make('b', '모두 냈습니다')]));
+}
+get('room').onchange = drawMissing;
+
+get('copy').onclick = () =&gt; {
+  const text = make('textarea', data.title + ' 미응답 학생\n'
+    + picked().map(s =&gt; s.room + ' ' + s.number + '번 ' + s.name).join('\n') + '\n총 ' + picked().length + '명');
+  document.body.append(text);
+  text.select();
+  get('copy').textContent = document.execCommand('copy') ? '복사했습니다' : '복사하지 못했습니다';
+  text.remove();
+  setTimeout(() =&gt; { get('copy').textContent = '명단 복사'; }, 2000);
+};
+
+function load() {
+  get('again').disabled = true;
+  google.script.run
+    .withSuccessHandler(result =&gt; { get('again').disabled = false; draw(result); })
+    .withFailureHandler(error =&gt; { get('again').disabled = false; get('time').textContent = error.message; })
+    .loadDashboard();
+}
+get('again').onclick = load;
+load();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre></div>
+    <p class="note both">시트의 확장 프로그램, Apps Script에 파일 세 개를 만들고 시트를 새로고침해 '설문 관리' 메뉴를 차례로 누릅니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>설문 화면을 배포합니다</h2>
+  <div class="stack body">
+    <ol class="chain" style="--n:5">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>배포</b><span>새 배포를 누릅니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg><b>웹 앱</b><span>유형을 고릅니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><b>실행: 나</b><span>내 시트에 저장합니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-globe"/></svg><b>접근: 모든 사용자</b><span>로그인 없이 답합니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>주소</b><span>QR이나 알림으로 보냅니다</span></li>
+    </ol>
+    <p class="define" data-step>학교 계정에서는 '모든 사용자'가 보이지 않을 수 있습니다. 그때는 <b>학교 관리자 설정</b>을 확인합니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>옆 선생님과 바꿔서 시험합니다</h2>
+  <div class="check body">
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg>로그인하지 않은 휴대폰에서 열립니다</span><b></b><em>됩니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>제출하면 시트에 한 줄이 생깁니다</span><b></b><em>됩니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stop"/></svg>같은 학생은 두 번 내지 못합니다</span><b></b><em>됩니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg>미응답 명단에서 이름이 빠집니다</span><b></b><em>됩니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-clock"/></svg>마감한 뒤에는 제출되지 않습니다</span><b></b><em>됩니다</em></button>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>설문을 신청 앱으로 바꿉니다</h2>
+  <div class="buildlay fill" id="seat13">
+    <div class="window"><b>실습 8. Gemini에 보낼 요청 <button class="reset" data-copy="p8">복사</button></b><pre class="ptext" id="p8">이 설문 앱을 복사해서
+방과후학교 신청 앱으로 바꿔 줘.
+
+- 문항을 프로그램 고르기로 바꾸기
+- 프로그램: 배드민턴, 농구, 축구, 티볼
+- 프로그램마다 정원 20명
+- 남은 자리를 보여 주고 다 차면 못 고르게 하기
+- 동시에 신청해도 정원을 넘지 않게
+  정원 확인과 저장을 한 번에 처리하기
+- 선생님 화면에는 프로그램별 신청자 명단
+
+새 시트를 만들어서
+기존 설문 응답과 섞이지 않게 해 줘.</pre></div>
+    <div class="seats"><h3>방과후학교 신청 (연습)</h3><div id="seatList"></div><p id="seatSay" aria-live="polite"></p></div>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>내 업무에 맞는 설문을 설계합니다</h2>
+  <div class="buildlay fill withtabs" id="design13">
+    <div class="seg" id="dPick"><button data-v="0">방과후학교</button><button data-v="1">교직원 연수</button><button data-v="2">가정통신문</button><button data-v="3">급식</button><button data-v="4">축제 부스</button><button data-v="5">체육대회</button></div>
+    <div class="form12"><label>물어볼 문항 (쉼표로 나눕니다) <input id="d1"></label><label>제출 조건 <input id="d2"></label><label>선생님이 볼 것 <input id="d3"></label><p class="note">고쳐 쓰면 오른쪽 요청이 바로 바뀝니다.</p></div>
+    <div class="window"><b>Gemini에 보낼 첫 요청 <button class="reset" data-copy="dText">복사</button></b><pre class="ptext" id="dText"></pre></div>
+  </div>
+</section>
+
+<section class="scene" data-part="13-3">
+  <h2>실제 설문에 쓰기 전에 확인합니다</h2>
+  <div class="stack body">
+    <ol class="tiles" style="--n:4">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><b>가상 자료</b><span>연습은 지어낸 명단으로</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>응답 코드</b><span>학생마다 따로 전합니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>최소 수집</b><span>꼭 필요한 것만 묻습니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg><b>보관</b><span>시트 공유와 삭제할 날 정하기</span></li>
+    </ol>
+    <p class="define" data-step>실제 개인정보를 받을 때는 <b>수집 동의와 학교 지침</b>을 먼저 확인합니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="end">
+  <h2>정리하기</h2>
+  <div class="stack body">
+    <ol class="chain" style="--n:5">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><b>고르기</b><span>구글 설문지인지 웹앱인지</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>명단</b><span>전체 명단이 있어야 합니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>서버 확인</b><span>코드, 중복, 마감</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><b>현황</b><span>안 낸 학생이 보입니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>설정</b><span>시트만 고쳐 다시 씁니다</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="scene full" data-part="end">
+  <p>학교 업무의 번거로움이<br>다음 웹앱의 시작입니다.</p>
+  <h2 class="genko">제출은 휴대폰으로|확인은 한눈에</h2>
+</section>
+
+<section class="scene full" data-part="end">
+  <p>다음 14차시</p>
+  <h2 class="genko">나만의 움직이는|홈페이지 만들기</h2>
+  <a class="go" href="../index.html">차시 목록으로</a>
+</section>
+
+</main>
+<script src="../assets/pics.js"></script>
+<script src="../assets/genko.js"></script>
+<script src="../assets/record.js"></script>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/activity.js"></script>
+<script src="../assets/server.js"></script>
+<script src="../assets/lesson13.js"></script>
+<script src="../assets/cue.js"></script>
+</body>
+</html>

@@ -54,7 +54,7 @@ function moveHand() {
   hand.hidden = !target;
   if (target) {
     const r = target.getBoundingClientRect();
-    const x = target.matches('.check .pick') ? r.left + r.height * .5 : r.left + Math.min(r.width * .78, r.width - 8);
+    const x = target.matches('.check .pick') ? r.left + Math.min(r.height * .5, r.width * .06) : r.left + Math.min(r.width * .78, r.width - 8);
     hand.style.transform = `translate(${x}px, ${r.top + r.height * .45}px)`;
   }
   requestAnimationFrame(moveHand);

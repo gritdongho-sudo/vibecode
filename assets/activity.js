@@ -80,3 +80,26 @@ function drawSheet(table, rows, fresh = false) {
     return tr;
   }));
 }
+
+// 설계 카드: 카드를 고르면 요청문에 그 부분이 들어간다
+document.querySelectorAll('.deal').forEach(deal => {
+  const cards = [...deal.querySelectorAll('[data-d]')];
+  const parts = [...deal.querySelectorAll('.ptext span')];
+  let on = new Set();
+  const draw = last => {
+    cards.forEach((c, i) => c.setAttribute('aria-pressed', on.has(i)));
+    parts.forEach((p, i) => { p.hidden = !on.has(i); p.classList.toggle('here', i === last); });
+    deal.querySelector('.empty').hidden = on.size > 0;
+    const box = deal.querySelector('.ptext');
+    if (on.has(last)) box.scrollTop = parts[last].offsetTop - box.offsetTop - 12;
+  };
+  cards.forEach((c, i) => c.addEventListener('click', () => {
+    if (!on.delete(i)) on.add(i);
+    draw(i);
+  }));
+  deal.querySelector('[data-dealcopy]').addEventListener('click', e => copyTo(e.currentTarget, parts.filter(p => !p.hidden).map(p => p.textContent).join('')));
+  deal.closest('.scene').addEventListener('steps', e => {
+    on = new Set(cards.map((_, i) => i).filter(i => i < e.detail));
+    draw(e.detail - 1);
+  });
+});
