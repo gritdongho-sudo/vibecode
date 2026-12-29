@@ -572,6 +572,14 @@ td code{font-size:1.5rem;color:#152a94}
 #plan13 .wire11 [data-z="4"]{grid-template-columns:1fr 1fr}#link12 .window>b{padding-block:.12rem}#sheet13{grid-template-columns:1fr 1.5fr}#sheet13 .window:last-of-type{grid-template-rows:auto auto auto minmax(0,1fr)}
 @media(max-width:900px),(max-width:1100px) and (max-aspect-ratio:1/1){.pairlay,.wronglay,#sheet13,#set13,#close13,.maker.files3{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.wronglay .window,.wanted{grid-column:auto}.pairlay .window,.wronglay .window,#set13 .window,#close13 .window{height:480px}.pairlay>.foot{flex-wrap:wrap}.maker.files3 .window{height:300px}.talk p,.pairlay>.foot,#mnSay,.wanted,.wanted b,.wronglay .seg button,.vals p,#clSay,#seatList .go,#seatSay,#both13 .cells{font-size:16px}#both13 .cells{font-size:14px}.wanted strong{font-size:18px}#minus13 .kids{grid-template-columns:repeat(5,1fr)}#minus13 .kids li{font-size:14px}#minus13 .kids .pic{width:42px;height:42px}.talk .pic{width:44px;height:44px}#sheet13 .window{height:auto;min-height:360px}}
 
+/* 1차시 모델과 Canvas */
+#model01,#canvas01{grid-template-columns:1fr 1.25fr}.pickside{display:grid;align-content:center;gap:1.2rem}.pickside .go{justify-self:start}
+#mdPick button{font-size:1.6rem}.feature p{font-size:1.6rem;line-height:1.45}.feature .plan{font-size:1.3rem;font-weight:700;color:var(--blue)}
+.ask01{border:2px solid var(--ink);border-radius:1rem;padding:1.2rem 1.4rem;display:grid;gap:1.2rem;font-size:1.5rem;line-height:1.45}.ask01>div{display:flex;align-items:center;gap:.8rem;min-height:3rem}
+.plus{font-size:2.2rem;line-height:1;color:var(--soft)}.chip{display:inline-flex;align-items:center;gap:.5rem;border-radius:.5rem;padding:.3rem .8rem;background:var(--wash);color:var(--green);font-size:1.3rem;font-weight:700}.chip[hidden],.tabs01[hidden]{display:none}.chip .pic{width:1.9rem;height:1.9rem}
+.tabs01{float:right;display:inline-flex;gap:.6rem}#cvTabs [aria-pressed=true]{background:var(--green);color:#fff;box-shadow:none}#canvas01 .window:has(#cvRun[hidden]){box-shadow:none}#canvas01 .window:has(#cvRun[hidden]) .tap{display:none}.canvasbox{height:100%}.canvasbox>[hidden]{display:none}.canvasbox .code{height:100%;border-radius:0;margin:0}.canvasbox iframe{width:100%;height:100%;border:0}
+@media(max-width:900px),(max-width:1100px) and (max-aspect-ratio:1/1){#model01,#canvas01{grid-template-columns:minmax(0,1fr)}#canvas01 .window{height:320px}#mdPick button,.feature p,.ask01{font-size:16px}.chip,.feature .plan{font-size:15px}.chip .pic{width:22px;height:22px}}
+
 /* 그림 */
 .pic{display:block;flex:none;width:5rem;height:5rem;overflow:visible}
 .goals.drawn li{grid-template-columns:4.6rem 1fr 5rem}.goals.drawn.wide li{grid-template-columns:7rem 1fr 5rem}.goals.drawn .pic{width:4.6rem;height:4.6rem}
