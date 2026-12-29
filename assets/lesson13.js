@@ -8,7 +8,7 @@ window.callServer = async (name, args) => {
   return result;
 };
 const fakeRun = `<script>window.google={script:{run:new Proxy({},{get:()=>ok=>({withFailureHandler:no=>new Proxy({},{get:(_,name)=>(...a)=>parent.callServer(name,a).then(ok,no)})})})}}<\/script>`;
-const filler = `<script>addEventListener('message',e=>{const f=e.data.fill;if(!f)return;const go=()=>{if(!data)return setTimeout(go,50);if(data.state!=='open')return;const g=id=>document.getElementById(id);g('room').value=f.room;g('room').onchange();g('number').value=f.number;g('code').value=f.code;choose('join',f.join);choose('place',f.place);g('message').textContent='';g('note').value=f.note||'';g('message').scrollIntoView({block:'end'})};go()})<\/script>`;
+const filler = `<script>addEventListener('message',e=>{const f=e.data.fill;if(!f)return;const go=()=>{if(!data)return setTimeout(go,50);if(data.state!=='open')return;const g=id=>document.getElementById(id);g('room').value=f.room;g('room').onchange();g('number').value=f.number;g('code').value=f.code;choose('join',f.join);choose('place',f.place);g('message').textContent='';g('note').value=f.note||'';scrollTo(0,document.body.scrollHeight)};go()})<\/script>`;
 const pages = { form: '#page', admin: '#admin' };
 // 요청 단계: 1은 조건이 없는 화면, 2부터 완성 화면
 const early = '<style>#placeBox{display:block!important}</style>';

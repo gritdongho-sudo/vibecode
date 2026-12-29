@@ -17,7 +17,7 @@ const talks = [
   날짜.textContent =
     new Date().toLocaleDateString('ko-KR');
 </script>`];
-const frameStyle = `<style>body{margin:0;height:100vh;display:flex;flex-direction:column;gap:5vw;align-items:center;justify-content:center;font:700 max(18px,8vw) "Malgun Gothic",sans-serif;color:#17211c}p{margin:0;min-height:1.4em}button{font:inherit;font-size:.8em;padding:.5em 1em;border:0;border-radius:.4em;background:#17211c;color:#fff}button:disabled{opacity:.4}</style>`;
+const frameStyle = `<style>body{margin:0;height:100vh;display:flex;flex-direction:column;gap:min(5vw,6vh);align-items:center;justify-content:center;font:700 max(18px,min(8vw,16vh)) "Malgun Gothic",sans-serif;color:#17211c}p{margin:0;min-height:1.4em}button{font:inherit;font-size:.8em;padding:.5em 1em;border:0;border-radius:.4em;background:#17211c;color:#fff}button:disabled{opacity:.4}</style>`;
 const forwardKeys = `<script>addEventListener('keydown',e=>{if(['ArrowRight','ArrowLeft','PageUp','PageDown'].includes(e.key))parent.postMessage({lessonKey:e.key},'*')})</script>`;
 let talk = 0;
 const talkButtons = [...document.querySelectorAll('.say button')];

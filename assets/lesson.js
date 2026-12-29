@@ -14,6 +14,8 @@ function show(index, allSteps = false) {
   steps().forEach(s => s.classList.toggle('on', allSteps));
   partButtons.forEach(b => b.dataset.part === scenes[now].dataset.part
     ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+  const part = document.querySelector('.bar nav [aria-current]');
+  if (part) part.parentElement.scrollLeft = part.offsetLeft - part.parentElement.offsetLeft - 16;
   counter.textContent = `${now + 1} / ${scenes.length}`;
   document.querySelector('main').scrollTop = 0;
   if (location.hash !== `#${now + 1}`) history.replaceState(null, '', `#${now + 1}`);
