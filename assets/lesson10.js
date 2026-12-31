@@ -30,22 +30,22 @@ const line = (name, value, on) => `<p class="row${on ? ' here' : ''}"><span>${na
 $('#keymake').addEventListener('steps', e => {
   const at = e.detail;
   $('#keyMock').innerHTML = `<p class="tools"><span>채팅</span><span class="${at === 1 ? 'here' : ''}">API 키</span>${at > 0 ? `<span class="main${at === 2 ? ' here' : ''}">API 키 만들기</span>` : ''}</p>`
-    + (at < 3 ? `<div class="dialog"><h3>${at ? 'API 키' : '로그인했습니다'}</h3><p>${at ? '아직 만든 키가 없습니다' : '내 구글 계정으로 들어왔습니다'}</p></div>`
-      : `<div class="dialog"><h3>키를 만들었습니다</h3>${line('내 키', '진짜-키-1234 (예시)', at === 3)}${line('복사', at === 3 ? '누르세요' : '복사했습니다', false)}${at === 4 ? '<p class="here">붙여 넣을 곳: 스크립트 속성</p>' : ''}</div>`);
+    + (at < 3 ? `<div class="dialog"><h3>${at ? 'API 키' : '로그인했습니다.'}</h3><p>${at ? '아직 만든 키가 없습니다.' : '내 구글 계정으로 들어왔습니다.'}</p></div>`
+      : `<div class="dialog"><h3>키를 만들었습니다.</h3>${line('내 키', '진짜-키-1234 (예시)', at === 3)}${line('복사', at === 3 ? '누르세요.' : '복사했습니다.', false)}${at === 4 ? '<p class="here">붙여 넣을 곳: 스크립트 속성</p>' : ''}</div>`);
 });
 $('#propmake').addEventListener('steps', e => {
   const at = e.detail;
-  $('#propMock').innerHTML = `<p class="tools"><span>편집기</span><span>실행</span><span class="${at ? '' : 'here'}">프로젝트 설정</span></p><div class="dialog${at === 1 ? ' here' : ''}"><h3>스크립트 속성</h3>${line('속성', at > 1 ? 'GEMINI_API_KEY' : '', at === 2)}${line('값', at > 2 ? '●●●●●●●●●●' : '', at === 3)}<p class="${at === 4 ? 'here' : ''}">${at === 4 ? '저장했습니다' : '스크립트 속성 저장'}</p></div>`;
+  $('#propMock').innerHTML = `<p class="tools"><span>편집기</span><span>실행</span><span class="${at ? '' : 'here'}">프로젝트 설정</span></p><div class="dialog${at === 1 ? ' here' : ''}"><h3>스크립트 속성</h3>${line('속성', at > 1 ? 'GEMINI_API_KEY' : '', at === 2)}${line('값', at > 2 ? '●●●●●●●●●●' : '', at === 3)}<p class="${at === 4 ? 'here' : ''}">${at === 4 ? '저장했습니다.' : '스크립트 속성 저장'}</p></div>`;
 });
 
 // 10-3 실행이 끝나도 남는 값
 let keepRuns = 0;
 function drawKeep() {
-  $('#keepCount').textContent = keepRuns ? `${keepRuns}번 실행했습니다` : '아직 실행하지 않았습니다';
+  $('#keepCount').textContent = keepRuns ? `${keepRuns}번 실행했습니다.` : '아직 실행하지 않았습니다.';
   $('#keepVar').textContent = keepRuns ? 1 : 0;
   $('#keepProp').textContent = keepRuns;
-  $('#keepVarSay').textContent = keepRuns ? '끝나면 사라져서 늘 0부터 시작합니다' : '';
-  $('#keepPropSay').textContent = keepRuns ? '지난번 값에 이어서 더합니다' : '';
+  $('#keepVarSay').textContent = keepRuns ? '끝나면 사라져서 늘 0부터 시작합니다.' : '';
+  $('#keepPropSay').textContent = keepRuns ? '지난번 값에 이어서 더합니다.' : '';
   $('#keepSay').textContent = keepRuns > 1 ? '스크립트 속성만 지난 값을 기억합니다. 그래서 키도 한 번만 넣으면 됩니다.' : keepRuns ? '한 번 더 실행해 보세요.' : '명령을 여러 번 실행해 보세요.';
   $('#keepSay').className = 'state good';
 }
@@ -59,7 +59,7 @@ function drawHard() {
   segment($('#hPlace'), place);
   segment($('#hWho'), who);
   $('#hCode').textContent = place ? "const key = 보관함\n  .getProperty('GEMINI_API_KEY');" : "const key =\n  '진짜-키-1234';";
-  $('#hTag').textContent = place ? '이름만 보입니다' : '키가 보입니다';
+  $('#hTag').textContent = place ? '이름만 보입니다.' : '키가 보입니다.';
   $('#hTag').className = `fileTag ${place ? '' : 'miss'}`;
   $('#hSay').textContent = place ? '코드를 보여 주어도 키는 보관함에 남아 있습니다.'
     : ['지금은 나만 보지만, 코드를 보내는 순간 키도 함께 갑니다.', '코드를 도와 달라고 보냈는데 키까지 보냈습니다. 새 키로 바꿔야 합니다.', '오류를 물으려고 코드를 붙여 넣었는데 키까지 들어갔습니다. 새 키로 바꿔야 합니다.'][who];

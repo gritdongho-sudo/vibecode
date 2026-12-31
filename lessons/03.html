@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="3-1">3-1 세 부분</button><button data-part="3-2">3-2 찾아보기</button><button data-part="3-3">3-3 바꿔 보기</button><button data-part="end">정리하기</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="3-1">1. 웹페이지의 세 부분</button><button data-part="3-2">2. 세 부분 찾아보기</button><button data-part="3-3">3. 직접 바꿔 보기</button><button data-part="end">학습정리</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -23,67 +23,70 @@
 </section>
 
 <section class="scene" data-part="start">
-  <h2>학습목표</h2>
-  <ol class="goals drawn body">
-    <li><b>1</b>웹페이지의 골격(HTML), 옷(CSS), 움직임(JavaScript)을 구분할 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg></li>
-    <li><b>2</b>만들어진 웹앱의 디자인을 바꿔 볼 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg></li>
-    <li><b>3</b>버튼을 눌렀을 때의 반응을 바꾸고 다시 열어 확인할 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg></li>
-  </ol>
-</section>
-
-<section class="scene" data-part="start">
-  <h2>학습내용</h2>
-  <ol class="goals drawn wide body">
-    <li><b>3-1</b><span>웹페이지의 세 부분<small>설문지로 보는 HTML, CSS, JavaScript와 알아 두어야 하는 까닭</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg></li>
-    <li><b>3-2</b><span>세 부분 찾아보기<small>요청 문장과 코드에서 골격, 옷, 움직임 찾기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg></li>
-    <li><b>3-3</b><span>직접 바꿔 보기<small>제목과 문구, 버튼 색과 간격, 안내 메시지 바꾸기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg></li>
-  </ol>
+  <div class="aims body">
+    <div>
+      <h2>학습목표</h2>
+      <ol>
+        <li><b>1</b><span>웹페이지의 골격(HTML), 옷(CSS), 움직임(JavaScript)을 구분할 수 있다.</span></li>
+        <li><b>2</b><span>만들어진 웹앱의 디자인을 바꿔 볼 수 있다.</span></li>
+        <li><b>3</b><span>버튼을 눌렀을 때의 반응을 바꾸고 다시 열어 확인할 수 있다.</span></li>
+      </ol>
+    </div>
+    <div>
+      <h2>학습내용</h2>
+      <ol class="parts">
+        <li><b>1</b><span>웹페이지의 세 부분</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg></li>
+        <li><b>2</b><span>세 부분 찾아보기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg></li>
+        <li><b>3</b><span>직접 바꿔 보기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg></li>
+      </ol>
+    </div>
+  </div>
 </section>
 
 <section class="scene full" data-part="3-1">
-  <p>3-1</p>
+  <p>학습내용 1</p>
   <h2 class="genko">웹페이지의|세 부분</h2>
 </section>
 
 <section class="scene" data-part="3-1">
-  <h2>HTML 파일 하나에 세 가지 언어가 담깁니다</h2>
+  <h2>HTML 파일 하나에 세 가지 언어가 담깁니다.</h2>
   <div class="filebox body">
     <b>퀴즈.html</b>
     <ul>
-      <li><b>HTML</b><span>제목, 글, 버튼 같은 내용과 구조를 적습니다<small>HyperText Markup Language</small></span></li>
-      <li data-step><b>CSS</b><span>색, 크기, 배치 같은 디자인을 꾸밉니다<small>Cascading Style Sheets</small></span></li>
-      <li data-step><b>JS</b><span>눌렀을 때 반응하는 기능을 만듭니다<small>JavaScript, 줄여서 JS. Java와는 다른 언어</small></span></li>
+      <li><b>HTML</b><span>제목, 글, 버튼 같은 내용과 구조를 적습니다.<small>HyperText Markup Language</small></span></li>
+      <li data-step><b>CSS</b><span>색, 크기, 배치 같은 디자인을 꾸밉니다.<small>Cascading Style Sheets</small></span></li>
+      <li data-step><b>JS</b><span>눌렀을 때 반응하는 기능을 만듭니다.<small>JavaScript, 줄여서 JS. Java와는 다른 언어</small></span></li>
     </ul>
   </div>
 </section>
 
 <section class="scene" data-part="3-1">
-  <h2>사람에 비유하면 골격, 옷, 움직임입니다</h2>
+  <h2>사람에 비유하면 골격, 옷, 움직임입니다.</h2>
   <div class="kinds body">
-    <figure><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="20" r="13"/><path d="M60 33v52M42 46h36M46 58h28M49 69h22M42 46L26 86M78 46l16 40M60 85h-14l-4 50M60 85h14l4 50"/></svg><b>HTML은 골격</b><em>명사: 무엇이 있는지</em><p>글자와 칸을 놓습니다</p></figure>
-    <figure data-step><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="20" r="13" fill="#fff"/><path d="M47 17q13-16 26 0" stroke-width="8"/><path d="M26 86l-1 5M94 86l1 5M42 128l-1 9M78 128l1 9"/><path d="M44 38h32l20 44-11 5-9-20v26H44V67l-9 20-11-5z" fill="#0f5a3c" stroke="#0f5a3c"/><path d="M45 93h30l5 36H66l-6-24-6 24H40z" fill="#17211c"/></svg><b>CSS는 옷</b><em>형용사: 어떻게 보이는지</em><p>색과 크기, 간격을 정합니다</p></figure>
-    <figure data-step><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="24" r="13" fill="#fff"/><path d="M47 21q13-16 26 0" stroke-width="8"/><path d="M44 46L24 18M40 122l-12 8M86 118l14 2"/><path d="M44 42h32l24 20-7 9-17-12v32H44V60L24 28l9-6z" fill="#0f5a3c" stroke="#0f5a3c"/><path d="M45 91h30l16 25-11 7-20-20-16 23-13-7z" fill="#17211c"/><path d="M8 30q-4-14 6-24M106 40q10 6 10 18M108 128h10" stroke="#cf1f2e" stroke-width="4"/></svg><b>JavaScript는 움직임</b><em>동사: 무엇을 하는지</em><p>버튼을 누르면 반응하게 합니다</p></figure>
+    <figure><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="20" r="13"/><path d="M60 33v52M42 46h36M46 58h28M49 69h22M42 46L26 86M78 46l16 40M60 85h-14l-4 50M60 85h14l4 50"/></svg><b>HTML은 골격</b><em>명사: 무엇이 있는지</em><p>글자와 칸을 놓습니다.</p></figure>
+    <figure data-step><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="20" r="13" fill="#fff"/><path d="M47 17q13-16 26 0" stroke-width="8"/><path d="M26 86l-1 5M94 86l1 5M42 128l-1 9M78 128l1 9"/><path d="M44 38h32l20 44-11 5-9-20v26H44V67l-9 20-11-5z" fill="#0f5a3c" stroke="#0f5a3c"/><path d="M45 93h30l5 36H66l-6-24-6 24H40z" fill="#17211c"/></svg><b>CSS는 옷</b><em>형용사: 어떻게 보이는지</em><p>색과 크기, 간격을 정합니다.</p></figure>
+    <figure data-step><svg viewBox="0 0 120 142" fill="none" stroke="#17211c" stroke-width="5" stroke-linecap="round" aria-hidden="true"><circle cx="60" cy="24" r="13" fill="#fff"/><path d="M47 21q13-16 26 0" stroke-width="8"/><path d="M44 46L24 18M40 122l-12 8M86 118l14 2"/><path d="M44 42h32l24 20-7 9-17-12v32H44V60L24 28l9-6z" fill="#0f5a3c" stroke="#0f5a3c"/><path d="M45 91h30l16 25-11 7-20-20-16 23-13-7z" fill="#17211c"/><path d="M8 30q-4-14 6-24M106 40q10 6 10 18M108 128h10" stroke="#cf1f2e" stroke-width="4"/></svg><b>JavaScript는 움직임</b><em>동사: 무엇을 하는지</em><p>버튼을 누르면 반응하게 합니다.</p></figure>
   </div>
 </section>
 
 <section class="scene" data-part="3-1" id="survey">
-  <h2>설문지에 하나씩 더하면 이렇게 달라집니다</h2>
+  <h2>설문지에 하나씩 더하면 이렇게 달라집니다.</h2>
   <div class="trio fill">
     <div class="window"><b>HTML만: 글자와 칸</b><iframe title="HTML만 있는 설문지"></iframe></div>
     <div class="window" data-step><b>CSS 추가: 색과 크기</b><iframe title="CSS를 더한 설문지"></iframe></div>
-    <div class="window" data-step><b>JS 추가: 제출을 눌러 보세요</b><iframe data-tap title="JS까지 더한 설문지"></iframe></div>
+    <div class="window" data-step><b>JS 추가: 제출을 눌러 보세요.</b><iframe data-tap title="JS까지 더한 설문지"></iframe></div>
   </div>
 </section>
 
 <section class="scene" data-part="3-1">
-  <h2>온라인 설문지도 세 부분으로 볼 수 있습니다</h2>
+  <h2>온라인 설문지도 세 부분으로 볼 수 있습니다.</h2>
   <div class="stack body">
   <table class="body">
     <thead><tr><th style="width:28%">부분</th><th>설문지에서 하는 일</th></tr></thead>
     <tbody>
       <tr><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>골격 HTML</b></td><td>질문, 보기, 답을 쓰는 칸, 제출 버튼</td></tr>
       <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>옷 CSS</b></td><td>위쪽 색 띠, 글자 크기, 버튼의 색과 모양</td></tr>
-      <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>움직임 JS</b></td><td>제출을 누르면 빠진 답을 알려 주고 응답을 보냅니다</td></tr>
+      <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>움직임 JS</b></td><td>제출을 누르면 빠진 답을 알려 주고 응답을 보냅니다.</td></tr>
     </tbody>
   </table>
     <p class="define" data-step>보낸 응답을 받아 <b>스프레드시트에 쌓는 일</b>은 인터넷 너머의 구글 서버가 합니다. 7차시에서 직접 연결해 봅니다.</p>
@@ -91,7 +94,7 @@
 </section>
 
 <section class="scene" data-part="3-1" id="layers">
-  <h2>AI에게 이렇게 말하면 하나씩 더해집니다</h2>
+  <h2>AI에게 이렇게 말하면 하나씩 더해집니다.</h2>
   <div class="layers fill">
     <div class="pieces">
       <div><h3>HTML <q>"이름 세 개와 칭찬하기 버튼을 만들어 줘."</q></h3><pre class="code"></pre></div>
@@ -103,14 +106,14 @@
 </section>
 
 <section class="scene" data-part="3-1">
-  <h2>HTML, CSS, JavaScript는 쓰임이 서로 다릅니다</h2>
+  <h2>HTML, CSS, JavaScript는 쓰임이 서로 다릅니다.</h2>
   <div class="stack body">
     <table class="body">
       <thead><tr><th style="width:19%">언어</th><th style="width:32%">하는 일</th><th>말로 바꾸면</th></tr></thead>
       <tbody>
-        <tr><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>HTML</b></td><td>구조를 표시합니다</td><td>"여기는 제목, 여기는 문단이야."</td></tr>
-        <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>CSS</b></td><td>모양의 규칙을 정합니다</td><td>"제목은 빨간색, 크기는 20px로 해 줘."</td></tr>
-        <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>JavaScript</b></td><td>조건을 따지고 계산합니다</td><td>"버튼을 누르면 숫자를 1 더해 줘."</td></tr>
+        <tr><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>HTML</b></td><td>구조를 표시합니다.</td><td>"여기는 제목, 여기는 문단이야."</td></tr>
+        <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>CSS</b></td><td>모양의 규칙을 정합니다.</td><td>"제목은 빨간색, 크기는 20px로 해 줘."</td></tr>
+        <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>JavaScript</b></td><td>조건을 따지고 계산합니다.</td><td>"버튼을 누르면 숫자를 1 더해 줘."</td></tr>
       </tbody>
     </table>
     <p class="define" data-step>한 언어로 모두 처리하면 너무 복잡해집니다. 그래서 <b>역할을 나누어 씁니다.</b> 이것을 '관심사의 분리'라고 합니다.</p>
@@ -121,11 +124,11 @@
   <h2>왜 세 언어를 알아야 할까요?</h2>
   <div class="stack body">
   <table class="body">
-    <thead><tr><th style="width:52%">AI가 이렇게 답하면</th><th>이런 뜻입니다</th></tr></thead>
+    <thead><tr><th style="width:52%">AI가 이렇게 답하면</th><th>이런 뜻입니다.</th></tr></thead>
     <tbody>
-      <tr><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>"HTML에 입력 칸을 추가했습니다."</b></td><td>화면에 새로운 칸이 생겼습니다</td></tr>
-      <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>"CSS에서 버튼 색상을 변경했습니다."</b></td><td>보이는 모양만 바뀌었습니다</td></tr>
-      <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>"JavaScript의 클릭 동작을 수정했습니다."</b></td><td>눌렀을 때의 반응이 바뀌었습니다</td></tr>
+      <tr><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>"HTML에 입력 칸을 추가했습니다."</b></td><td>화면에 새로운 칸이 생겼습니다.</td></tr>
+      <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>"CSS에서 버튼 색상을 변경했습니다."</b></td><td>보이는 모양만 바뀌었습니다.</td></tr>
+      <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>"JavaScript의 클릭 동작을 수정했습니다."</b></td><td>눌렀을 때의 반응이 바뀌었습니다.</td></tr>
     </tbody>
   </table>
     <p class="define" data-step>AI도 이 세 언어로 만들고 설명합니다. 외울 필요는 없고, <b>어느 부분 이야기인지 알아들으면</b> 충분합니다.</p>
@@ -133,7 +136,7 @@
 </section>
 
 <section class="scene full" data-part="3-2">
-  <p>3-2</p>
+  <p>학습내용 2</p>
   <h2 class="genko">세 부분|찾아보기</h2>
 </section>
 
@@ -151,9 +154,9 @@
 </section>
 
 <section class="scene" data-part="3-2">
-  <h2>코드에서는 이 표시를 찾으면 됩니다</h2>
+  <h2>코드에서는 이 표시를 찾으면 됩니다.</h2>
   <table class="body">
-    <thead><tr><th style="width:22%">부분</th><th style="width:38%">찾을 표시</th><th>이렇게 생겼습니다</th></tr></thead>
+    <thead><tr><th style="width:22%">부분</th><th style="width:38%">찾을 표시</th><th>이렇게 생겼습니다.</th></tr></thead>
     <tbody>
       <tr><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>골격 HTML</b></td><td>꺾쇠로 감싼 이름표</td><td><code>&lt;h1&gt;제목&lt;/h1&gt;</code></td></tr>
       <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>옷 CSS</b></td><td><code>&lt;style&gt;</code> 안, 이름: 값;</td><td><code>color: green;</code></td></tr>
@@ -163,7 +166,7 @@
 </section>
 
 <section class="scene" data-part="3-2">
-  <h2>2차시 퀴즈 앱에서 세 부분을 찾아봅시다</h2>
+  <h2>2차시 퀴즈 앱에서 세 부분을 찾아봅시다.</h2>
   <div class="read body">
     <div><pre class="code">&lt;h1&gt;배드민턴 규칙 퀴즈&lt;/h1&gt;
 &lt;p id="situation"&gt;&lt;/p&gt;
@@ -190,10 +193,10 @@ get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요.
 </section>
 
 <section class="scene" data-part="3-2">
-  <h2>바꾸고 싶은 부분만 골라 바꿉니다</h2>
+  <h2>바꾸고 싶은 부분만 골라 바꿉니다.</h2>
   <div class="stack body">
   <table class="body">
-    <thead><tr><th style="width:22%">바꾸고 싶은 것</th><th style="width:22%">손댈 곳</th><th>이렇게 요청합니다</th></tr></thead>
+    <thead><tr><th style="width:22%">바꾸고 싶은 것</th><th style="width:22%">손댈 곳</th><th>이렇게 요청합니다.</th></tr></thead>
     <tbody>
       <tr><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>글자</b></td><td>골격 HTML</td><td>"제목 글자만 바꿔 줘. 나머지는 그대로 둬."</td></tr>
       <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>디자인</b></td><td>옷 CSS</td><td>"색만 바꿔 줘. 글과 기능은 그대로 둬."</td></tr>
@@ -205,40 +208,40 @@ get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요.
 </section>
 
 <section class="scene" data-part="3-2">
-  <h2>역할을 나누면 고치기도, 함께 일하기도 쉽습니다</h2>
+  <h2>역할을 나누면 고치기도, 함께 일하기도 쉽습니다.</h2>
   <div class="stack body">
     <ol class="tiles" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>고치기 쉽습니다</b><span>색만 바꿀 때는 CSS만</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>나누어 일합니다</b><span>화면과 기능을 동시에</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><b>다시 씁니다</b><span>CSS 하나로 여러 페이지</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><b>누구나 씁니다</b><span>화면 낭독기도 읽습니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>고치기 쉽습니다.</b><span>색만 바꿀 때는 CSS만</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>나누어 일합니다.</b><span>화면과 기능을 동시에</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><b>다시 씁니다.</b><span>CSS 하나로 여러 페이지</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><b>누구나 씁니다.</b><span>화면 낭독기도 읽습니다.</span></li>
     </ol>
   </div>
 </section>
 
 <section class="scene full" data-part="3-3">
-  <p>3-3</p>
+  <p>학습내용 3</p>
   <h2 class="genko">직접|바꿔 보기</h2>
 </section>
 
 <section class="scene" data-part="3-3">
-  <h2>바꾸는 방법은 두 가지입니다</h2>
+  <h2>바꾸는 방법은 두 가지입니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class="good"><h3>채팅으로 바꾸기</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg></p>
-      <p class="cap">여러 곳을 바꾸거나 기능을 더할 때<br>코드를 몰라도 되지만, 말하지 않은 곳도 바뀔 수 있습니다</p>
+      <p class="cap">여러 곳을 바꾸거나 기능을 더할 때<br>코드를 몰라도 되지만, 말하지 않은 곳도 바뀔 수 있습니다.</p>
       </div>
       <div class="" data-step><h3>코드에서 직접 바꾸기</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg></p>
-      <p class="cap">제목 한 줄, 색 하나처럼 작은 곳<br>정확히 바뀌지만, 기호를 지우면 멈출 수 있습니다</p>
+      <p class="cap">제목 한 줄, 색 하나처럼 작은 곳<br>정확히 바뀌지만, 기호를 지우면 멈출 수 있습니다.</p>
       </div>
     </div>
   </div>
 </section>
 
 <section class="scene" data-part="3-3" id="asks">
-  <h2>방법 1. 채팅으로 바꿔 봅시다</h2>
+  <h2>방법 1. 채팅으로 바꿔 봅시다.</h2>
   <div class="stack body">
     <ul class="asks">
       <li><b>제목과 문구</b><q>제목을 '우리 반 배드민턴 퀴즈'로 바꾸고, 버튼 글자 '다음 스테이지'를 '다음 문제'로 바꿔 줘. 디자인과 기능은 그대로 둬.</q><button class="go">복사</button></li>
@@ -250,7 +253,7 @@ get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요.
 </section>
 
 <section class="scene" data-part="3-3">
-  <h2>방법 2. 코드에서는 글자와 값만 바꿉니다</h2>
+  <h2>방법 2. 코드에서는 글자와 값만 바꿉니다.</h2>
   <div class="stack body">
     <ul class="keep">
       <li><span>골격</span><code>&lt;h1&gt;<mark>배드민턴 규칙 퀴즈</mark>&lt;/h1&gt;</code></li>
@@ -262,22 +265,22 @@ get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요.
 </section>
 
 <section class="scene" data-part="3-3">
-  <h2>제목과 문구를 바꿔 봅시다</h2>
+  <h2>제목과 문구를 바꿔 봅시다.</h2>
   <div class="lab fill" data-layer="h">
     <div>
-      <p><b>해 보기</b>: 제목을 내 과목 이름으로 바꿉니다</p>
+      <p><b>해 보기</b>: 제목을 내 과목 이름으로 바꿉니다.</p>
       <div class="window"><b>코드 <button class="reset">처음으로</button></b><textarea class="code plain" spellcheck="false" aria-label="고쳐 볼 코드"></textarea></div>
-      <p class="tips">꺾쇠 사이의 글자만 고치면 됩니다</p>
+      <p class="tips">꺾쇠 사이의 글자만 고치면 됩니다.</p>
     </div>
     <div class="window"><b>바뀐 화면</b><iframe sandbox="allow-scripts" title="고친 코드의 화면"></iframe></div>
   </div>
 </section>
 
 <section class="scene" data-part="3-3">
-  <h2>버튼 색과 간격을 바꿔 봅시다</h2>
+  <h2>버튼 색과 간격을 바꿔 봅시다.</h2>
   <div class="lab fill" data-layer="c">
     <div>
-      <p><b>해 보기</b>: green을 navy나 orange로, 숫자를 더 크게 바꿉니다</p>
+      <p><b>해 보기</b>: green을 navy나 orange로, 숫자를 더 크게 바꿉니다.</p>
       <div class="window"><b>코드 <button class="reset">처음으로</button></b><textarea class="code plain" spellcheck="false" aria-label="고쳐 볼 코드"></textarea></div>
       <p class="tips">background는 배경색, padding은 안쪽 여백, margin-top은 위쪽 간격</p>
     </div>
@@ -286,75 +289,52 @@ get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요.
 </section>
 
 <section class="scene" data-part="3-3">
-  <h2>버튼을 누르면 나오는 안내를 바꿔 봅시다</h2>
+  <h2>버튼을 누르면 나오는 안내를 바꿔 봅시다.</h2>
   <div class="lab fill" data-layer="j">
     <div>
-      <p><b>해 보기</b>: 안내 글자를 바꾸고 오른쪽에서 제출하기를 누릅니다</p>
+      <p><b>해 보기</b>: 안내 글자를 바꾸고 오른쪽에서 제출하기를 누릅니다.</p>
       <div class="window"><b>코드 <button class="reset">처음으로</button></b><textarea class="code plain" spellcheck="false" aria-label="고쳐 볼 코드"></textarea></div>
-      <p class="tips">따옴표 안의 글자만 고치면 됩니다</p>
+      <p class="tips">따옴표 안의 글자만 고치면 됩니다.</p>
     </div>
     <div class="window"><b>바뀐 화면</b><iframe sandbox="allow-scripts" title="고친 코드의 화면"></iframe></div>
   </div>
 </section>
 
 <section class="scene" data-part="3-3">
-  <h2>저장하고 다시 열어 확인합니다</h2>
+  <h2>저장하고 다시 열어 확인합니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:5">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><b>Ctrl+F</b><span>바꿀 글자를 찾습니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><b>Ctrl+F</b><span>바꿀 글자를 찾습니다.</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>고치기</b><span>글자나 값만</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>Ctrl+S</b><span>저장합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><b>F5</b><span>새로고침합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>눌러 보기</b><span>바뀐 반응을 봅니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>Ctrl+S</b><span>저장합니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><b>F5</b><span>새로고침합니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>눌러 보기</b><span>바뀐 반응을 봅니다.</span></li>
     </ol>
     <p class="define" data-step>그대로라면 <b>저장했는지, 같은 파일인지</b> 봅니다. 화면이 멈췄으면 앞 번호 파일로 돌아갑니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="3-3">
-  <h2>내 퀴즈 앱을 세 군데 바꿔 봅시다</h2>
+  <h2>내 퀴즈 앱을 세 군데 바꿔 봅시다.</h2>
   <div class="check body">
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg>제목을 내 과목에 맞게 바꿨습니다</span><b>골격</b><em>해냈습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg>버튼 색을 바꿨습니다</span><b>옷</b><em>해냈습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg>버튼 사이 간격을 넓혔습니다</span><b>옷</b><em>해냈습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg>안내 메시지를 바꿨습니다</span><b>움직임</b><em>해냈습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg>저장하고 다시 열어 확인했습니다</span><b>확인</b><em>해냈습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg>제목을 내 과목에 맞게 바꿨습니다.</span><b>골격</b><em>해냈습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg>버튼 색을 바꿨습니다.</span><b>옷</b><em>해냈습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg>버튼 사이 간격을 넓혔습니다.</span><b>옷</b><em>해냈습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg>안내 메시지를 바꿨습니다.</span><b>움직임</b><em>해냈습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg>저장하고 다시 열어 확인했습니다.</span><b>확인</b><em>해냈습니다</em></button>
   </div>
 </section>
 
 <section class="scene" data-part="end">
-  <h2>정리하기: 웹페이지의 세 부분</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>HTML</b><span>골격</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>CSS</b><span>옷</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>JavaScript</b><span>움직임</span></li>
-    </ol>
-    <p class="define" data-step>AI의 설명이 <b>어느 부분 이야기인지</b> 알아들으면 됩니다.</p>
-  </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>정리하기: 세 부분 찾아보기</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>글자와 칸</b><span>골격: 꺾쇠 이름표</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>색과 크기</b><span>옷: style</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>누르면 생기는 일</b><span>움직임: script</span></li>
-    </ol>
-    <p class="define" data-step>바꿀 부분과 <b>그대로 둘 부분</b>을 함께 말합니다.</p>
-  </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>정리하기: 직접 바꿔 보기</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg><b>큰 변화는</b><span>채팅으로</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>작은 글자와 값은</b><span>코드에서, 기호는 그대로</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><b>바꾼 뒤에는</b><span>저장하고 새로고침</span></li>
-    </ol>
-  </div>
+  <h2>학습정리</h2>
+  <ol class="recap body">
+    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg><h3><b>1</b>웹페이지의 세 부분</h3>
+      <dl><div><dt>HTML</dt><dd>글자, 칸, 버튼을 놓는 골격입니다.</dd></div><div><dt>CSS</dt><dd>색, 크기, 간격을 정하는 옷입니다.</dd></div><div><dt>JavaScript</dt><dd>눌렀을 때 반응하는 움직임입니다.</dd></div></dl></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><h3><b>2</b>세 부분 찾아보기</h3>
+      <dl><div><dt>골격 찾기</dt><dd>꺾쇠로 감싼 이름표를 찾습니다.</dd></div><div><dt>옷 찾기</dt><dd>style 안에서 색과 크기를 찾습니다.</dd></div><div><dt>움직임 찾기</dt><dd>script 안에서 누르면 할 일을 찾습니다.</dd></div></dl></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><h3><b>3</b>직접 바꿔 보기</h3>
+      <dl><div><dt>채팅으로</dt><dd>바꿀 부분과 그대로 둘 부분을 함께 말합니다.</dd></div><div><dt>코드에서</dt><dd>글자와 값만 바꾸고 기호는 그대로 둡니다.</dd></div><div><dt>확인</dt><dd>저장하고 새로고침한 뒤 눌러 봅니다.</dd></div></dl></li>
+  </ol>
 </section>
 
 <section class="scene full" data-part="end">

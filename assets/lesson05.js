@@ -10,9 +10,9 @@ function drawWhere() {
   segment($('#place'), where.place);
   segment($('#power'), where.power);
   const { place, power } = where;
-  drawNode('#nLaptop', power ? 'laptopoff' : 'laptop', !place, power ? '안 열립니다' : '열립니다', !power);
+  drawNode('#nLaptop', power ? 'laptopoff' : 'laptop', !place, power ? '안 열립니다.' : '열립니다.', !power);
   drawNode('#nServer', 'server', place, place ? '항상 켜짐' : '비어 있음', place);
-  drawNode('#nPhone', place ? 'phoneok' : 'phoneno', false, place ? '열립니다' : '안 열립니다', place);
+  drawNode('#nPhone', place ? 'phoneok' : 'phoneno', false, place ? '열립니다.' : '안 열립니다.', place);
   $('#nServer').classList.toggle('dim', !place);
   $('#w1').classList.toggle('on', !!place && !power);
   $('#w2').classList.toggle('on', !!place);
@@ -60,11 +60,11 @@ const draw = name => `<svg class="pic" viewBox="0 0 120 120" aria-hidden="true">
 const loopForm = '<h3>이름 적기</h3><p class="blank">학생01</p><p><span class="go">저장</span></p>';
 const loop = [
   ['', '', "학생이 웹앱 주소를 누릅니다. 아직 화면이 비어 있습니다.", -1],
-  ['', draw('guide') + '<pre class="code">doGet()</pre><p>화면을 보내 줍니다</p>', "1단계. 안내원 doGet이 깨어나 index.html을 보내 줍니다.", 1],
+  ['', draw('guide') + '<pre class="code">doGet()</pre><p>화면을 보내 줍니다.</p>', "1단계. 안내원 doGet이 깨어나 index.html을 보내 줍니다.", 1],
   [loopForm, '', "2단계. 학생이 이름을 쓰고 저장을 누릅니다. 무전기 google.script.run이 code.gs를 부릅니다.", 0],
-  [loopForm, draw('radio') + '<pre class="code">saveName(\'학생01\')</pre><p>이름을 받았습니다</p>', "3단계. code.gs가 무전을 받고 내 허락을 받은 권한으로 시트를 엽니다.", 1],
-  [loopForm, draw('pencil') + '<pre class="code">appendRow([...])</pre><p>한 줄을 적습니다</p>', "3단계. 시트 맨 아래에 이름이 적힙니다.", 2],
-  [loopForm + '<p class="toast">저장했습니다</p>', draw('bell') + '<p>끝났다고 알렸습니다</p>', "4단계. 끝났다는 무전이 돌아오고 화면에 '저장했습니다'가 나옵니다.", 0]
+  [loopForm, draw('radio') + '<pre class="code">saveName(\'학생01\')</pre><p>이름을 받았습니다.</p>', "3단계. code.gs가 무전을 받고 내 허락을 받은 권한으로 시트를 엽니다.", 1],
+  [loopForm, draw('pencil') + '<pre class="code">appendRow([...])</pre><p>한 줄을 적습니다.</p>', "3단계. 시트 맨 아래에 이름이 적힙니다.", 2],
+  [loopForm + '<p class="toast">저장했습니다.</p>', draw('bell') + '<p>끝났다고 알렸습니다.</p>', "4단계. 끝났다는 무전이 돌아오고 화면에 '저장했습니다.'가 나옵니다.", 0]
 ];
 $('#loop').addEventListener('steps', e => {
   const [screen, code, say, active] = loop[e.detail];
@@ -84,7 +84,7 @@ function drawAnswers() {
   drawSheet($('#surveySheet'), [['이름', '동아리'], ...answers], answers.length > 0);
   $('#surveyToast').hidden = !answers.length;
   $('#surveyToast').className = 'toast';
-  $('#surveyToast').textContent = '시트에 한 줄을 적었습니다';
+  $('#surveyToast').textContent = '시트에 한 줄을 적었습니다.';
 }
 onSegment('#club', pickClub);
 $('#survey5').addEventListener('submit', e => {
@@ -190,7 +190,7 @@ let allowed = false;
 let runs = 0;
 function drawRun(asking = false) {
   $('#ask').hidden = !asking;
-  $('#log').textContent = asking ? '' : runs ? `실행 완료: 시트에 ${runs}줄을 적었습니다` : '실행을 눌러 보세요.';
+  $('#log').textContent = asking ? '' : runs ? `실행 완료: 시트에 ${runs}줄을 적었습니다.` : '실행을 눌러 보세요.';
   drawSheet($('#runSheet'), [['시각', '이름'], ...Array.from({ length: Math.min(runs, 5) }, (_, i) => [`오전 9:0${i + 1}`, '학생01'])], runs > 0);
 }
 $('#run').addEventListener('click', () => {

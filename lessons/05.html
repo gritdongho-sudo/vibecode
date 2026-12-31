@@ -17,7 +17,7 @@
 </svg>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="5-1">5-1 서버와 배포</button><button data-part="5-2">5-2 작동방법</button><button data-part="5-3">5-3 첫 명령</button><button data-part="end">정리하기</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="5-1">1. 내 컴퓨터 파일은 왜 학생이 못 열까?</button><button data-part="5-2">2. 앱스크립트 작동방법 이해하기</button><button data-part="5-3">3. 첫 명령 실행하기</button><button data-part="end">학습정리</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -29,25 +29,28 @@
 </section>
 
 <section class="scene" data-part="start">
-  <h2>학습목표</h2>
-  <ol class="goals drawn body">
-    <li><b>1</b>서버(항상 켜진 컴퓨터)와 배포(인터넷에 올리기)의 뜻을 말할 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg></li>
-    <li><b>2</b>구글 시트에서 앱스크립트(명령 공간)를 열 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg></li>
-    <li><b>3</b>앱스크립트로 하기 좋은 일과 어려운 일을 구분할 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg></li>
-  </ol>
-</section>
-
-<section class="scene" data-part="start">
-  <h2>학습내용</h2>
-  <ol class="goals drawn wide body">
-    <li><b>5-1</b><span>내 컴퓨터 파일은 왜 학생이 못 열까?<small>서버와 배포의 뜻, 구글이 빌려주는 컴퓨터</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneno"/></svg></li>
-    <li><b>5-2</b><span>앱스크립트 작동방법 이해하기<small>컴퓨터가 읽는 대본, 화면에서 시트까지 가는 길</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg></li>
-    <li><b>5-3</b><span>첫 명령 실행하기<small>설문지로 보는 HTML과 스크립트, 정해진 코드로 연결하기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg></li>
-  </ol>
+  <div class="aims body">
+    <div>
+      <h2>학습목표</h2>
+      <ol>
+        <li><b>1</b><span>서버(항상 켜진 컴퓨터)와 배포(인터넷에 올리기)의 뜻을 말할 수 있다.</span></li>
+        <li><b>2</b><span>구글 시트에서 앱스크립트(명령 공간)를 열 수 있다.</span></li>
+        <li><b>3</b><span>앱스크립트로 하기 좋은 일과 어려운 일을 구분할 수 있다.</span></li>
+      </ol>
+    </div>
+    <div>
+      <h2>학습내용</h2>
+      <ol class="parts">
+        <li><b>1</b><span>내 컴퓨터 파일은 왜 학생이 못 열까?</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneno"/></svg></li>
+        <li><b>2</b><span>앱스크립트 작동방법 이해하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg></li>
+        <li><b>3</b><span>첫 명령 실행하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg></li>
+      </ol>
+    </div>
+  </div>
 </section>
 
 <section class="scene full" data-part="5-1">
-  <p>5-1</p>
+  <p>학습내용 1</p>
   <h2 class="genko">내 컴퓨터 파일은|왜 학생이 못 열까?</h2>
 </section>
 
@@ -62,16 +65,16 @@
 </section>
 
 <section class="scene" data-part="5-1">
-  <h2>서버는 항상 켜진 컴퓨터입니다</h2>
+  <h2>서버는 항상 켜진 컴퓨터입니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>내 컴퓨터 (로컬)</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-laptopoff"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-drawer"/></svg></p>
-      <p class="cap">끄면 닫히는, 책상 서랍 속 학습지입니다</p>
+      <p class="cap">끄면 닫히는, 책상 서랍 속 학습지입니다.</p>
       </div>
       <div class="good" data-step><h3>서버 (온라인)</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sun"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-moon"/></svg></p>
-      <p class="cap">밤에도 켜진, 언제나 열린 학교 누리집입니다</p>
+      <p class="cap">밤에도 켜진, 언제나 열린 학교 누리집입니다.</p>
       </div>
     </div>
     <p class="define" data-step>서버도 컴퓨터입니다. <b>꺼지지 않고, 부탁을 받으면 답합니다.</b></p>
@@ -79,16 +82,16 @@
 </section>
 
 <section class="scene" data-part="5-1">
-  <h2>웹앱에는 보이는 앞면과 보이지 않는 뒤쪽이 있습니다</h2>
+  <h2>웹앱에는 보이는 앞면과 보이지 않는 뒤쪽이 있습니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class="good"><h3>앞면 (프론트엔드)</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-input"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg></p>
-      <p class="cap">눈에 보입니다</p>
+      <p class="cap">눈에 보입니다.</p>
       </div>
       <div class="dark" data-step><h3>뒤쪽 (백엔드, 서버)</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-box"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg></p>
-      <p class="cap">눈에 보이지 않습니다</p>
+      <p class="cap">눈에 보이지 않습니다.</p>
       </div>
     </div>
     <p class="define" data-step>서버는 <b>뒤쪽에 있는 창고이자 금고</b>입니다.</p>
@@ -96,7 +99,7 @@
 </section>
 
 <section class="scene" data-part="5-1">
-  <h2>서버는 네 가지 일을 합니다</h2>
+  <h2>서버는 네 가지 일을 합니다.</h2>
   <div class="stack body">
     <ol class="tiles" style="--n:4">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-box"/></svg><b>창고</b><span>기억하기</span></li>
@@ -122,12 +125,12 @@
 </section>
 
 <section class="scene" data-part="5-1">
-  <h2>값을 보내면 서버가 답을 돌려줍니다</h2>
+  <h2>값을 보내면 서버가 답을 돌려줍니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><b>입력</b><span>'3번'을 고릅니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-mail"/></svg><b>요청</b><span>서버로 보냅니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>처리</b><span>채점하고 적습니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><b>입력</b><span>'3번'을 고릅니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-mail"/></svg><b>요청</b><span>서버로 보냅니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>처리</b><span>채점하고 적습니다.</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneok"/></svg><b>응답</b><span>'정답입니다'</span></li>
     </ol>
     <p class="define" data-step>보내는 것이 <b>요청</b>, 돌려받는 것이 <b>응답</b>입니다.</p>
@@ -135,7 +138,7 @@
 </section>
 
 <section class="scene" data-part="5-1" id="votes">
-  <h2>모두가 같은 결과를 보아야 합니다</h2>
+  <h2>모두가 같은 결과를 보아야 합니다.</h2>
   <div class="twin fill">
     <div class="pickrow"><b>표를 세는 곳</b><div class="seg" id="keeper"><button data-v="0">각자의 휴대폰</button><button data-v="1">서버 한 곳</button></div></div>
     <div class="window"><b>학생 A의 화면</b><div class="paper vote"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bowl"/></svg><strong id="voteA">0</strong><button class="go" data-vote="A">한 표 주기</button></div></div>
@@ -146,16 +149,16 @@
 </section>
 
 <section class="scene" data-part="5-1">
-  <h2>배포는 인터넷에 올려 링크를 만드는 것입니다</h2>
+  <h2>배포는 인터넷에 올려 링크를 만드는 것입니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>배포 전: 집 부엌</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-kitchen"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg></p>
-      <p class="cap">나 혼자 만들고 맛봅니다</p>
+      <p class="cap">나 혼자 만들고 맛봅니다.</p>
       </div>
       <div class="good" data-step><h3>배포 후: 문을 연 식당</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shop"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg></p>
-      <p class="cap">주소를 아는 사람이 찾아옵니다</p>
+      <p class="cap">주소를 아는 사람이 찾아옵니다.</p>
       </div>
     </div>
     <p class="define" data-step><b>배포(Deploy)</b>는 웹앱을 서버에 올려 다른 사람도 쓰게 하는 일입니다.</p>
@@ -163,18 +166,18 @@
 </section>
 
 <section class="scene" data-part="5-1">
-  <h2>배포하기 전과 후는 이렇게 다릅니다</h2>
+  <h2>배포하기 전과 후는 이렇게 다릅니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>배포 전</h3>
       <p class="address">localhost:3000</p>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-laptop"/></svg></p>
-      <p class="cap">이 컴퓨터에서만 열립니다</p>
+      <p class="cap">이 컴퓨터에서만 열립니다.</p>
       </div>
       <div class="good" data-step><h3>배포 후</h3>
       <p class="address">https://내사이트.com</p>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-laptop"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-globe"/></svg></p>
-      <p class="cap">어디서나, 하루 24시간 열립니다</p>
+      <p class="cap">어디서나, 하루 24시간 열립니다.</p>
       </div>
     </div>
     <p class="define" data-step><b>localhost</b>는 '바로 이 컴퓨터'라는 뜻입니다. 학생에게 보내도 열리지 않습니다.</p>
@@ -182,7 +185,7 @@
 </section>
 
 <section class="scene" data-part="5-1">
-  <h2>앱스크립트는 구글이 빌려주는 항상 켜진 컴퓨터입니다</h2>
+  <h2>앱스크립트는 구글이 빌려주는 항상 켜진 컴퓨터입니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>따로 준비할 때</h3>
@@ -191,41 +194,41 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-box"/></svg><b>저장</b><span>Supabase</span></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>배포</b><span>Firebase</span></li>
     </ol>
-      <p class="cap">서비스마다 가입하고 서로 이어 줍니다</p>
+      <p class="cap">서비스마다 가입하고 서로 이어 줍니다.</p>
       </div>
       <div class="good" data-step><h3>앱스크립트로 할 때</h3>
     <ol class="chain mini" style="--n:2">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><b>구글 계정</b><span>하나</span></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>서버, 저장, 배포</b><span>한곳에서</span></li>
     </ol>
-      <p class="cap">가입과 설치를 새로 하지 않습니다</p>
+      <p class="cap">가입과 설치를 새로 하지 않습니다.</p>
       </div>
     </div>
   </div>
 </section>
 
 <section class="scene full" data-part="5-2">
-  <p>5-2</p>
+  <p>학습내용 2</p>
   <h2 class="genko">앱스크립트|작동방법 이해하기</h2>
 </section>
 
 <section class="scene" data-part="5-2" id="play">
-  <h2>스크립트는 컴퓨터가 읽는 대본입니다</h2>
+  <h2>스크립트는 컴퓨터가 읽는 대본입니다.</h2>
   <div class="layers even fill">
     <div class="window"><b>대본(Script): 위에서부터 차례대로</b><ol class="paper lines5" id="script"><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>시트를 연다</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-calendar"/></svg>맨 아래 줄에 오늘 날짜를 적는다</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg>그 옆에 '학생01'을 적는다</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg>'저장했습니다'라고 알린다</li></ol></div>
-    <div class="window"><b>컴퓨터가 한 일</b><div class="paper"><table class="cells" id="playSheet"></table><p class="toast" id="playToast">저장했습니다</p></div></div>
+    <div class="window"><b>컴퓨터가 한 일</b><div class="paper"><table class="cells" id="playSheet"></table><p class="toast" id="playToast">저장했습니다.</p></div></div>
     <p class="note both">배우가 대본대로 연기하듯, 컴퓨터는 적힌 명령을 한 줄씩 그대로 합니다.</p>
     <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
   </div>
 </section>
 
 <section class="scene" data-part="5-2">
-  <h2>스크립트에는 이런 특징이 있습니다</h2>
+  <h2>스크립트에는 이런 특징이 있습니다.</h2>
   <div class="stack body">
     <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><b>자동</b><span>손으로 하던 일을 대신합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-feather"/></svg><b>짧고 가벼움</b><span>새로 설치하지 않습니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg><b>얹혀서 돌아감</b><span>이미 있는 프로그램 안에서 일합니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><b>자동</b><span>손으로 하던 일을 대신합니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-feather"/></svg><b>짧고 가벼움</b><span>새로 설치하지 않습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg><b>얹혀서 돌아감</b><span>이미 있는 프로그램 안에서 일합니다.</span></li>
     </ol>
   </div>
 </section>
@@ -253,7 +256,7 @@
 </section>
 
 <section class="scene" data-part="5-2" id="loop">
-  <h2>저장 버튼을 누르면 이렇게 한 바퀴를 돕니다</h2>
+  <h2>저장 버튼을 누르면 이렇게 한 바퀴를 돕니다.</h2>
   <div class="stage3 fill">
     <div class="window" id="st0"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg>index.html: 보이는 화면</b><div class="paper"></div></div>
     <div class="window" id="st1"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg>code.gs: 뒤쪽 구글 서버</b><div class="paper"></div></div>
@@ -264,13 +267,13 @@
 </section>
 
 <section class="scene" data-part="5-2">
-  <h2>코드에서 이 이름들을 찾아봅시다</h2>
+  <h2>코드에서 이 이름들을 찾아봅시다.</h2>
   <div class="stack body">
     <ol class="tiles" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-guide"/></svg><b>doGet</b><span>안내원: 화면을 보내 줍니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>google.<wbr>script.run</b><span>무전기: code.gs를 부릅니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>appendRow</b><span>직원: 시트에 한 줄 적습니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg><b>withSuccess<wbr>Handler</b><span>완료 무전: 끝났다고 알립니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-guide"/></svg><b>doGet</b><span>안내원: 화면을 보내 줍니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>google.<wbr>script.run</b><span>무전기: code.gs를 부릅니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>appendRow</b><span>직원: 시트에 한 줄 적습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg><b>withSuccess<wbr>Handler</b><span>완료 무전: 끝났다고 알립니다.</span></li>
     </ol>
     <p class="define" data-step>웹앱 만들기는 <b>앞면을 그리고, 뒷면에 할 일을 적고, 무전기로 잇는 일</b>입니다.</p>
   </div>
@@ -289,7 +292,7 @@
 </section>
 
 <section class="scene" data-part="5-2">
-  <h2>빌려 쓰는 컴퓨터라서 정해진 한도가 있습니다</h2>
+  <h2>빌려 쓰는 컴퓨터라서 정해진 한도가 있습니다.</h2>
   <div class="stack body">
     <ol class="tiles num" style="--n:3">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-clock"/></svg><b>6분</b><span>명령 한 번에 일하는 시간</span></li>
@@ -301,12 +304,12 @@
 </section>
 
 <section class="scene full" data-part="5-3">
-  <p>5-3</p>
+  <p>학습내용 3</p>
   <h2 class="genko">첫 명령|실행하기</h2>
 </section>
 
 <section class="scene" data-part="5-3">
-  <h2>HTML은 보여 주고, 스크립트는 일합니다</h2>
+  <h2>HTML은 보여 주고, 스크립트는 일합니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>HTML: 메뉴판과 주문서</h3>
@@ -342,9 +345,9 @@
 </section>
 
 <section class="scene" data-part="5-3" id="forms">
-  <h2>구글 설문지를 떠올려 봅시다</h2>
+  <h2>구글 설문지를 떠올려 봅시다.</h2>
   <div class="layers even fill">
-    <div class="window"><b>보이는 설문지: 제출해 보세요</b><form class="paper" id="survey5"><h3>동아리 신청</h3><label>이름 <input id="who" autocomplete="off" maxlength="12"></label><div class="seg" id="club"><button type="button" data-v="0">축구</button><button type="button" data-v="1">배구</button><button type="button" data-v="2">연극</button></div><button class="go">제출</button></form></div>
+    <div class="window"><b>보이는 설문지: 제출해 보세요.</b><form class="paper" id="survey5"><h3>동아리 신청</h3><label>이름 <input id="who" autocomplete="off" maxlength="12"></label><div class="seg" id="club"><button type="button" data-v="0">축구</button><button type="button" data-v="1">배구</button><button type="button" data-v="2">연극</button></div><button class="go">제출</button></form></div>
     <div class="window"><b>뒤에서 일어나는 일</b><div class="paper"><table class="cells" id="surveySheet"></table><p class="toast" id="surveyToast" aria-live="polite"></p></div></div>
     <p class="note both"><b>제목, 입력칸, 버튼은 HTML</b>이 하는 일, <b>시트에 적고 알리는 것은 스크립트</b>가 하는 일과 같습니다.</p>
     <i data-step hidden></i><i data-step hidden></i>
@@ -352,7 +355,7 @@
 </section>
 
 <section class="scene" data-part="5-3">
-  <h2>구글 시트에서 앱스크립트를 엽니다</h2>
+  <h2>구글 시트에서 앱스크립트를 엽니다.</h2>
   <div class="layers fill">
     <div class="window"><b>구글 시트 (설명용 그림)</b><div class="sheetmock" id="menuMock">
       <p class="menubar"><span>파일</span><span>수정</span><span>보기</span><span>삽입</span><span>서식</span><span>데이터</span><span>도구</span><span class="ext">확장 프로그램</span><span>도움말</span></p>
@@ -360,16 +363,16 @@
       <table class="cells"><tr><td></td><td>A</td><td>B</td></tr><tr><td>1</td><td>시각</td><td>이름</td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr></table>
     </div></div>
     <ol class="picsteps">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>새 시트를 만듭니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-plug"/></svg>확장 프로그램을 누릅니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg>Apps Script를 누릅니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg>새 탭에 명령 공간이 열립니다</li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>새 시트를 만듭니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-plug"/></svg>확장 프로그램을 누릅니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg>Apps Script를 누릅니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg>새 탭에 명령 공간이 열립니다.</li>
     </ol>
   </div>
 </section>
 
 <section class="scene" data-part="5-3" id="places">
-  <h2>명령 공간에서 다섯 곳을 찾습니다</h2>
+  <h2>명령 공간에서 다섯 곳을 찾습니다.</h2>
   <div class="layers fill">
     <div class="window"><b>명령 공간 (설명용 그림)</b><div class="editor" id="editor">
       <div class="tools"><span data-n="3">저장</span><span data-n="4">실행</span><span>firstCommand</span></div>
@@ -380,29 +383,29 @@
       <div class="log" data-n="5">실행 로그</div>
     </div></div>
     <ol class="steps self">
-      <li data-step>파일 목록: 여러 파일을 고릅니다</li>
-      <li data-step>코드 칸: 명령을 붙여 넣습니다</li>
-      <li data-step>저장: 고친 뒤 꼭 누릅니다</li>
-      <li data-step>실행: 고른 명령을 시작합니다</li>
-      <li data-step>실행 로그: 결과와 오류가 나옵니다</li>
+      <li data-step>파일 목록: 여러 파일을 고릅니다.</li>
+      <li data-step>코드 칸: 명령을 붙여 넣습니다.</li>
+      <li data-step>저장: 고친 뒤 꼭 누릅니다.</li>
+      <li data-step>실행: 고른 명령을 시작합니다.</li>
+      <li data-step>실행 로그: 결과와 오류가 나옵니다.</li>
     </ol>
   </div>
 </section>
 
 <section class="scene" data-part="5-3">
-  <h2>첫 명령은 시트에 한 줄 적기입니다</h2>
+  <h2>첫 명령은 시트에 한 줄 적기입니다.</h2>
   <div class="read body">
-    <div><pre class="code">function <mark>firstCommand</mark>() {</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><b>명령의 이름</b>이 이름을 골라 실행합니다</p></div>
+    <div><pre class="code">function <mark>firstCommand</mark>() {</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><b>명령의 이름</b>이 이름을 골라 실행합니다.</p></div>
     <div data-step><pre class="code">  const file = SpreadsheetApp.<mark>getActiveSpreadsheet</mark>();
-  const sheet = file.getSheets()[0];</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>시트 열기</b>지금 시트의 첫 번째 탭을 고릅니다</p></div>
+  const sheet = file.getSheets()[0];</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>시트 열기</b>지금 시트의 첫 번째 탭을 고릅니다.</p></div>
     <div data-step><pre class="code">  sheet.<mark>appendRow</mark>([new Date(), '학생01']);
-}</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>한 줄 적기</b>지금 시각과 이름을 적습니다</p></div>
+}</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>한 줄 적기</b>지금 시각과 이름을 적습니다.</p></div>
     <p data-step><button class="go" id="copyFirst">첫 명령 코드 복사</button></p>
   </div>
 </section>
 
 <section class="scene" data-part="5-3" id="first">
-  <h2>실행을 누르고 시트를 확인합니다</h2>
+  <h2>실행을 누르고 시트를 확인합니다.</h2>
   <div class="layers even fill">
     <div class="window"><b>명령 공간 (연습 화면) <button class="go refresh" id="run">실행</button></b><div class="paper"><pre class="code" id="runCode"></pre><p class="ask5" id="ask" hidden>이 명령이 내 시트를 고치려고 합니다. <button class="go" id="allow">허용</button></p><p class="log5" id="log" aria-live="polite"></p></div></div>
     <div class="window"><b>구글 시트</b><div class="paper"><table class="cells" id="runSheet"></table></div></div>
@@ -412,7 +415,7 @@
 </section>
 
 <section class="scene" data-part="5-3">
-  <h2>처음 실행하면 권한을 묻습니다</h2>
+  <h2>처음 실행하면 권한을 묻습니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:5">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><b>권한 검토</b></li>
@@ -421,12 +424,12 @@
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-door"/></svg><b>내 프로젝트로 이동</b></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>허용</b></li>
     </ol>
-    <ul class="say3" data-step><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>내가 만든 코드만 허용합니다</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg>남의 코드는 AI에게 먼저 묻습니다</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stop"/></svg>필요 없는 권한이면 멈춥니다</li></ul>
+    <ul class="say3" data-step><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>내가 만든 코드만 허용합니다.</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg>남의 코드는 AI에게 먼저 묻습니다.</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stop"/></svg>필요 없는 권한이면 멈춥니다.</li></ul>
   </div>
 </section>
 
 <section class="scene" data-part="5-3" id="maker">
-  <h2>이번에는 설문지처럼 화면과 시트를 잇습니다</h2>
+  <h2>이번에는 설문지처럼 화면과 시트를 잇습니다.</h2>
   <div class="maker bare fill">
     <div class="window"><b>code.gs: 뒤에서 일합니다 <button class="reset" data-copy="gs">복사</button></b><pre class="code plain" id="gs"></pre></div>
     <div class="window"><b>index.html: 눈에 보입니다 <button class="reset" data-copy="page">복사</button></b><pre class="code plain" id="page"></pre></div>
@@ -435,74 +438,51 @@
 </section>
 
 <section class="scene" data-part="5-3">
-  <h2>정해진 코드를 넣어서 연결합니다</h2>
+  <h2>정해진 코드를 넣어서 연결합니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:5">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>code.gs</b><span>새 코드로 바꿉니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-fileplus"/></svg><b>index</b><span>HTML 파일을 더합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><b>openForm</b><span>저장하고 실행합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>시트 탭</b><span>신청 창이 떠 있습니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>저장</b><span>한 줄이 늘어납니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>code.gs</b><span>새 코드로 바꿉니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-fileplus"/></svg><b>index</b><span>HTML 파일을 더합니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><b>openForm</b><span>저장하고 실행합니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>시트 탭</b><span>신청 창이 떠 있습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>저장</b><span>한 줄이 늘어납니다.</span></li>
     </ol>
     <p class="define" data-step>아직 <b>내 시트 안에서만</b> 열립니다. 학생에게 줄 링크는 6차시에 만듭니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="5-3">
-  <h2>안 될 때는 이렇게 확인합니다</h2>
+  <h2>안 될 때는 이렇게 확인합니다.</h2>
   <ul class="remedy body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg><b>아무 일이 없습니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><span>시트 탭으로 가서 봅니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>index를 찾지 못합니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><span>HTML 파일 이름을 index로 고칩니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><b>고친 내용이 그대로입니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><span>저장을 눌렀는지 봅니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg><b>권한 오류가 나옵니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><span>다시 실행해 허용합니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg><b>빨간 글이 나옵니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><span>그대로 복사해 AI에게 묻습니다</span></li>
+    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg><b>아무 일이 없습니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><span>시트 탭으로 가서 봅니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>index를 찾지 못합니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><span>HTML 파일 이름을 index로 고칩니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><b>고친 내용이 그대로입니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><span>저장을 눌렀는지 봅니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg><b>권한 오류가 나옵니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><span>다시 실행해 허용합니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg><b>빨간 글이 나옵니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><span>그대로 복사해 AI에게 묻습니다.</span></li>
   </ul>
 </section>
 
 <section class="scene" data-part="5-3">
-  <h2>오늘 한 일을 확인합니다</h2>
+  <h2>오늘 한 일을 확인합니다.</h2>
   <div class="check body">
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg>서버와 배포의 뜻을 말할 수 있습니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg>시트에서 앱스크립트를 열었습니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg>첫 명령으로 시트에 한 줄을 적었습니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg>신청 창에서 쓴 이름이 시트에 들어갔습니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg>앱스크립트로 하고 싶은 일을 하나 정했습니다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg>서버와 배포의 뜻을 말할 수 있습니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg>시트에서 앱스크립트를 열었습니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg>첫 명령으로 시트에 한 줄을 적었습니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg>신청 창에서 쓴 이름이 시트에 들어갔습니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg>앱스크립트로 하고 싶은 일을 하나 정했습니다.</span><b></b><em>확인했습니다</em></button>
   </div>
 </section>
 
 <section class="scene" data-part="end">
-  <h2>정리하기: 서버와 배포</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>서버</b><span>항상 켜진 컴퓨터</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg><b>배포</b><span>인터넷에 올려 링크 만들기</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>앱스크립트</b><span>구글이 빌려주는 컴퓨터</span></li>
-    </ol>
-  </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>정리하기: 앱스크립트 작동방법</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>스크립트</b><span>순서대로 읽는 대본</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>google.<wbr>script.run</b><span>화면과 서버를 잇는 무전기</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>좋은 일</b><span>모으고 알리기</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>어려운 일</b><span>한꺼번에 많은 사람</span></li>
-    </ol>
-  </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>정리하기: 첫 명령 실행하기</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg><b>HTML</b><span>보여 줍니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cook"/></svg><b>스크립트</b><span>일합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-plug"/></svg><b>확장 프로그램</b><span>앱스크립트를 엽니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><b>권한</b><span>읽고 허용합니다</span></li>
-    </ol>
-  </div>
+  <h2>학습정리</h2>
+  <ol class="recap body">
+    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><h3><b>1</b>내 컴퓨터 파일은 왜 학생이 못 열까?</h3>
+      <dl><div><dt>서버</dt><dd>꺼지지 않고 부탁에 답하는 컴퓨터입니다.</dd></div><div><dt>배포</dt><dd>웹앱을 서버에 올려 링크를 만드는 일입니다.</dd></div><div><dt>앱스크립트</dt><dd>구글이 빌려주는 항상 켜진 컴퓨터입니다.</dd></div></dl></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg><h3><b>2</b>앱스크립트 작동방법 이해하기</h3>
+      <dl><div><dt>스크립트</dt><dd>컴퓨터가 위에서부터 차례대로 읽는 대본입니다.</dd></div><div><dt>무전기</dt><dd>google.script.run으로 화면이 서버를 부릅니다.</dd></div><div><dt>알맞은 일</dt><dd>적은 인원의 자료를 모으고 알리는 일입니다.</dd></div></dl></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><h3><b>3</b>첫 명령 실행하기</h3>
+      <dl><div><dt>여는 곳</dt><dd>구글 시트의 확장 프로그램에서 Apps Script를 엽니다.</dd></div><div><dt>실행</dt><dd>명령을 저장하고 실행한 뒤 시트를 확인합니다.</dd></div><div><dt>권한</dt><dd>내가 만든 코드인지 읽어 보고 허용합니다.</dd></div></dl></li>
+  </ol>
 </section>
 
 <section class="scene full" data-part="end">

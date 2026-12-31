@@ -134,8 +134,8 @@ function drawWait() {
   segment($('#wPick'), guide);
   $('#wSend').disabled = busy;
   $('#wCount').textContent = count;
-  $('#wCost').textContent = count > 1 ? '같은 글을 여러 번 보냈습니다' : count ? '한 번만 보냈습니다' : '아직 없습니다';
-  $('#wState').textContent = !count ? '버튼을 눌러 보세요' : !guide ? '(아무 변화가 없습니다)' : busy ? '운동 계획을 살펴보고 있습니다' : '피드백이 도착했습니다';
+  $('#wCost').textContent = count > 1 ? '같은 글을 여러 번 보냈습니다.' : count ? '한 번만 보냈습니다.' : '아직 없습니다.';
+  $('#wState').textContent = !count ? '버튼을 눌러 보세요.' : !guide ? '(아무 변화가 없습니다)' : busy ? '운동 계획을 살펴보고 있습니다.' : '피드백이 도착했습니다.';
   $('#wState').classList.toggle('miss', !!count && !guide);
   $('#wSay').textContent = !count ? '답이 오는 데 몇 초가 걸립니다. 그동안 화면은 무엇을 보여 줄까요?'
     : !guide ? (count > 1 ? '멈춘 줄 알고 또 누릅니다. 누른 만큼 요금도 늘어납니다.' : '눌렸는지 알 수 없습니다. 한 번 더 눌러 보세요.')

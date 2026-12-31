@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="6-1">6-1 두 파일</button><button data-part="6-2">6-2 웹앱으로 바꾸기</button><button data-part="6-3">6-3 올리기</button><button data-part="end">정리하기</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="6-1">1. 일하는 파일과 보이는 파일</button><button data-part="6-2">2. 퀴즈를 웹앱으로 바꾸기</button><button data-part="6-3">3. 인터넷에 올리기</button><button data-part="end">학습정리</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -23,41 +23,44 @@
 </section>
 
 <section class="scene" data-part="start">
-  <h2>학습목표</h2>
-  <ol class="goals drawn body">
-    <li><b>1</b>앱스크립트의 일하는 파일과 보이는 파일을 구분할 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></li>
-    <li><b>2</b>2차시에 만든 퀴즈를 앱스크립트 웹앱으로 바꿀 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg></li>
-    <li><b>3</b>웹앱을 인터넷에 올리고, 고친 내용을 다시 올릴 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg></li>
-  </ol>
-</section>
-
-<section class="scene" data-part="start">
-  <h2>학습내용</h2>
-  <ol class="goals drawn wide body">
-    <li><b>6-1</b><span>일하는 파일과 보이는 파일<small>code.gs와 index.html의 역할</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></li>
-    <li><b>6-2</b><span>퀴즈를 웹앱으로 바꾸기<small>요청문 쓰기, 두 파일에 나누어 붙여 넣기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg></li>
-    <li><b>6-3</b><span>인터넷에 올리기<small>배포, 볼 수 있는 사람, 새 버전</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg></li>
-  </ol>
+  <div class="aims body">
+    <div>
+      <h2>학습목표</h2>
+      <ol>
+        <li><b>1</b><span>앱스크립트의 일하는 파일과 보이는 파일을 구분할 수 있다.</span></li>
+        <li><b>2</b><span>2차시에 만든 퀴즈를 앱스크립트 웹앱으로 바꿀 수 있다.</span></li>
+        <li><b>3</b><span>웹앱을 인터넷에 올리고, 고친 내용을 다시 올릴 수 있다.</span></li>
+      </ol>
+    </div>
+    <div>
+      <h2>학습내용</h2>
+      <ol class="parts">
+        <li><b>1</b><span>일하는 파일과 보이는 파일</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></li>
+        <li><b>2</b><span>퀴즈를 웹앱으로 바꾸기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg></li>
+        <li><b>3</b><span>인터넷에 올리기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg></li>
+      </ol>
+    </div>
+  </div>
 </section>
 
 <section class="scene full" data-part="6-1">
-  <p>6-1</p>
+  <p>학습내용 1</p>
   <h2 class="genko">일하는 파일과|보이는 파일</h2>
 </section>
 
 <section class="scene" data-part="6-1">
-  <h2>5차시에서 본 HTML과 스크립트를 떠올려 봅시다</h2>
+  <h2>5차시에서 본 HTML과 스크립트를 떠올려 봅시다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>HTML: 메뉴판과 주문서</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg></p>
       <p class="cap"><b>명사</b>: 무엇을 보여 줄까</p>
-      <p class="cap">제목, 입력칸, 버튼을 놓습니다</p>
+      <p class="cap">제목, 입력칸, 버튼을 놓습니다.</p>
       </div>
       <div class="good" data-step><h3>스크립트: 일하는 직원</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cook"/></svg></p>
       <p class="cap"><b>동사</b>: 무슨 일을 시킬까</p>
-      <p class="cap">저장하고, 알리고, 계산합니다</p>
+      <p class="cap">저장하고, 알리고, 계산합니다.</p>
       </div>
     </div>
     <p class="define" data-step>오늘은 이 둘을 <b>파일 두 개</b>에 나누어 담습니다.</p>
@@ -65,14 +68,14 @@
 </section>
 
 <section class="scene" data-part="6-1">
-  <h2>퀴즈 파일 하나가 두 파일이 됩니다</h2>
+  <h2>퀴즈 파일 하나가 두 파일이 됩니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>2차시 퀴즈</h3>
     <ol class="chain mini" style="--n:1">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>퀴즈.html</b><span>보이는 것만</span></li>
     </ol>
-      <p class="cap">내 컴퓨터에서 혼자 열립니다</p>
+      <p class="cap">내 컴퓨터에서 혼자 열립니다.</p>
       </div>
       <div class="good" data-step><h3>6차시 웹앱</h3>
     <ol class="chain mini" style="--n:3">
@@ -80,7 +83,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>code.gs</b><span>일하는 파일</span></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>구글 시트</b><span>기록</span></li>
     </ol>
-      <p class="cap">화면 뒤에서 일할 파일이 생깁니다</p>
+      <p class="cap">화면 뒤에서 일할 파일이 생깁니다.</p>
       </div>
     </div>
     <p class="define" data-step>퀴즈 화면은 <b>index.html</b>로 옮기고, 저장하는 일은 <b>code.gs</b>에 새로 적습니다.</p>
@@ -88,7 +91,7 @@
 </section>
 
 <section class="scene" data-part="6-1">
-  <h2>자바스크립트는 두 곳에서 일합니다</h2>
+  <h2>자바스크립트는 두 곳에서 일합니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>index.html</h3>
@@ -114,7 +117,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>금고 열쇠</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>아무나</b></li>
     </ol>
-      <p class="cap">화면 파일은 학생의 기기로 갑니다. 누구나 열쇠를 꺼내 시트를 열 수 있습니다</p>
+      <p class="cap">화면 파일은 학생의 기기로 갑니다. 누구나 열쇠를 꺼내 시트를 열 수 있습니다.</p>
       </div>
       <div class="good" data-step><h3>열쇠를 주방에 두면</h3>
     <ol class="chain mini" style="--n:3">
@@ -122,7 +125,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>부탁</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>code.gs만</b></li>
     </ol>
-      <p class="cap">학생은 부탁만 합니다. 시트는 code.gs가 엽니다</p>
+      <p class="cap">학생은 부탁만 합니다. 시트는 code.gs가 엽니다.</p>
       </div>
     </div>
     <p class="define" data-step><b>보여 줘도 되는 것은 index.html</b>, <b>보이면 안 되는 것은 code.gs</b>입니다.</p>
@@ -130,7 +133,7 @@
 </section>
 
 <section class="scene" data-part="6-1">
-  <h2>주문서에 금고 열쇠를 달면 안 됩니다</h2>
+  <h2>주문서에 금고 열쇠를 달면 안 됩니다.</h2>
   <div class="sort fill" data-items="h~안내 문구와 버튼~button|g~내 시트를 여는 명령~sheet|h~글자 크기와 배경색~palette|g~AI 사용 열쇠(API 키)~key|g~모든 학생의 점수를 읽는 명령~safe|h~빈칸이 있으면 알려 주는 기능~alert">
     <div class="card"><small>어디에 둘까요? <span class="left"></span></small><p aria-live="polite"></p></div>
     <div class="bins pair">
@@ -142,12 +145,12 @@
 </section>
 
 <section class="scene full" data-part="6-2">
-  <p>6-2</p>
+  <p>학습내용 2</p>
   <h2 class="genko">퀴즈를|웹앱으로 바꾸기</h2>
 </section>
 
 <section class="scene" data-part="6-2">
-  <h2>지금 퀴즈는 끝나면 점수가 사라집니다</h2>
+  <h2>지금 퀴즈는 끝나면 점수가 사라집니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>2차시 퀴즈</h3>
@@ -156,7 +159,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>점수를 본다</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cross"/></svg><b>창을 닫으면 끝</b></li>
     </ol>
-      <p class="cap">누가 몇 점인지 선생님은 모릅니다</p>
+      <p class="cap">누가 몇 점인지 선생님은 모릅니다.</p>
       </div>
       <div class="good" data-step><h3>오늘 만들 웹앱</h3>
     <ol class="chain mini" style="--n:3">
@@ -164,17 +167,17 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>푼다</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>시트에 남는다</b></li>
     </ol>
-      <p class="cap">모든 학생의 결과가 한 줄씩 쌓입니다</p>
+      <p class="cap">모든 학생의 결과가 한 줄씩 쌓입니다.</p>
       </div>
     </div>
   </div>
 </section>
 
 <section class="scene" data-part="6-2">
-  <h2>바꾸기 전에 세 가지를 정합니다</h2>
+  <h2>바꾸기 전에 세 가지를 정합니다.</h2>
   <div class="stack body">
     <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><b>누구인지</b><span>이름이나 학번을 받습니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><b>누구인지</b><span>이름이나 학번을 받습니다.</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>무엇을 저장할지</b><span>점수, 틀린 문제, 걸린 시간</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg><b>저장을 알릴지</b><span>'기록이 저장되었습니다'</span></li>
     </ol>
@@ -183,10 +186,10 @@
 </section>
 
 <section class="scene" data-part="6-2" id="pickcols">
-  <h2>무엇을 저장할지 골라 봅시다</h2>
+  <h2>무엇을 저장할지 골라 봅시다.</h2>
   <div class="stack body">
     <div class="seg" id="cols"><button data-v="0">제출 시각</button><button data-v="1">이름</button><button data-v="2">학번</button><button data-v="3">점수</button><button data-v="4">틀린 문제</button><button data-v="5">걸린 시간</button></div>
-    <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>이렇게 쌓입니다</b><div class="paper"><table class="cells wide" id="colSheet"></table></div></div>
+    <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>이렇게 쌓입니다.</b><div class="paper"><table class="cells wide" id="colSheet"></table></div></div>
     <p class="quote" id="colAsk"></p>
     <p class="note"><b>꼭 필요한 것만</b> 받습니다. 이름 대신 번호나 별명을 받아도 됩니다.</p>
     <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
@@ -194,19 +197,19 @@
 </section>
 
 <section class="scene" data-part="6-2">
-  <h2>코드는 처음부터 두 개로 나누어 달라고 합니다</h2>
+  <h2>코드는 처음부터 두 개로 나누어 달라고 합니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>한 덩어리로 받으면</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg></p>
-      <p class="cap">어디까지가 code.gs인지 알기 어렵습니다</p>
+      <p class="cap">어디까지가 code.gs인지 알기 어렵습니다.</p>
       </div>
       <div class="good" data-step><h3>두 개로 받으면</h3>
     <ol class="chain mini flat" style="--n:2">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>첫 번째</b><span>code.gs로</span></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>두 번째</b><span>index.html로</span></li>
     </ol>
-      <p class="cap">복사해서 그대로 붙여 넣습니다</p>
+      <p class="cap">복사해서 그대로 붙여 넣습니다.</p>
       </div>
     </div>
     <p class="define" data-step>붙여 넣을 곳이 두 군데이니 <b>코드 블록도 두 개</b>로 달라고 합니다.</p>
@@ -214,7 +217,7 @@
 </section>
 
 <section class="scene" data-part="6-2" id="prompt">
-  <h2>Gemini에 이렇게 요청합니다</h2>
+  <h2>Gemini에 이렇게 요청합니다.</h2>
   <div class="promptlay fill">
     <div class="window"><b>요청문 <button class="reset" id="copyPrompt">요청문 복사</button></b><div class="ptext" id="ptext"><span data-n="1">아래는 내가 만든 <b id="appName">야구 상황 판단 게임</b>의 HTML 코드야.
 이 게임을 구글 앱스크립트 웹앱으로 배포할 수 있게 바꿔줘.
@@ -240,31 +243,31 @@
     <div class="side">
       <div class="fill-in"><label for="appInput">내 앱 이름</label><input id="appInput" placeholder="예: 배드민턴 규칙 퀴즈" autocomplete="off"></div>
       <ol class="picsteps small">
-        <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg>무엇을 바꿀지 말합니다</li>
-        <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg>받을 것과 저장할 것을 적습니다</li>
-        <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg>코드를 두 개로 나누어 받습니다</li>
-        <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg>맨 끝에 내 퀴즈 코드를 붙입니다</li>
+        <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg>무엇을 바꿀지 말합니다.</li>
+        <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg>받을 것과 저장할 것을 적습니다.</li>
+        <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg>코드를 두 개로 나누어 받습니다.</li>
+        <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg>맨 끝에 내 퀴즈 코드를 붙입니다.</li>
       </ol>
     </div>
   </div>
 </section>
 
 <section class="scene" data-part="6-2">
-  <h2>받은 코드를 두 파일에 나누어 넣습니다</h2>
+  <h2>받은 코드를 두 파일에 나누어 넣습니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:5">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>새 시트</b><span>확장 프로그램에서 Apps Script를 엽니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>code.gs</b><span>첫 번째 코드를 넣습니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-fileplus"/></svg><b>index</b><span>HTML 파일을 더하고 두 번째 코드를 넣습니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>저장</b><span>두 파일 모두 저장합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><b>실행</b><span>한 번 실행해 권한을 허용합니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>새 시트</b><span>확장 프로그램에서 Apps Script를 엽니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>code.gs</b><span>첫 번째 코드를 넣습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-fileplus"/></svg><b>index</b><span>HTML 파일을 더하고 두 번째 코드를 넣습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>저장</b><span>두 파일 모두 저장합니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><b>실행</b><span>한 번 실행해 권한을 허용합니다.</span></li>
     </ol>
     <p class="define" data-step>HTML 파일의 이름은 <b>코드에 적힌 이름과 똑같이</b> 짓습니다. .html은 저절로 붙습니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="6-2">
-  <h2>파일 이름은 코드에 적힌 이름과 같아야 합니다</h2>
+  <h2>파일 이름은 코드에 적힌 이름과 같아야 합니다.</h2>
   <div class="layers even fill" id="naming">
     <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg>code.gs: 화면을 부르는 줄</b><div class="paper"><pre class="code" id="nameCode"></pre><p>코드에 적힌 이름</p><div class="seg" id="nameA"><button data-v="0">index</button><button data-v="1">quiz</button></div></div></div>
     <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg>앱스크립트의 HTML 파일</b><div class="paper"><p class="fileTag" id="nameFile"></p><p>내가 지은 파일 이름</p><div class="seg" id="nameB"><button data-v="0">index</button><button data-v="1">quiz</button></div></div></div>
@@ -274,18 +277,18 @@
 </section>
 
 <section class="scene" data-part="6-2">
-  <h2>받은 코드에서 세 곳을 찾아봅시다</h2>
+  <h2>받은 코드에서 세 곳을 찾아봅시다.</h2>
   <div class="read body">
-    <div><pre class="code">function <mark>doGet</mark>() { ... }</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-guide"/></svg><b>code.gs: 안내원</b>주소를 열면 화면을 보내 줍니다</p></div>
+    <div><pre class="code">function <mark>doGet</mark>() { ... }</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-guide"/></svg><b>code.gs: 안내원</b>주소를 열면 화면을 보내 줍니다.</p></div>
     <div data-step><pre class="code"><mark>google.script.run</mark>
-  .saveResult({ name, score });</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>index.html: 무전기</b>결과를 code.gs로 보냅니다</p></div>
-    <div data-step><pre class="code">sheet.<mark>appendRow</mark>([new Date(), name, score]);</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>code.gs: 직원</b>시트 맨 아래에 한 줄을 적습니다</p></div>
+  .saveResult({ name, score });</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>index.html: 무전기</b>결과를 code.gs로 보냅니다.</p></div>
+    <div data-step><pre class="code">sheet.<mark>appendRow</mark>([new Date(), name, score]);</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>code.gs: 직원</b>시트 맨 아래에 한 줄을 적습니다.</p></div>
     <p class="define" data-step>무전기가 부르는 이름과 code.gs의 함수 이름이 <b>똑같아야</b> 합니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="6-2">
-  <h2>미리 준비한 완성 코드입니다</h2>
+  <h2>미리 준비한 완성 코드입니다.</h2>
   <div class="maker three fill">
     <div class="window"><b>code.gs: 일하는 파일 <button class="reset" data-copy="gs">복사</button></b><pre class="code plain" id="gs">// 처음 한 번만 실행합니다: 이 시트를 기억하고 권한을 받습니다
 function setup() {
@@ -455,7 +458,7 @@ get('next').onclick = () =&gt; {
 </section>
 
 <section class="scene" data-part="6-2">
-  <h2>완성된 웹앱에서 퀴즈를 풀어 봅시다</h2>
+  <h2>완성된 웹앱에서 퀴즈를 풀어 봅시다.</h2>
   <div class="layers even fill" id="trial">
     <div class="window"><b>학생 화면 (연습)</b><iframe data-tap id="trialApp" title="이름을 쓰고 푸는 배드민턴 규칙 퀴즈"></iframe></div>
     <div class="window"><b>선생님의 구글 시트 (연습)</b><div class="paper"><table class="cells wide" id="trialSheet"></table><p class="note" id="trialSay">문제를 모두 풀면 여기에 한 줄이 쌓입니다.</p></div></div>
@@ -463,7 +466,7 @@ get('next').onclick = () =&gt; {
 </section>
 
 <section class="scene" data-part="6-2">
-  <h2>잘 안 되면 이렇게 다시 요청합니다</h2>
+  <h2>잘 안 되면 이렇게 다시 요청합니다.</h2>
   <div class="stack body">
     <ul class="asks">
       <li><b>저장이 안 될 때</b><q>시트에 기록이 저장되지 않아. 이 앱스크립트는 구글 시트에서 열었어. setup 함수를 한 번 실행하면 시트 파일 번호를 저장해 두고, 웹앱에서는 그 번호로 openById를 써서 시트를 열게 고쳐 줘.</q><button class="go">복사</button></li>
@@ -475,21 +478,21 @@ get('next').onclick = () =&gt; {
 </section>
 
 <section class="scene full" data-part="6-3">
-  <p>6-3</p>
+  <p>학습내용 3</p>
   <h2 class="genko">인터넷에|올리기</h2>
 </section>
 
 <section class="scene" data-part="6-3" id="deploy">
-  <h2>배포 버튼을 눌러 링크를 만듭니다</h2>
+  <h2>배포 버튼을 눌러 링크를 만듭니다.</h2>
   <div class="layers fill">
     <div class="window"><b>앱스크립트 (설명용 그림)</b><div class="deploy" id="deployMock"></div></div>
     <ol class="picsteps small">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg>배포를 누릅니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg>새 배포를 고릅니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg>유형에서 웹 앱을 고릅니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg>실행하는 사람은 '나'입니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg>볼 수 있는 사람을 정합니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg>배포를 누르고 주소를 복사합니다</li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg>배포를 누릅니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg>새 배포를 고릅니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg>유형에서 웹 앱을 고릅니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg>실행하는 사람은 '나'입니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg>볼 수 있는 사람을 정합니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg>배포를 누르고 주소를 복사합니다.</li>
     </ol>
   </div>
 </section>
@@ -499,21 +502,21 @@ get('next').onclick = () =&gt; {
   <div class="stack body">
     <div class="vs">
       <div class="good"><h3>웹 앱</h3>
-      <p class="address">www... 주소를 칩니다</p>
+      <p class="address">www... 주소를 칩니다.</p>
     <ol class="chain mini" style="--n:3">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-laptop"/></svg><b>주소창에 입력</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-guide"/></svg><b>doGet이 맞이</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneok"/></svg><b>화면이 열림</b></li>
     </ol>
-      <p class="cap">웹사이트처럼 <b>주소로 들어옵니다</b></p>
+      <p class="cap">웹사이트처럼 <b>주소로 들어옵니다.</b></p>
       </div>
       <div class="" data-step><h3>다른 유형</h3>
     <ol class="chain mini flat" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-plug"/></svg><b>부가기능</b><span>구글 앱에 붙입니다</span></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-box"/></svg><b>라이브러리</b><span>다른 코드가 씁니다</span></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg><b>API</b><span>프로그램이 부릅니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-plug"/></svg><b>부가기능</b><span>구글 앱에 붙입니다.</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-box"/></svg><b>라이브러리</b><span>다른 코드가 씁니다.</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg><b>API</b><span>프로그램이 부릅니다.</span></li>
     </ol>
-      <p class="cap">학생이 주소로 여는 화면이 아닙니다</p>
+      <p class="cap">학생이 주소로 여는 화면이 아닙니다.</p>
       </div>
     </div>
     <p class="define" data-step>학생이 <b>주소를 쳐서 들어오는 앱</b>이므로 웹 앱을 고릅니다.</p>
@@ -530,7 +533,7 @@ get('next').onclick = () =&gt; {
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>내 이름으로 일함</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>내 시트에 저장</b></li>
     </ol>
-      <p class="cap">학생에게 시트를 열어 주지 않아도 됩니다</p>
+      <p class="cap">학생에게 시트를 열어 주지 않아도 됩니다.</p>
       </div>
       <div class="" data-step><h3>'접속한 사용자'로 고르면</h3>
     <ol class="chain mini" style="--n:3">
@@ -538,7 +541,7 @@ get('next').onclick = () =&gt; {
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><b>학생 권한으로</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg><b>시트에서 막힘</b></li>
     </ol>
-      <p class="cap">학생마다 허용을 눌러야 하고, 시트 권한도 필요합니다</p>
+      <p class="cap">학생마다 허용을 눌러야 하고, 시트 권한도 필요합니다.</p>
       </div>
     </div>
     <p class="define" data-step>시트는 <b>제한됨</b>으로 그대로 둡니다. 웹앱 주소만 학생에게 줍니다.</p>
@@ -546,7 +549,7 @@ get('next').onclick = () =&gt; {
 </section>
 
 <section class="scene" data-part="6-3" id="access">
-  <h2>누가 볼 수 있는지 정합니다</h2>
+  <h2>누가 볼 수 있는지 정합니다.</h2>
   <div class="stack body">
     <div class="net"><div class="node" id="aMe"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><b>나</b><span></span></div><div class="node" id="aLogin"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><b>구글에 로그인한 학생</b><span></span></div><div class="node" id="aPhone"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><b>로그인 안 한 휴대폰</b><span></span></div></div>
     <div class="pickrow"><b>볼 수 있는 사람</b><div class="seg" id="who"><button data-v="0">나만</button><button data-v="1">구글 계정이 있는 모든 사용자</button><button data-v="2">모든 사용자</button></div></div>
@@ -556,12 +559,12 @@ get('next').onclick = () =&gt; {
 </section>
 
 <section class="scene" data-part="6-3">
-  <h2>링크를 휴대폰으로 열어 봅니다</h2>
+  <h2>링크를 휴대폰으로 열어 봅니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:4">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-copylink"/></svg><b>주소 복사</b><span>/exec로 끝나는 주소</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg><b>보내기</b><span>내 휴대폰으로 먼저</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneok"/></svg><b>열기</b><span>이름을 쓰고 풉니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneok"/></svg><b>열기</b><span>이름을 쓰고 풉니다.</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><b>시트 확인</b><span>한 줄이 늘었는지</span></li>
     </ol>
     <p class="define" data-step><b>/dev로 끝나는 주소</b>는 만든 사람이 시험할 때 쓰는 주소입니다. 학생에게는 <b>/exec 주소</b>를 줍니다.</p>
@@ -569,7 +572,7 @@ get('next').onclick = () =&gt; {
 </section>
 
 <section class="scene" data-part="6-3">
-  <h2>고친 내용이 학생에게 보이지 않습니다</h2>
+  <h2>고친 내용이 학생에게 보이지 않습니다.</h2>
   <div class="layers even fill" id="version">
     <div class="window"><b>내 코드</b><div class="paper"><pre class="code" id="verCode"></pre><p><button class="go" id="verEdit">제목 고치고 저장</button></p><p><button class="go" id="verDeploy">새 버전으로 배포</button></p></div></div>
     <div class="window"><b>학생이 받은 주소 <button class="go refresh" id="verReload">새로고침</button></b><div class="paper"><h3 id="verApp"></h3><p class="blank">이름</p><p class="note">주소: .../exec (바뀌지 않습니다)</p></div></div>
@@ -579,74 +582,51 @@ get('next').onclick = () =&gt; {
 </section>
 
 <section class="scene" data-part="6-3">
-  <h2>쓰던 주소 그대로 새 버전을 올립니다</h2>
+  <h2>쓰던 주소 그대로 새 버전을 올립니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:5">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg><b>배포</b></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg><b>배포 관리</b></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>연필 모양</b><span>수정합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-version"/></svg><b>새 버전</b><span>버전에서 고릅니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>배포</b><span>주소는 그대로입니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>연필 모양</b><span>수정합니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-version"/></svg><b>새 버전</b><span>버전에서 고릅니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>배포</b><span>주소는 그대로입니다.</span></li>
     </ol>
     <p class="define" data-step>'새 배포'를 누르면 <b>주소가 하나 더</b> 생깁니다. 학생이 가진 주소에는 옛 화면이 남습니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="6-3">
-  <h2>안 될 때는 이렇게 확인합니다</h2>
+  <h2>안 될 때는 이렇게 확인합니다.</h2>
   <ul class="remedy body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg><b>로그인하라는 화면이 나옵니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><span>볼 수 있는 사람을 '모든 사용자'로 바꿉니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg><b>'모든 사용자'가 보이지 않습니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><span>학교 계정은 막혀 있을 수 있습니다. 개인 계정으로 해 봅니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><b>고친 내용이 안 보입니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-version"/></svg><span>새 버전으로 배포했는지 봅니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>시트에 쌓이지 않습니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><span>setup을 실행했는지, 권한을 허용했는지 봅니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>doGet을 찾지 못합니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><span>code.gs와 index가 바뀌지 않았는지 봅니다</span></li>
+    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg><b>로그인하라는 화면이 나옵니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><span>볼 수 있는 사람을 '모든 사용자'로 바꿉니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg><b>'모든 사용자'가 보이지 않습니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><span>학교 계정은 막혀 있을 수 있습니다. 개인 계정으로 해 봅니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><b>고친 내용이 안 보입니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-version"/></svg><span>새 버전으로 배포했는지 봅니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><b>시트에 쌓이지 않습니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><span>setup을 실행했는지, 권한을 허용했는지 봅니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>doGet을 찾지 못합니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><span>code.gs와 index가 바뀌지 않았는지 봅니다.</span></li>
   </ul>
 </section>
 
 <section class="scene" data-part="6-3">
-  <h2>내 웹앱을 확인합니다</h2>
+  <h2>내 웹앱을 확인합니다.</h2>
   <div class="check body">
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg>이름을 쓰고 퀴즈를 시작할 수 있습니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg>끝나면 '기록이 저장되었습니다'가 나옵니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg>시트에 한 줄이 늘어납니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg>휴대폰에서도 열립니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-version"/></svg>고친 내용이 같은 주소에 나옵니다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg>이름을 쓰고 퀴즈를 시작할 수 있습니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg>끝나면 '기록이 저장되었습니다'가 나옵니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg>시트에 한 줄이 늘어납니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg>휴대폰에서도 열립니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-version"/></svg>고친 내용이 같은 주소에 나옵니다.</span><b></b><em>확인했습니다</em></button>
   </div>
 </section>
 
 <section class="scene" data-part="end">
-  <h2>정리하기: 일하는 파일과 보이는 파일</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><b>index.html</b><span>보이는 파일</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>code.gs</b><span>일하는 파일</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>금고 열쇠</b><span>code.gs에만 둡니다</span></li>
-    </ol>
-  </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>정리하기: 퀴즈를 웹앱으로 바꾸기</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><b>먼저 정하기</b><span>누구, 무엇, 저장 안내</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>코드 블록 두 개</b><span>나누어 달라고 합니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>파일 이름</b><span>코드에 적힌 이름과 같게</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>google.<wbr>script.run</b><span>화면과 시트를 잇습니다</span></li>
-    </ol>
-  </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>정리하기: 인터넷에 올리기</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg><b>새 배포</b><span>주소가 생깁니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><b>실행은 나</b><span>시트는 제한됨 그대로</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>보는 사람</b><span>모든 사용자</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-version"/></svg><b>고친 뒤에는</b><span>배포 관리에서 새 버전</span></li>
-    </ol>
-  </div>
+  <h2>학습정리</h2>
+  <ol class="recap body">
+    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg><h3><b>1</b>일하는 파일과 보이는 파일</h3>
+      <dl><div><dt>index.html</dt><dd>학생에게 보이는 파일입니다.</dd></div><div><dt>code.gs</dt><dd>뒤에서 일하는 파일입니다.</dd></div><div><dt>금고 열쇠</dt><dd>시트를 여는 정보는 code.gs에만 둡니다.</dd></div></dl></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><h3><b>2</b>퀴즈를 웹앱으로 바꾸기</h3>
+      <dl><div><dt>먼저 정하기</dt><dd>누구인지, 무엇을 저장할지, 저장을 알릴지 정합니다.</dd></div><div><dt>코드 받기</dt><dd>처음부터 두 파일로 나누어 달라고 합니다.</dd></div><div><dt>파일 이름</dt><dd>코드에 적힌 이름과 똑같이 만듭니다.</dd></div></dl></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg><h3><b>3</b>인터넷에 올리기</h3>
+      <dl><div><dt>새 배포</dt><dd>웹 앱을 고르고 나온 주소를 학생에게 줍니다.</dd></div><div><dt>권한</dt><dd>실행하는 사람은 나, 시트 공유는 제한됨으로 둡니다.</dd></div><div><dt>고친 뒤</dt><dd>배포 관리에서 새 버전을 고르면 주소가 그대로입니다.</dd></div></dl></li>
+  </ol>
 </section>
 
 <section class="scene full" data-part="end">

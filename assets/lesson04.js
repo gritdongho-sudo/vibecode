@@ -43,9 +43,9 @@ ${more}<script>
 지우기.onclick = () => 점수.textContent = 0;
 </script>`;
 const patches = {
-  swap: { start: board('', 'onclik'), was: '더하기.onclik =', to: '더하기.onclick =', line: '더하기.onclik = () => 점수.textContent++;', bad: '1점 더하기를 눌러도 반응이 없습니다', good: '고쳐졌습니다. 1점 더하기를 눌러 보세요' },
-  cut: { start: board('<button>처음으로</button>\n'), was: '<button>처음으로</button>\n', to: '', line: '<button>처음으로</button>', bad: '처음으로 버튼이 두 개입니다', good: '고쳐졌습니다. 버튼이 하나만 남았습니다' },
-  add: { start: board(), was: '1점 더하기</button>\n', to: '1점 더하기</button>\n<button onclick="점수.textContent--">1점 빼기</button>\n', line: '<button id="더하기">1점 더하기</button>', bad: '점수를 뺄 수 없습니다', good: '새 기능이 들어갔습니다. 1점 빼기를 눌러 보세요' }
+  swap: { start: board('', 'onclik'), was: '더하기.onclik =', to: '더하기.onclick =', line: '더하기.onclik = () => 점수.textContent++;', bad: '1점 더하기를 눌러도 반응이 없습니다.', good: '고쳐졌습니다. 1점 더하기를 눌러 보세요.' },
+  cut: { start: board('<button>처음으로</button>\n'), was: '<button>처음으로</button>\n', to: '', line: '<button>처음으로</button>', bad: '처음으로 버튼이 두 개입니다.', good: '고쳐졌습니다. 버튼이 하나만 남았습니다.' },
+  add: { start: board(), was: '1점 더하기</button>\n', to: '1점 더하기</button>\n<button onclick="점수.textContent--">1점 빼기</button>\n', line: '<button id="더하기">1점 더하기</button>', bad: '점수를 뺄 수 없습니다.', good: '새 기능이 들어갔습니다. 1점 빼기를 눌러 보세요.' }
 };
 document.querySelectorAll('.patch').forEach(box => {
   const kind = box.dataset.kind;

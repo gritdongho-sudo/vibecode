@@ -20,7 +20,7 @@ const drawAddress = id => {
 drawAddress(sampleId);
 $('#docUrl').addEventListener('input', e => {
   const id = findId(e.target.value);
-  $('#docId').textContent = id ?? (e.target.value ? '파일 번호를 찾지 못했습니다. 주소 전체를 붙여 넣으세요' : '주소를 넣으면 여기에 나옵니다');
+  $('#docId').textContent = id ?? (e.target.value ? '파일 번호를 찾지 못했습니다. 주소 전체를 붙여 넣으세요.' : '주소를 넣으면 여기에 나옵니다.');
   drawAddress(id ?? sampleId);
 });
 $('#idfind').closest('.scene').addEventListener('steps', e => $('#address').classList.toggle('on', e.detail > 0));
@@ -95,7 +95,7 @@ $('#page').textContent = pageCode;
 $('#myId').addEventListener('input', e => {
   const id = findId(e.target.value);
   $('#gs').textContent = gsCode(id ?? '여기에 파일 번호');
-  $('#idState').textContent = id ? '코드에 넣었습니다' : e.target.value ? '번호를 찾지 못했습니다' : '';
+  $('#idState').textContent = id ? '코드에 넣었습니다.' : e.target.value ? '번호를 찾지 못했습니다.' : '';
 });
 document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => copyTo(b, $(`#${b.dataset.copy}`).textContent)));
 

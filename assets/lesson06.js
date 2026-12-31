@@ -71,7 +71,7 @@ $('#deploy').addEventListener('steps', e => {
   $('#deployMock').innerHTML = `<p class="tools"><span>저장</span><span>실행</span><span class="main${at < 2 ? ' here' : ''}">배포</span></p>`
     + (at === 1 ? '<ul class="menu"><li class="here">새 배포</li><li>배포 관리</li><li>배포 테스트</li></ul>' : '')
     + (at > 1 && at < 5 ? dialog(at) : '')
-    + (at === 5 ? '<div class="dialog"><h3>배포했습니다</h3><p>웹 앱 주소</p><p class="address">https://script.google.com/macros/s/.../exec</p></div>' : '');
+    + (at === 5 ? '<div class="dialog"><h3>배포했습니다.</h3><p>웹 앱 주소</p><p class="address">https://script.google.com/macros/s/.../exec</p></div>' : '');
 });
 
 // 6-3 볼 수 있는 사람
@@ -79,7 +79,7 @@ function drawAccess(v) {
   segment($('#who'), v);
   [['#aMe', true], ['#aLogin', v > 0], ['#aPhone', v > 1]].forEach(([id, ok]) => {
     $(id).classList.toggle('dim', !ok);
-    $(`${id} span`).textContent = ok ? '열립니다' : '안 열립니다';
+    $(`${id} span`).textContent = ok ? '열립니다.' : '안 열립니다.';
     $(`${id} span`).className = ok ? 'yes' : 'no';
   });
   $('#whoSay').textContent = ['만든 사람만 엽니다. 혼자 시험할 때 고릅니다.', '로그인해야 열립니다. 로그인하지 않은 학생은 막힙니다.', '주소를 아는 사람은 누구나 엽니다. 그래서 화면에 개인정보를 띄우지 않습니다.'][v];

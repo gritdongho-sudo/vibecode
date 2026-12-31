@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="10-1">10-1 API란?</button><button data-part="10-2">10-2 키 받기</button><button data-part="10-3">10-3 연결하기</button><button data-part="end">정리하기</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="10-1">1. API란?</button><button data-part="10-2">2. 내 전용 비밀번호 받기</button><button data-part="10-3">3. API 키 넣는 방법과 역할 정하기</button><button data-part="end">학습정리</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -23,25 +23,28 @@
 </section>
 
 <section class="scene" data-part="start">
-  <h2>학습목표</h2>
-  <ol class="goals drawn body">
-    <li><b>1</b>API(다른 서비스에 부탁하는 창구)와 API 키(내 전용 비밀번호)를 설명할 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg></li>
-    <li><b>2</b>API 키를 비밀번호 보관함(스크립트 속성)에 넣을 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg></li>
-    <li><b>3</b>앱스크립트에서 AI에게 질문을 보내고 답을 받을 수 있다.<svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg></li>
-  </ol>
-</section>
-
-<section class="scene" data-part="start">
-  <h2>학습내용</h2>
-  <ol class="goals drawn wide body">
-    <li><b>10-1</b><span>API란?<small>식당 주문서 비유, 사용량과 요금</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg></li>
-    <li><b>10-2</b><span>내 전용 비밀번호 받기<small>API 키 발급하고 지키기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></li>
-    <li><b>10-3</b><span>API 키 넣는 방법과 역할 정하기<small>보관함에 넣기, 질문 보내고 답 받기</small></span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg></li>
-  </ol>
+  <div class="aims body">
+    <div>
+      <h2>학습목표</h2>
+      <ol>
+        <li><b>1</b><span>API(다른 서비스에 부탁하는 창구)와 API 키(내 전용 비밀번호)를 설명할 수 있다.</span></li>
+        <li><b>2</b><span>API 키를 비밀번호 보관함(스크립트 속성)에 넣을 수 있다.</span></li>
+        <li><b>3</b><span>앱스크립트에서 AI에게 질문을 보내고 답을 받을 수 있다.</span></li>
+      </ol>
+    </div>
+    <div>
+      <h2>학습내용</h2>
+      <ol class="parts">
+        <li><b>1</b><span>API란?</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg></li>
+        <li><b>2</b><span>내 전용 비밀번호 받기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></li>
+        <li><b>3</b><span>API 키 넣는 방법과 역할 정하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg></li>
+      </ol>
+    </div>
+  </div>
 </section>
 
 <section class="scene full" data-part="10-1">
-  <p>10-1</p>
+  <p>학습내용 1</p>
   <h2 class="genko">API란?</h2>
 </section>
 
@@ -54,7 +57,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><b>내 앱</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stop"/></svg><b>남의 앱</b></li>
     </ol>
-      <p class="cap">다른 사람이 힘들게 만든 자산이라 가져올 수 없습니다</p>
+      <p class="cap">다른 사람이 힘들게 만든 자산이라 가져올 수 없습니다.</p>
       </div>
       <div class="good" data-step><h3>연결하기</h3>
     <ol class="chain mini" style="--n:3">
@@ -62,7 +65,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>연결</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-globe"/></svg><b>다른 앱</b></li>
     </ol>
-      <p class="cap">부탁을 보내고 결과만 받아 옵니다</p>
+      <p class="cap">부탁을 보내고 결과만 받아 옵니다.</p>
       </div>
     </div>
     <p class="define" data-step>다른 앱을 <b>가져오지는 못해도 연결은 할 수 있습니다.</b></p>
@@ -79,7 +82,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-map"/></svg><b>지도가 보임</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>널리 알려짐</b></li>
     </ol>
-      <p class="cap">어떤 지도인지 화면에 나옵니다. 지도 회사에도 이득입니다</p>
+      <p class="cap">어떤 지도인지 화면에 나옵니다. 지도 회사에도 이득입니다.</p>
       </div>
       <div class="" data-step><h3>생성형 AI를 연결하면</h3>
     <ol class="chain mini" style="--n:3">
@@ -87,7 +90,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>계산만 함</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-coin"/></svg><b>비용이 나감</b></li>
     </ol>
-      <p class="cap">어떤 AI를 썼는지 보이지 않고 서버 비용만 듭니다</p>
+      <p class="cap">어떤 AI를 썼는지 보이지 않고 서버 비용만 듭니다.</p>
       </div>
     </div>
     <p class="define" data-step>그래서 <b>무료로 쓰는 것</b>과 <b>쓴 만큼 돈을 내는 것</b>으로 나뉩니다. 지도도 많이 쓰면 돈을 냅니다.</p>
@@ -95,7 +98,7 @@
 </section>
 
 <section class="scene" data-part="10-1">
-  <h2>API는 다른 서비스에 부탁하는 창구입니다</h2>
+  <h2>API는 다른 서비스에 부탁하는 창구입니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:5">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><b>손님</b><span>내 웹앱</span></li>
@@ -116,24 +119,24 @@
     <ol class="chain mini" style="--n:3">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><b>내가 묻고</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg><b>답을 보고</b></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>복사합니다</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>복사합니다.</b></li>
     </ol>
-      <p class="cap">한 번에 하나씩, 손으로 옮깁니다</p>
+      <p class="cap">한 번에 하나씩, 손으로 옮깁니다.</p>
       </div>
       <div class="good" data-step><h3>API로 묻기</h3>
     <ol class="chain mini" style="--n:3">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg><b>버튼을 누르면</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg><b>앱이 묻고</b></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneok"/></svg><b>화면에 나옵니다</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneok"/></svg><b>화면에 나옵니다.</b></li>
     </ol>
-      <p class="cap">내 앱 안에서 저절로 이어집니다</p>
+      <p class="cap">내 앱 안에서 저절로 이어집니다.</p>
       </div>
     </div>
   </div>
 </section>
 
 <section class="scene" data-part="10-1">
-  <h2>주문서에는 세 가지를 적습니다</h2>
+  <h2>주문서에는 세 가지를 적습니다.</h2>
   <div class="layers even fill" id="order">
     <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg>주문서: 앱이 보내는 것</b><div class="paper slip"><p><span>어느 AI에게</span><b>Gemini</b></p><p><span>무엇을</span><b id="orderAsk"></b></p><p><span>누가</span><b>내 API 키 ●●●●●●</b></p><div class="seg" id="orderPick"><button data-v="0">쉬운 말로</button><button data-v="1">제목 짓기</button><button data-v="2">영어로</button></div></div></div>
     <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bowl"/></svg>받은 답 (미리 준비한 예시)</b><div class="paper"><p class="fileTag" id="orderGot" aria-live="polite"></p></div></div>
@@ -143,7 +146,7 @@
 </section>
 
 <section class="scene" data-part="10-1">
-  <h2>많이 쓸수록 사용량이 늘어납니다</h2>
+  <h2>많이 쓸수록 사용량이 늘어납니다.</h2>
   <div class="stack body" id="usage">
     <div class="pickrow"><b>글의 길이</b><div class="seg" id="uLen"><button data-v="0">한 문장</button><button data-v="1">A4 한 장</button></div><b>하루에</b><div class="seg" id="uCount"><button data-v="0">10번</button><button data-v="1">100번</button><button data-v="2">1,000번</button></div></div>
     <div class="meter"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><div><i id="uBar"></i></div><b id="uSay"></b></div>
@@ -153,7 +156,7 @@
 </section>
 
 <section class="scene" data-part="10-1">
-  <h2>무료로 쓸 때와 돈을 낼 때가 다릅니다</h2>
+  <h2>무료로 쓸 때와 돈을 낼 때가 다릅니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>무료 등급</h3>
@@ -162,7 +165,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><b>적은 한도</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><b>제품 개선에 쓰임</b></li>
     </ol>
-      <p class="cap">보낸 내용을 구글이 볼 수 있어 <b>개인정보를 넣지 않습니다</b></p>
+      <p class="cap">보낸 내용을 구글이 볼 수 있어 <b>개인정보를 넣지 않습니다.</b></p>
       </div>
       <div class="good" data-step><h3>유료 등급</h3>
     <ol class="chain mini flat" style="--n:3">
@@ -170,7 +173,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><b>넉넉한 한도</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg><b>제품 개선에 안 쓰임</b></li>
     </ol>
-      <p class="cap">결제 수단을 연결하고 <b>쓴 금액을 확인합니다</b></p>
+      <p class="cap">결제 수단을 연결하고 <b>쓴 금액을 확인합니다.</b></p>
       </div>
     </div>
     <p class="define" data-step>2026년 12월 기준입니다. 자주 바뀌니 쓰기 전에 <b>가격표</b>를 봅니다.</p>
@@ -178,7 +181,7 @@
 </section>
 
 <section class="scene" data-part="10-1">
-  <h2>학생이 직접 쓰는 앱에는 연결하지 않습니다</h2>
+  <h2>학생이 직접 쓰는 앱에는 연결하지 않습니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class="good"><h3>선생님이 쓰는 도구</h3>
@@ -194,7 +197,7 @@
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><b>학생</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stop"/></svg><b>AI</b></li>
     </ol>
-      <p class="cap">18세 미만이 쓰는 앱에는 연결할 수 없습니다</p>
+      <p class="cap">18세 미만이 쓰는 앱에는 연결할 수 없습니다.</p>
       </div>
     </div>
     <p class="define" data-step><b>Gemini API 약관</b>의 내용입니다(2026년 3월 시행). 다른 AI도 나이 조건을 먼저 봅니다.</p>
@@ -202,12 +205,12 @@
 </section>
 
 <section class="scene full" data-part="10-2">
-  <p>10-2</p>
+  <p>학습내용 2</p>
   <h2 class="genko">내 전용|비밀번호 받기</h2>
 </section>
 
 <section class="scene" data-part="10-2">
-  <h2>API 키는 계좌 번호와 비밀번호를 합친 것과 같습니다</h2>
+  <h2>API 키는 계좌 번호와 비밀번호를 합친 것과 같습니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>은행이라면</h3>
@@ -216,7 +219,7 @@
       </div>
       <div class="good" data-step><h3>AI라면</h3>
       <p class="big"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></p>
-      <p class="cap">API 키 하나로 끝납니다</p>
+      <p class="cap">API 키 하나로 끝납니다.</p>
       </div>
     </div>
     <p class="define" data-step>키를 알려 주는 것은 상대에게 <b>계좌 번호와 비밀번호를 모두 알려 주는 일</b>입니다.</p>
@@ -224,11 +227,11 @@
 </section>
 
 <section class="scene" data-part="10-2">
-  <h2>키가 새어 나가면 요금은 내가 냅니다</h2>
+  <h2>키가 새어 나가면 요금은 내가 냅니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:4">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>키가 새어 나감</b></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>남이 씀</b><span>누구인지 모릅니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>남이 씀</b><span>누구인지 모릅니다.</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><b>사용량이 늘어남</b></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-coin"/></svg><b>요금 청구</b><span>키 주인에게</span></li>
     </ol>
@@ -237,15 +240,15 @@
 </section>
 
 <section class="scene" data-part="10-2" id="keymake">
-  <h2>Google AI Studio에서 키를 만듭니다</h2>
+  <h2>Google AI Studio에서 키를 만듭니다.</h2>
   <div class="layers fill">
     <div class="window"><b>Google AI Studio (설명용 그림)</b><div class="deploy" id="keyMock"></div></div>
     <ol class="picsteps small">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-globe"/></svg>aistudio.google.com에 로그인합니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg>API 키 메뉴로 갑니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg>API 키 만들기를 누릅니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg>키를 복사합니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>바로 보관함에 넣습니다</li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-globe"/></svg>aistudio.google.com에 로그인합니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg>API 키 메뉴로 갑니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-button"/></svg>API 키 만들기를 누릅니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg>키를 복사합니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>바로 보관함에 넣습니다.</li>
     </ol>
   </div>
 </section>
@@ -263,11 +266,11 @@
 </section>
 
 <section class="scene" data-part="10-2">
-  <h2>키가 새어 나갔다면 바로 바꿉니다</h2>
+  <h2>키가 새어 나갔다면 바로 바꿉니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:4">
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>새 키 만들기</b></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>바꿔 넣기</b><span>보관함의 값을 고칩니다</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>바꿔 넣기</b><span>보관함의 값을 고칩니다.</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>확인</b><span>새 키로 답이 오는지</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cross"/></svg><b>옛 키 끄기</b><span>사용 중지나 삭제</span></li>
     </ol>
@@ -276,17 +279,17 @@
 </section>
 
 <section class="scene full" data-part="10-3">
-  <p>10-3</p>
+  <p>학습내용 3</p>
   <h2 class="genko">API 키 넣는 방법과|역할 정하기</h2>
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>키를 코드에 바로 적으면 안 됩니다</h2>
+  <h2>키를 코드에 바로 적으면 안 됩니다.</h2>
   <div class="read body">
-    <div><pre class="code">const key = '<mark class="badmark">진짜-키-1234</mark>';</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cross"/></svg><b>코드에 바로 적기</b>하드코딩이라고 합니다</p></div>
+    <div><pre class="code">const key = '<mark class="badmark">진짜-키-1234</mark>';</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cross"/></svg><b>코드에 바로 적기</b>하드코딩이라고 합니다.</p></div>
     <div data-step><pre class="code">const key = PropertiesService
   .getScriptProperties()
-  .getProperty('<mark>GEMINI_API_KEY</mark>');</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>보관함에서 읽기</b>코드에는 이름만 있습니다</p></div>
+  .getProperty('<mark>GEMINI_API_KEY</mark>');</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>보관함에서 읽기</b>코드에는 이름만 있습니다.</p></div>
     <p class="define" data-step>하드코딩은 편하지만 <b>코드를 보여 주는 순간 키도 보입니다.</b></p>
   </div>
 </section>
@@ -302,7 +305,7 @@
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>스크립트 속성은 이름표가 붙은 보관함입니다</h2>
+  <h2>스크립트 속성은 이름표가 붙은 보관함입니다.</h2>
   <div class="stack body">
     <div class="same">
       <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>스크립트 속성</b><table class="cells props"><tr><td>속성 (이름)</td><td>값</td></tr><tr class="new"><td>GEMINI_API_KEY</td><td>●●●●●●●●</td></tr><tr><td>SHEET_ID</td><td>1a2B3c4D...</td></tr><tr><td>SCHOOL_NAME</td><td>가상중학교</td></tr></table></div>
@@ -313,12 +316,12 @@
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>스크립트 속성에는 세 가지 특징이 있습니다</h2>
+  <h2>스크립트 속성에는 세 가지 특징이 있습니다.</h2>
   <div class="stack body">
     <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg><b>코드와 따로</b><span>키를 코드에 적지 않습니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>계속 남음</b><span>실행이 끝나도 지워지지 않습니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>함께 씀</b><span>이 프로젝트의 코드가 모두 읽고 씁니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg><b>코드와 따로</b><span>키를 코드에 적지 않습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>계속 남음</b><span>실행이 끝나도 지워지지 않습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg><b>함께 씀</b><span>이 프로젝트의 코드가 모두 읽고 씁니다.</span></li>
     </ol>
     <p class="define" data-step>다른 프로젝트에서는 읽지 못합니다. 새 프로젝트를 만들면 <b>키도 새로 넣습니다.</b></p>
   </div>
@@ -336,35 +339,35 @@
 </section>
 
 <section class="scene" data-part="10-3" id="propmake">
-  <h2>스크립트 속성에 키를 넣습니다</h2>
+  <h2>스크립트 속성에 키를 넣습니다.</h2>
   <div class="layers fill">
     <div class="window"><b>앱스크립트 프로젝트 설정 (설명용 그림)</b><div class="deploy" id="propMock"></div></div>
     <ol class="picsteps small">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg>왼쪽 톱니, 프로젝트 설정을 엽니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>아래쪽 스크립트 속성을 찾습니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg>속성에 GEMINI_API_KEY를 적습니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg>값에 키를 붙여 넣습니다</li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>스크립트 속성 저장을 누릅니다</li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg>왼쪽 톱니, 프로젝트 설정을 엽니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>아래쪽 스크립트 속성을 찾습니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg>속성에 GEMINI_API_KEY를 적습니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg>값에 키를 붙여 넣습니다.</li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>스크립트 속성 저장을 누릅니다.</li>
     </ol>
   </div>
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>화면은 키를 모르고, code.gs만 압니다</h2>
+  <h2>화면은 키를 모르고, code.gs만 압니다.</h2>
   <div class="stack body">
     <ol class="chain" style="--n:5">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><b>index.html</b><span>질문을 보냅니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>code.gs</b><span>부탁을 받습니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>보관함</b><span>키를 꺼냅니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><b>AI</b><span>답을 씁니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneok"/></svg><b>화면</b><span>답만 나옵니다</span></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><b>index.html</b><span>질문을 보냅니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>code.gs</b><span>부탁을 받습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>보관함</b><span>키를 꺼냅니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><b>AI</b><span>답을 씁니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneok"/></svg><b>화면</b><span>답만 나옵니다.</span></li>
     </ol>
     <p class="define" data-step>시트나 스크립트의 <b>편집자로 초대한 사람</b>은 보관함도 볼 수 있습니다. 편집자는 꼭 필요한 사람만 넣습니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>키는 빼고, 이름만 알려 주며 요청합니다</h2>
+  <h2>키는 빼고, 이름만 알려 주며 요청합니다.</h2>
   <div class="stack body">
     <ul class="asks">
       <li><b>기본 요청</b><q>구글 앱스크립트 웹앱을 만들어 줘. 안내문을 쓰고 버튼을 누르면 Gemini API가 쉬운 말로 다듬어 보여 줘. API 키는 코드에 쓰지 말고 스크립트 속성 GEMINI_API_KEY에서 읽어 줘. code.gs와 index.html, 코드 블록 두 개로 나누어 줘.</q><button class="go">복사</button></li>
@@ -376,17 +379,17 @@
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>받은 코드에서 세 곳을 찾아봅시다</h2>
+  <h2>받은 코드에서 세 곳을 찾아봅시다.</h2>
   <div class="read body">
-    <div><pre class="code">.<mark>getProperty</mark>('GEMINI_API_KEY')</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>키 꺼내기</b>보관함에서 이름으로 찾습니다</p></div>
-    <div data-step><pre class="code"><mark>UrlFetchApp.fetch</mark>('https://...', { ... })</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg><b>주문서 내기</b>AI 창구에 질문을 보냅니다</p></div>
-    <div data-step><pre class="code">.filter(part =&gt; part.type === '<mark>text</mark>')</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bowl"/></svg><b>답 꺼내기</b>돌아온 것에서 글만 고릅니다</p></div>
+    <div><pre class="code">.<mark>getProperty</mark>('GEMINI_API_KEY')</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>키 꺼내기</b>보관함에서 이름으로 찾습니다.</p></div>
+    <div data-step><pre class="code"><mark>UrlFetchApp.fetch</mark>('https://...', { ... })</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg><b>주문서 내기</b>AI 창구에 질문을 보냅니다.</p></div>
+    <div data-step><pre class="code">.filter(part =&gt; part.type === '<mark>text</mark>')</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bowl"/></svg><b>답 꺼내기</b>돌아온 것에서 글만 고릅니다.</p></div>
     <p class="define" data-step>코드에 <b>키가 그대로 적혀 있으면</b> 고쳐 달라고 합니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>미리 준비한 완성 코드입니다</h2>
+  <h2>미리 준비한 완성 코드입니다.</h2>
   <div class="maker three fill">
     <div class="window"><b>code.gs: 일하는 파일 <button class="reset" data-copy="gs">복사</button></b><pre class="code plain" id="gs">const MODEL = 'gemini-3.8-flash';
 const ROLE = '너는 학교 안내문을 쉬운 말로 다듬는 편집자야. 세 문장 안으로 답해 줘.';
@@ -483,16 +486,16 @@ send.onclick = () =&gt; {
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>질문을 보내고 답을 받아 봅시다</h2>
+  <h2>질문을 보내고 답을 받아 봅시다.</h2>
   <div class="layers even fill" id="trial">
     <div class="window"><b>안내문 도우미 (연습)</b><iframe data-tap id="trialApp" title="안내문을 쉬운 말로 다듬는 연습용 웹앱"></iframe></div>
-    <div class="window"><b>뒤에서 일어나는 일</b><ol class="paper lines5" id="trialLog"><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg>화면이 질문을 보냅니다</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>code.gs가 키를 꺼냅니다</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg>AI 창구에 주문서를 냅니다</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bowl"/></svg>받은 답을 화면에 돌려줍니다</li></ol></div>
+    <div class="window"><b>뒤에서 일어나는 일</b><ol class="paper lines5" id="trialLog"><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg>화면이 질문을 보냅니다.</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>code.gs가 키를 꺼냅니다.</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg>AI 창구에 주문서를 냅니다.</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bowl"/></svg>받은 답을 화면에 돌려줍니다.</li></ol></div>
     <p class="note both">미리 준비한 답이 나오는 연습 화면입니다. 실제 답은 물을 때마다 달라집니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>역할을 정하면 답이 달라집니다</h2>
+  <h2>역할을 정하면 답이 달라집니다.</h2>
   <div class="layers even fill" id="roles10">
     <div class="window"><b>code.gs에 적는 역할</b><div class="paper"><div class="seg" id="rPick"><button data-v="0">역할 없음</button><button data-v="1">안내문 편집자</button><button data-v="2">초등 1학년 담임</button></div><pre class="code wrap" id="rCode"></pre></div></div>
     <div class="window"><b>받은 답 (미리 준비한 예시)</b><div class="paper"><p class="fileTag" id="rGot" aria-live="polite"></p></div></div>
@@ -502,7 +505,7 @@ send.onclick = () =&gt; {
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>AI를 연결한 웹앱은 '나만'으로 배포합니다</h2>
+  <h2>AI를 연결한 웹앱은 '나만'으로 배포합니다.</h2>
   <div class="stack body">
     <div class="vs">
       <div class="bad5"><h3>'모든 사용자'로 배포하면</h3>
@@ -511,7 +514,7 @@ send.onclick = () =&gt; {
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><b>질문을 보냄</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-coin"/></svg><b>내 요금</b></li>
     </ol>
-      <p class="cap">키는 안 보여도 내 사용량을 씁니다</p>
+      <p class="cap">키는 안 보여도 내 사용량을 씁니다.</p>
       </div>
       <div class="good" data-step><h3>'나만'으로 배포하면</h3>
     <ol class="chain mini" style="--n:3">
@@ -519,7 +522,7 @@ send.onclick = () =&gt; {
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><b>질문을 보냄</b></li>
       <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>안심</b></li>
     </ol>
-      <p class="cap">선생님이 쓰는 도구로 알맞습니다</p>
+      <p class="cap">선생님이 쓰는 도구로 알맞습니다.</p>
       </div>
     </div>
     <p class="define" data-step>키를 숨기는 것과 <b>쓸 사람을 정하는 것</b>, 두 가지를 모두 챙깁니다.</p>
@@ -527,59 +530,37 @@ send.onclick = () =&gt; {
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>답이 안 오면 이렇게 확인합니다</h2>
+  <h2>답이 안 오면 이렇게 확인합니다.</h2>
   <ul class="remedy body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>키가 없다고 나옵니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><span>속성 이름이 GEMINI_API_KEY와 똑같은지 봅니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>키가 맞지 않는다고 나옵니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><span>앞뒤 빈칸 없이 다시 붙여 넣습니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><b>429 오류가 나옵니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-clock"/></svg><span>한도를 넘었습니다. 잠시 뒤에 다시 합니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><b>모델을 찾지 못합니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-globe"/></svg><span>공식 문서에서 지금 쓰는 모델 이름을 봅니다</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg><b>권한 오류가 나옵니다</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><span>편집기에서 test를 실행해 허용합니다</span></li>
+    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>키가 없다고 나옵니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><span>속성 이름이 GEMINI_API_KEY와 똑같은지 봅니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>키가 맞지 않는다고 나옵니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><span>앞뒤 빈칸 없이 다시 붙여 넣습니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><b>429 오류가 나옵니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-clock"/></svg><span>한도를 넘었습니다. 잠시 뒤에 다시 합니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><b>모델을 찾지 못합니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-globe"/></svg><span>공식 문서에서 지금 쓰는 모델 이름을 봅니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-lock"/></svg><b>권한 오류가 나옵니다.</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><span>편집기에서 test를 실행해 허용합니다.</span></li>
   </ul>
 </section>
 
 <section class="scene" data-part="10-3">
-  <h2>오늘 한 일을 확인합니다</h2>
+  <h2>오늘 한 일을 확인합니다.</h2>
   <div class="check body">
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg>API와 API 키의 뜻을 말할 수 있습니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>키를 스크립트 속성에 넣었습니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg>코드와 요청문에 키가 없습니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg>질문을 보내고 답을 받았습니다</span><b></b><em>확인했습니다</em></button>
-    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg>웹앱을 '나만'으로 배포했습니다</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg>API와 API 키의 뜻을 말할 수 있습니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg>키를 스크립트 속성에 넣었습니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eyeoff"/></svg>코드와 요청문에 키가 없습니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg>질문을 보내고 답을 받았습니다.</span><b></b><em>확인했습니다</em></button>
+    <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg>웹앱을 '나만'으로 배포했습니다.</span><b></b><em>확인했습니다</em></button>
   </div>
 </section>
 
 <section class="scene" data-part="end">
-  <h2>정리하기: API란?</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-door"/></svg><b>API</b><span>다른 서비스에 부탁하는 창구</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg><b>주문서</b><span>어느 AI에게, 무엇을, 누가</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gauge"/></svg><b>사용량</b><span>보낸 글과 받은 답</span></li>
-    </ol>
-  </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>정리하기: 내 전용 비밀번호 받기</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><b>API 키</b><span>나만 아는 비밀</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-coin"/></svg><b>새어 나가면</b><span>요금은 내가 냅니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cross"/></svg><b>의심되면</b><span>새로 만들고 옛 키를 끕니다</span></li>
-    </ol>
-  </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>정리하기: API 키 넣는 방법과 역할 정하기</h2>
-  <div class="stack body">
-    <ol class="tiles" style="--n:4">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><b>스크립트 속성</b><span>키를 넣는 보관함</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-server"/></svg><b>code.gs만</b><span>키를 꺼내 씁니다</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><b>역할</b><span>누구처럼 답할지</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><b>나만</b><span>선생님이 쓰는 도구</span></li>
-    </ol>
-  </div>
+  <h2>학습정리</h2>
+  <ol class="recap body">
+    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg><h3><b>1</b>API란?</h3>
+      <dl><div><dt>API</dt><dd>다른 서비스에 부탁하는 창구입니다.</dd></div><div><dt>주문서</dt><dd>어느 AI에게, 무엇을, 누가 부탁하는지 적습니다.</dd></div><div><dt>사용량</dt><dd>보낸 글과 받은 답을 모두 셉니다.</dd></div></dl></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><h3><b>2</b>내 전용 비밀번호 받기</h3>
+      <dl><div><dt>API 키</dt><dd>나만 아는 내 전용 비밀번호입니다.</dd></div><div><dt>새어 나가면</dt><dd>남이 쓴 요금도 내가 냅니다.</dd></div><div><dt>의심되면</dt><dd>새 키로 바꾸고 옛 키를 끕니다.</dd></div></dl></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><h3><b>3</b>API 키 넣는 방법과 역할 정하기</h3>
+      <dl><div><dt>스크립트 속성</dt><dd>키를 넣어 두는 보관함입니다.</dd></div><div><dt>code.gs</dt><dd>키를 꺼내 쓰고, 화면에는 답만 보냅니다.</dd></div><div><dt>역할 정하기</dt><dd>누구처럼, 얼마나 짧게 답할지 적습니다.</dd></div><div><dt>배포</dt><dd>선생님이 쓰는 도구이므로 나만 열게 합니다.</dd></div></dl></li>
+  </ol>
 </section>
 
 <section class="scene full" data-part="end">
