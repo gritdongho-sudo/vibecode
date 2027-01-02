@@ -767,4 +767,5 @@ table:not(.matrix) td:has(>.pic){padding-left:40px;white-space:normal}table:not(
 @media(min-width:1101px),(min-width:901px) and (min-aspect-ratio:1001/1000){
 .scene.last:not(.full){padding-bottom:3.4rem}.scene.last>.fill{margin-bottom:0}
 .scene.last .endmark{position:fixed;left:max(4.5rem,calc(50vw - 35.5rem));bottom:calc(var(--caption) + .1rem);font-size:1.5rem;gap:.5rem}
+.scene.last:has(>.kk){gap:.8rem}.scene.last>.kk{gap:.8rem;padding-top:0}.scene.last>.kk .define{padding-top:.6rem}
 }

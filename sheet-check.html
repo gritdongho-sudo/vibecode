@@ -6,7 +6,7 @@ const [w,h,s,from,to]=location.hash.slice(1).split(',').map(Number);
 const wait=ms=>new Promise(r=>setTimeout(r,ms)), out=[];
 async function one(n,k){
   const c=document.createElement('div');c.className='c';c.style.cssText=`width:${w*s}px;height:${h*s}px`;
-  const f=document.createElement('iframe');f.width=w;f.height=h;f.style.transform=`scale(${s})`;c.append(f);document.querySelector('#g').append(c);
+  const f=document.createElement('iframe');f.width=w;f.height=h;f.style.transform=`scale(${s})`;c.append(f);c.style.order=n*3+k;document.querySelector('#g').append(c);
   f.src=`lessons/${String(n).padStart(2,'0')}.html`;await new Promise(r=>f.onload=r);await f.contentDocument.fonts.ready;await wait(300);
   const W=f.contentWindow,D=f.contentDocument,L=[...D.querySelectorAll('.scene.last')],S=L[k],all=[...D.querySelectorAll('.scene')];
   if(L.length!==3)out.push(n+'차시 표시 '+L.length);
@@ -30,7 +30,7 @@ async function one(n,k){
   if(m.scrollWidth>m.clientWidth+1)note.push('옆 넘침');
   out.push(`${n}-${k+1} 누름${p} 자리${Math.round(e.left)},${Math.round(h-e.bottom)} ${note.join(' / ')||'ok'}`);
 }
-(async()=>{for(let i=from;i<=to;i++){const n=Math.floor((i-1)/3)+1,k=(i-1)%3;try{await one(n,k)}catch(x){out.push(n+'-'+(k+1)+' 오류 '+x.message)}}
+(async()=>{let i=from;const run=async()=>{while(i<=to){const j=i++,n=Math.floor((j-1)/3)+1,k=(j-1)%3;try{await one(n,k)}catch(x){out.push(n+'-'+(k+1)+' 오류 '+x.message)}}};await Promise.all(Array.from({length:8},run));out.splice(0,out.length,...out.filter(x=>!x.endsWith(' ok')),'ok '+out.filter(x=>x.endsWith(' ok')).length);
 document.querySelector('#r').textContent=out.join('   ');document.title='끝';})();
 addEventListener('hashchange',()=>location.reload());
 </script></html>
