@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="2-1">1. 웹페이지 파일(html)과 인터넷 창</button><button data-part="2-2">2. 퀴즈 요청서 쓰기</button><button data-part="2-3">3. 파일로 저장하고 열어 보기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="2-1">1. 웹페이지 파일(html)과 인터넷 창</button><button data-part="2-2">2. 퀴즈 요청서 쓰기</button><button data-part="2-3">3. 파일로 저장하고 열어 보기</button><button data-part="end">다음 차시</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -20,27 +20,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 2차시</p>
   <h1 class="genko">웹페이지 파일은|무엇일까?</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div>
-      <h2>학습목표</h2>
-      <ol>
-        <li><b>1</b><span>웹페이지 파일과 인터넷 창(브라우저)의 관계를 말할 수 있다.</span></li>
-        <li><b>2</b><span>AI에게 퀴즈 앱을 만들 때 필요한 조건을 정리해 요청할 수 있다.</span></li>
-        <li><b>3</b><span>웹페이지 파일을 저장하고 내 컴퓨터에서 열어 볼 수 있다.</span></li>
-      </ol>
-    </div>
-    <div>
-      <h2>학습내용</h2>
-      <ol class="parts">
-        <li><b>1</b><span>웹페이지 파일(html)과 인터넷 창</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg></li>
-        <li><b>2</b><span>퀴즈 요청서 쓰기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg></li>
-        <li><b>3</b><span>파일로 저장하고 열어 보기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-laptop"/></svg></li>
-      </ol>
-    </div>
-  </div>
 </section>
 
 <section class="scene full" data-part="2-1">
@@ -126,6 +105,13 @@
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><b>AI가 잘 만듭니다.</b><span>말하면 바로 미리 봅니다.</span></li>
     </ol>
   </div>
+</section>
+
+<section class="scene done" data-part="2-1">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 1이 끝났습니다.</h2>
+  <p>웹페이지 파일(html)과 인터넷 창</p>
+  <p class="after">다음: 2. 퀴즈 요청서 쓰기</p>
 </section>
 
 <section class="scene full" data-part="2-2">
@@ -258,6 +244,13 @@
   </div>
 </section>
 
+<section class="scene done" data-part="2-2">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 2가 끝났습니다.</h2>
+  <p>퀴즈 요청서 쓰기</p>
+  <p class="after">다음: 3. 파일로 저장하고 열어 보기</p>
+</section>
+
 <section class="scene full" data-part="2-3">
   <p>학습내용 3</p>
   <h2 class="genko">파일로 저장하고|열어 보기</h2>
@@ -366,16 +359,10 @@
   </div>
 </section>
 
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg><h3><b>1</b>웹페이지 파일(html)과 인터넷 창</h3>
-      <dl><div><dt>.html 파일</dt><dd>인터넷 창(브라우저)에서 열리는 웹페이지 파일입니다.</dd></div><div><dt>파일 하나</dt><dd>내용, 디자인, 기능을 함께 담을 수 있습니다.</dd></div><div><dt>여는 프로그램</dt><dd>메모장은 코드를, 인터넷 창은 화면을 보여 줍니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg><h3><b>2</b>퀴즈 요청서 쓰기</h3>
-      <dl><div><dt>네 가지 조건</dt><dd>대상, 문항 수, 정답 처리, 화면 구성을 정합니다.</dd></div><div><dt>끝에 적을 말</dt><dd>"HTML 코드로 작성해 줘."를 붙입니다.</dd></div><div><dt>정답 확인</dt><dd>학생에게 주기 전에 정답과 설명을 교사가 봅니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-box"/></svg><h3><b>3</b>파일로 저장하고 열어 보기</h3>
-      <dl><div><dt>저장</dt><dd>메모장에 붙여 넣고 이름 끝에 .html을 붙입니다.</dd></div><div><dt>번호 붙이기</dt><dd>고칠 때마다 번호를 올려 새 파일로 저장합니다.</dd></div><div><dt>아직은</dt><dd>내 컴퓨터에서만 열립니다. 6차시에서 인터넷에 올립니다.</dd></div></dl></li>
-  </ol>
+<section class="scene done" data-part="2-3">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 3이 끝났습니다.</h2>
+  <p>파일로 저장하고 열어 보기</p>
 </section>
 
 <section class="scene full" data-part="end">

@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="10-1">1. API란?</button><button data-part="10-2">2. 내 전용 비밀번호 받기</button><button data-part="10-3">3. API 키 넣는 방법과 역할 정하기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="10-1">1. API란?</button><button data-part="10-2">2. 내 전용 비밀번호 받기</button><button data-part="10-3">3. API 키 넣는 방법과 역할 정하기</button><button data-part="end">다음 차시</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -20,27 +20,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 10차시</p>
   <h1 class="genko">AI에게 부탁하는|창구 연결하기</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div>
-      <h2>학습목표</h2>
-      <ol>
-        <li><b>1</b><span>API(다른 서비스에 부탁하는 창구)와 API 키(내 전용 비밀번호)를 설명할 수 있다.</span></li>
-        <li><b>2</b><span>API 키를 비밀번호 보관함(스크립트 속성)에 넣을 수 있다.</span></li>
-        <li><b>3</b><span>앱스크립트에서 AI에게 질문을 보내고 답을 받을 수 있다.</span></li>
-      </ol>
-    </div>
-    <div>
-      <h2>학습내용</h2>
-      <ol class="parts">
-        <li><b>1</b><span>API란?</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-menu"/></svg></li>
-        <li><b>2</b><span>내 전용 비밀번호 받기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></li>
-        <li><b>3</b><span>API 키 넣는 방법과 역할 정하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg></li>
-      </ol>
-    </div>
-  </div>
 </section>
 
 <section class="scene full" data-part="10-1">
@@ -204,6 +183,13 @@
   </div>
 </section>
 
+<section class="scene done" data-part="10-1">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 1이 끝났습니다.</h2>
+  <p>API란?</p>
+  <p class="after">다음: 2. 내 전용 비밀번호 받기</p>
+</section>
+
 <section class="scene full" data-part="10-2">
   <p>학습내용 2</p>
   <h2 class="genko">내 전용|비밀번호 받기</h2>
@@ -276,6 +262,13 @@
     </ol>
     <p class="define" data-step>가끔 <b>사용량 화면</b>을 봅니다. 쓰지 않았는데 늘었다면 키부터 바꿉니다.</p>
   </div>
+</section>
+
+<section class="scene done" data-part="10-2">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 2가 끝났습니다.</h2>
+  <p>내 전용 비밀번호 받기</p>
+  <p class="after">다음: 3. API 키 넣는 방법과 역할 정하기</p>
 </section>
 
 <section class="scene full" data-part="10-3">
@@ -551,16 +544,10 @@ send.onclick = () =&gt; {
   </div>
 </section>
 
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg><h3><b>1</b>API란?</h3>
-      <dl><div><dt>API</dt><dd>다른 서비스에 부탁하는 창구입니다.</dd></div><div><dt>주문서</dt><dd>어느 AI에게, 무엇을, 누가 부탁하는지 적습니다.</dd></div><div><dt>사용량</dt><dd>보낸 글과 받은 답을 모두 셉니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><h3><b>2</b>내 전용 비밀번호 받기</h3>
-      <dl><div><dt>API 키</dt><dd>나만 아는 내 전용 비밀번호입니다.</dd></div><div><dt>새어 나가면</dt><dd>남이 쓴 요금도 내가 냅니다.</dd></div><div><dt>의심되면</dt><dd>새 키로 바꾸고 옛 키를 끕니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-safe"/></svg><h3><b>3</b>API 키 넣는 방법과 역할 정하기</h3>
-      <dl><div><dt>스크립트 속성</dt><dd>키를 넣어 두는 보관함입니다.</dd></div><div><dt>code.gs</dt><dd>키를 꺼내 쓰고, 화면에는 답만 보냅니다.</dd></div><div><dt>역할 정하기</dt><dd>누구처럼, 얼마나 짧게 답할지 적습니다.</dd></div><div><dt>배포</dt><dd>선생님이 쓰는 도구이므로 나만 열게 합니다.</dd></div></dl></li>
-  </ol>
+<section class="scene done" data-part="10-3">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 3이 끝났습니다.</h2>
+  <p>API 키 넣는 방법과 역할 정하기</p>
 </section>
 
 <section class="scene full" data-part="end">

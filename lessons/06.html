@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="6-1">1. 일하는 파일과 보이는 파일</button><button data-part="6-2">2. 퀴즈를 웹앱으로 바꾸기</button><button data-part="6-3">3. 인터넷에 올리기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="6-1">1. 일하는 파일과 보이는 파일</button><button data-part="6-2">2. 퀴즈를 웹앱으로 바꾸기</button><button data-part="6-3">3. 인터넷에 올리기</button><button data-part="end">다음 차시</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -20,27 +20,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 6차시</p>
   <h1 class="genko">내 퀴즈를|인터넷에 올리기</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div>
-      <h2>학습목표</h2>
-      <ol>
-        <li><b>1</b><span>앱스크립트의 일하는 파일과 보이는 파일을 구분할 수 있다.</span></li>
-        <li><b>2</b><span>2차시에 만든 퀴즈를 앱스크립트 웹앱으로 바꿀 수 있다.</span></li>
-        <li><b>3</b><span>웹앱을 인터넷에 올리고, 고친 내용을 다시 올릴 수 있다.</span></li>
-      </ol>
-    </div>
-    <div>
-      <h2>학습내용</h2>
-      <ol class="parts">
-        <li><b>1</b><span>일하는 파일과 보이는 파일</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></li>
-        <li><b>2</b><span>퀴즈를 웹앱으로 바꾸기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg></li>
-        <li><b>3</b><span>인터넷에 올리기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg></li>
-      </ol>
-    </div>
-  </div>
 </section>
 
 <section class="scene full" data-part="6-1">
@@ -142,6 +121,13 @@
     </div>
     <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
   </div>
+</section>
+
+<section class="scene done" data-part="6-1">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 1이 끝났습니다.</h2>
+  <p>일하는 파일과 보이는 파일</p>
+  <p class="after">다음: 2. 퀴즈를 웹앱으로 바꾸기</p>
 </section>
 
 <section class="scene full" data-part="6-2">
@@ -477,6 +463,13 @@ get('next').onclick = () =&gt; {
   </div>
 </section>
 
+<section class="scene done" data-part="6-2">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 2가 끝났습니다.</h2>
+  <p>퀴즈를 웹앱으로 바꾸기</p>
+  <p class="after">다음: 3. 인터넷에 올리기</p>
+</section>
+
 <section class="scene full" data-part="6-3">
   <p>학습내용 3</p>
   <h2 class="genko">인터넷에|올리기</h2>
@@ -617,16 +610,10 @@ get('next').onclick = () =&gt; {
   </div>
 </section>
 
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg><h3><b>1</b>일하는 파일과 보이는 파일</h3>
-      <dl><div><dt>index.html</dt><dd>학생에게 보이는 파일입니다.</dd></div><div><dt>code.gs</dt><dd>뒤에서 일하는 파일입니다.</dd></div><div><dt>금고 열쇠</dt><dd>시트를 여는 정보는 code.gs에만 둡니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><h3><b>2</b>퀴즈를 웹앱으로 바꾸기</h3>
-      <dl><div><dt>먼저 정하기</dt><dd>누구인지, 무엇을 저장할지, 저장을 알릴지 정합니다.</dd></div><div><dt>코드 받기</dt><dd>처음부터 두 파일로 나누어 달라고 합니다.</dd></div><div><dt>파일 이름</dt><dd>코드에 적힌 이름과 똑같이 만듭니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg><h3><b>3</b>인터넷에 올리기</h3>
-      <dl><div><dt>새 배포</dt><dd>웹 앱을 고르고 나온 주소를 학생에게 줍니다.</dd></div><div><dt>권한</dt><dd>실행하는 사람은 나, 시트 공유는 제한됨으로 둡니다.</dd></div><div><dt>고친 뒤</dt><dd>배포 관리에서 새 버전을 고르면 주소가 그대로입니다.</dd></div></dl></li>
-  </ol>
+<section class="scene done" data-part="6-3">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 3이 끝났습니다.</h2>
+  <p>인터넷에 올리기</p>
 </section>
 
 <section class="scene full" data-part="end">

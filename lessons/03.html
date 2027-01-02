@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="3-1">1. 웹페이지의 세 부분</button><button data-part="3-2">2. 세 부분 찾아보기</button><button data-part="3-3">3. 직접 바꿔 보기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="3-1">1. 웹페이지의 세 부분</button><button data-part="3-2">2. 세 부분 찾아보기</button><button data-part="3-3">3. 직접 바꿔 보기</button><button data-part="end">다음 차시</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -20,27 +20,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 3차시</p>
   <h1 class="genko">웹페이지의|골격, 옷, 움직임</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div>
-      <h2>학습목표</h2>
-      <ol>
-        <li><b>1</b><span>웹페이지의 골격(HTML), 옷(CSS), 움직임(JavaScript)을 구분할 수 있다.</span></li>
-        <li><b>2</b><span>만들어진 웹앱의 디자인을 바꿔 볼 수 있다.</span></li>
-        <li><b>3</b><span>버튼을 눌렀을 때의 반응을 바꾸고 다시 열어 확인할 수 있다.</span></li>
-      </ol>
-    </div>
-    <div>
-      <h2>학습내용</h2>
-      <ol class="parts">
-        <li><b>1</b><span>웹페이지의 세 부분</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg></li>
-        <li><b>2</b><span>세 부분 찾아보기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg></li>
-        <li><b>3</b><span>직접 바꿔 보기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg></li>
-      </ol>
-    </div>
-  </div>
 </section>
 
 <section class="scene full" data-part="3-1">
@@ -135,6 +114,13 @@
   </div>
 </section>
 
+<section class="scene done" data-part="3-1">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 1이 끝났습니다.</h2>
+  <p>웹페이지의 세 부분</p>
+  <p class="after">다음: 2. 세 부분 찾아보기</p>
+</section>
+
 <section class="scene full" data-part="3-2">
   <p>학습내용 2</p>
   <h2 class="genko">세 부분|찾아보기</h2>
@@ -217,6 +203,13 @@ get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요.
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><b>누구나 씁니다.</b><span>눈이 불편하면 소리로 듣습니다.</span></li>
     </ol>
   </div>
+</section>
+
+<section class="scene done" data-part="3-2">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 2가 끝났습니다.</h2>
+  <p>세 부분 찾아보기</p>
+  <p class="after">다음: 3. 직접 바꿔 보기</p>
 </section>
 
 <section class="scene full" data-part="3-3">
@@ -325,16 +318,10 @@ get('reason').textContent = (i === answer ? '맞았습니다. ' : '아쉬워요.
   </div>
 </section>
 
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-stack"/></svg><h3><b>1</b>웹페이지의 세 부분</h3>
-      <dl><div><dt>HTML</dt><dd>글자, 칸, 버튼을 놓는 골격입니다.</dd></div><div><dt>CSS</dt><dd>색, 크기, 간격을 정하는 옷입니다.</dd></div><div><dt>JavaScript</dt><dd>눌렀을 때 반응하는 움직임입니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><h3><b>2</b>세 부분 찾아보기</h3>
-      <dl><div><dt>골격 찾기</dt><dd>꺾쇠로 감싼 이름표를 찾습니다.</dd></div><div><dt>옷 찾기</dt><dd>style 안에서 색과 크기를 찾습니다.</dd></div><div><dt>움직임 찾기</dt><dd>script 안에서 누르면 할 일을 찾습니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><h3><b>3</b>직접 바꿔 보기</h3>
-      <dl><div><dt>채팅으로</dt><dd>바꿀 부분과 그대로 둘 부분을 함께 말합니다.</dd></div><div><dt>코드에서</dt><dd>글자와 값만 바꾸고 기호는 그대로 둡니다.</dd></div><div><dt>확인</dt><dd>저장하고 새로고침한 뒤 눌러 봅니다.</dd></div></dl></li>
-  </ol>
+<section class="scene done" data-part="3-3">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 3이 끝났습니다.</h2>
+  <p>직접 바꿔 보기</p>
 </section>
 
 <section class="scene full" data-part="end">

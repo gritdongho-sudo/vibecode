@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="4-1">1. AI에게 오류 전하기</button><button data-part="4-2">2. 고치는 방법 고르기</button><button data-part="4-3">3. 오류 알림 창 쓰기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="4-1">1. AI에게 오류 전하기</button><button data-part="4-2">2. 고치는 방법 고르기</button><button data-part="4-3">3. 오류 알림 창 쓰기</button><button data-part="end">다음 차시</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -20,27 +20,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 4차시</p>
   <h1 class="genko">AI와 함께|오류 고치기</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div>
-      <h2>학습목표</h2>
-      <ol>
-        <li><b>1</b><span>오류 상황을 AI에게 정확히 전할 수 있다.</span></li>
-        <li><b>2</b><span>전체 바꾸기, 일부 고치기, 기능 더하기를 구분할 수 있다.</span></li>
-        <li><b>3</b><span>오류 알림 창(F12)을 열어 오류를 확인하고, 고친 뒤 다른 기능도 다시 확인할 수 있다.</span></li>
-      </ol>
-    </div>
-    <div>
-      <h2>학습내용</h2>
-      <ol class="parts">
-        <li><b>1</b><span>AI에게 오류 전하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg></li>
-        <li><b>2</b><span>고치는 방법 고르기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg></li>
-        <li><b>3</b><span>오류 알림 창 쓰기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg></li>
-      </ol>
-    </div>
-  </div>
 </section>
 
 <section class="scene full" data-part="4-1">
@@ -139,6 +118,13 @@
   </table>
     <p class="define" data-step>캡처에 <b>학생 이름이나 점수</b>가 보이면 가리고 보냅니다.</p>
   </div>
+</section>
+
+<section class="scene done" data-part="4-1">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 1이 끝났습니다.</h2>
+  <p>AI에게 오류 전하기</p>
+  <p class="after">다음: 2. 고치는 방법 고르기</p>
 </section>
 
 <section class="scene full" data-part="4-2">
@@ -266,6 +252,13 @@
     </div>
     <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
   </div>
+</section>
+
+<section class="scene done" data-part="4-2">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 2가 끝났습니다.</h2>
+  <p>고치는 방법 고르기</p>
+  <p class="after">다음: 3. 오류 알림 창 쓰기</p>
 </section>
 
 <section class="scene full" data-part="4-3">
@@ -402,16 +395,10 @@
   </div>
 </section>
 
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-chat"/></svg><h3><b>1</b>AI에게 오류 전하기</h3>
-      <dl><div><dt>두 가지 오류</dt><dd>작동하지 않는 오류와 내 뜻과 다른 오류가 있습니다.</dd></div><div><dt>세 가지로 말하기</dt><dd>한 일, 기대한 결과, 실제 결과를 전합니다.</dd></div><div><dt>함께 전하기</dt><dd>화면 캡처와 언제, 어디에서 생기는지를 알려 줍니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><h3><b>2</b>고치는 방법 고르기</h3>
-      <dl><div><dt>전체 바꾸기</dt><dd>여러 곳이 뒤엉켰을 때 고릅니다.</dd></div><div><dt>일부 고치기</dt><dd>잘못된 곳이 분명할 때 고릅니다.</dd></div><div><dt>기능 더하기</dt><dd>지금 기능은 그대로 두고 새 코드만 넣습니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg><h3><b>3</b>오류 알림 창 쓰기</h3>
-      <dl><div><dt>F12</dt><dd>콘솔에서 빨간 글씨를 찾습니다.</dd></div><div><dt>전하기</dt><dd>빨간 글씨를 그대로 복사해 세 가지 설명 아래에 붙입니다.</dd></div><div><dt>다시 확인</dt><dd>고친 뒤에는 다른 기능도 눌러 봅니다.</dd></div></dl></li>
-  </ol>
+<section class="scene done" data-part="4-3">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 3이 끝났습니다.</h2>
+  <p>오류 알림 창 쓰기</p>
 </section>
 
 <section class="scene full" data-part="end">

@@ -19,7 +19,7 @@
 </svg>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="15-1">1. 시작 전에 설계부터 하기</button><button data-part="15-2">2. 많이 하는 실수 바로잡기</button><button data-part="15-3">3. API 활용 팁과 Q&amp;A</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="15-1">1. 시작 전에 설계부터 하기</button><button data-part="15-2">2. 많이 하는 실수 바로잡기</button><button data-part="15-3">3. API 활용 팁과 Q&amp;A</button><button data-part="end">마침</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -28,13 +28,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 15차시</p>
   <h1 class="genko">Q&amp;A로 정리하기:|많이 하는 실수|바로잡기</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div><h2>학습목표</h2><ol><li><b>1</b><span>앱을 만들기 전에 사용자, 기능, 화면, 저장할 정보를 먼저 설계할 수 있다.</span></li><li><b>2</b><span>바이브 코딩에서 많이 하는 실수를 찾아 스스로 고칠 수 있다.</span></li><li><b>3</b><span>API를 안전하고 알맞게 활용하는 방법을 말할 수 있다.</span></li></ol></div>
-    <div><h2>학습내용</h2><ol class="parts"><li><b>1</b><span>시작 전에 설계부터 하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg></li><li><b>2</b><span>많이 하는 실수 바로잡기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg></li><li><b>3</b><span>API 활용 팁과 Q&amp;A</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg></li></ol></div>
-  </div>
 </section>
 
 <section class="scene full" data-part="15-1">
@@ -87,6 +80,13 @@
   </div>
 </section>
 
+<section class="scene done" data-part="15-1">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 1이 끝났습니다.</h2>
+  <p>시작 전에 설계부터 하기</p>
+  <p class="after">다음: 2. 많이 하는 실수 바로잡기</p>
+</section>
+
 <section class="scene full" data-part="15-2">
   <p>학습내용 2</p>
   <h2 class="genko">많이 하는 실수|바로잡기</h2>
@@ -132,6 +132,13 @@
     <div class="krow" style="--c:1.7fr 1fr;--h:24rem"><div style="display:grid;gap:.9rem;align-content:start"><ul class="klist"><li data-cls=""><span>교구가 큰 버튼으로 나온다</span><b class="kok" data-at="1">됩니다.</b></li><li data-cls=""><span>저장하면 시트에 한 줄이 생긴다</span><b class="kok" data-at="2">됩니다.</b></li><li data-cls=""><span>오늘 기록이 앱 아래에 나온다 (새 기능)</span><b class="kok" data-at="3">됩니다.</b></li><li data-cls="hot3@4"><span>빈칸이 있으면 저장하지 않는다</span><b class="kno" data-at="4">빠졌습니다.</b></li></ul><p class="vague">기능이 빠져도 <b>오류는 나오지 않습니다.</b> 직접 해 봅니다.</p><div class="asks" data-at="5"><ul><li style="grid-template-columns:1fr auto;padding:.3rem 0;border:0"><q class="quote" style="font-size:1.35rem;padding:.6rem 1rem">빈칸이 있으면 저장하지 않는 기능이 빠졌어. 지금 되는 기능은 그대로 두고 이 기능을 다시 넣어 줘. 전체 코드를 줘.</q><button class="go">복사</button></li></ul></div></div><div class="kph "><b>교구 대여</b><div><span class="kside"><span class="kb sel">콘</span><span class="kb">농구공</span><span class="kb">줄넘기</span></span><span class="kf" data-cls="hot@4">반: <span class="sw" data-at="0-3">1학년 2반</span></span><span class="kf">개수: 10</span><span class="ks">저장</span><span class="kok sw" data-at="2-3">저장했습니다.</span><span class="kno sw" data-at="4">반이 빈칸인데 저장됨</span><span class="sw" data-at="3-3" style="font-size:1.1rem;border-top:1px solid var(--line)">오늘 기록<br>콘, 1학년 2반, 10개</span></div></div></div>
     <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
   </div>
+</section>
+
+<section class="scene done" data-part="15-2">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 2가 끝났습니다.</h2>
+  <p>많이 하는 실수 바로잡기</p>
+  <p class="after">다음: 3. API 활용 팁과 Q&amp;A</p>
 </section>
 
 <section class="scene full" data-part="15-3">
@@ -186,9 +193,10 @@
   </div>
 </section>
 
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body"><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><h3><b>1</b>시작 전에 설계부터 하기</h3><dl><div><dt>네 칸</dt><dd>누가, 무엇을, 어떤 화면, 무엇을 저장할지 정합니다.</dd></div><div><dt>빈칸</dt><dd>적지 않으면 AI가 짐작해서 정합니다.</dd></div></dl></li><li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg><h3><b>2</b>많이 하는 실수 바로잡기</h3><dl><div><dt>안 열릴 때</dt><dd>파일 이름과 볼 수 있는 사람을 봅니다.</dd></div><div><dt>자료가 안 나올 때</dt><dd>권한과 파일 번호를 봅니다.</dd></div><div><dt>고친 뒤</dt><dd>새 버전으로 배포하고 기존 기능도 해 봅니다.</dd></div></dl></li><li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-key"/></svg><h3><b>3</b>API 활용 팁과 Q&amp;A</h3><dl><div><dt>API 키</dt><dd>스크립트 속성에 저장합니다.</dd></div><div><dt>오류가 나면</dt><dd>키, 모델 이름, 사용 한도 순서로 봅니다.</dd></div><div><dt>보낼 글</dt><dd>이름, 학번, 연락처를 뺍니다.</dd></div></dl></li></ol>
+<section class="scene done" data-part="15-3">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 3이 끝났습니다.</h2>
+  <p>API 활용 팁과 Q&amp;A</p>
 </section>
 
 <section class="scene full" data-part="end">

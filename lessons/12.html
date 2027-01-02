@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="12-1">1. 수업 앱 설계하기</button><button data-part="12-2">2. 진도와 기록 기능 만들기</button><button data-part="12-3">3. AI 피드백 기능 넣기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="12-1">1. 수업 앱 설계하기</button><button data-part="12-2">2. 진도와 기록 기능 만들기</button><button data-part="12-3">3. AI 피드백 기능 넣기</button><button data-part="end">다음 차시</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -20,27 +20,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 12차시</p>
   <h1 class="genko">나만의|수업 활용 앱 만들기</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div>
-      <h2>학습목표</h2>
-      <ol>
-        <li><b>1</b><span>자신의 수업에서 되풀이되는 일을 분석하고 필요한 기능과 화면을 설계할 수 있다.</span></li>
-        <li><b>2</b><span>구글 시트를 연동하여 학급별 진도와 학생별 활동 기록을 저장하고 조회할 수 있다.</span></li>
-        <li><b>3</b><span>활동 기록으로 AI 피드백을 만들고 교사가 검토하고 고쳐 저장할 수 있다.</span></li>
-      </ol>
-    </div>
-    <div>
-      <h2>학습내용</h2>
-      <ol class="parts">
-        <li><b>1</b><span>수업 앱 설계하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg></li>
-        <li><b>2</b><span>진도와 기록 기능 만들기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg></li>
-        <li><b>3</b><span>AI 피드백 기능 넣기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg></li>
-      </ol>
-    </div>
-  </div>
 </section>
 
 <section class="scene" data-part="start">
@@ -174,6 +153,13 @@ Google Apps Script와 구글 시트를 쓸 거야.
 먼저 정리해서 보여 줘.</span></div></div>
     <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
   </div>
+</section>
+
+<section class="scene done" data-part="12-1">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 1이 끝났습니다.</h2>
+  <p>수업 앱 설계하기</p>
+  <p class="after">다음: 2. 진도와 기록 기능 만들기</p>
 </section>
 
 <section class="scene full" data-part="12-2">
@@ -401,6 +387,13 @@ Google Apps Script와 구글 시트를 쓸 거야.
 - 지운 기록은 되돌리기 버튼으로 살리기</pre></div>
     <div class="window"><b>요청하고 나면: 지웠다가 되돌려 보세요.</b><iframe data-tap data-app="4" title="요청하고 나면: 지웠다가 되돌려 보세요"></iframe></div>
   </div>
+</section>
+
+<section class="scene done" data-part="12-2">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 2가 끝났습니다.</h2>
+  <p>진도와 기록 기능 만들기</p>
+  <p class="after">다음: 3. AI 피드백 기능 넣기</p>
 </section>
 
 <section class="scene full" data-part="12-3">
@@ -1225,7 +1218,7 @@ server('loadAll').then(result =&gt; {
   </div>
 </section>
 
-<section class="scene" data-part="end">
+<section class="scene" data-part="12-3">
   <h2>내 웹앱을 확인합니다.</h2>
   <div class="check body">
     <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg>불편한 일 하나를 기능으로 바꾸었습니다.</span><b></b><em>확인했습니다</em></button>
@@ -1236,21 +1229,15 @@ server('loadAll').then(result =&gt; {
   </div>
 </section>
 
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><h3><b>1</b>수업 앱 설계하기</h3>
-      <dl><div><dt>시작점</dt><dd>수업에서 되풀이되는 불편함을 기능으로 바꿉니다.</dd></div><div><dt>화면</dt><dd>언제 어디에서 쓰는지에 맞추어 그립니다.</dd></div><div><dt>ID</dt><dd>이름 대신 ID로 시트 네 장을 이어 줍니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><h3><b>2</b>진도와 기록 기능 만들기</h3>
-      <dl><div><dt>진도</dt><dd>직전 수업이 다음 수업 칸을 채워 줍니다.</dd></div><div><dt>기록</dt><dd>본 것을 그대로, 다섯 번 안에 적습니다.</dd></div><div><dt>요청</dt><dd>기능을 하나씩 붙이고 그때마다 써 봅니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg><h3><b>3</b>AI 피드백 기능 넣기</h3>
-      <dl><div><dt>보내는 것</dt><dd>AI에게는 이름을 빼고 필요한 기록만 보냅니다.</dd></div><div><dt>초안과 최종본</dt><dd>다른 칸에 나누어 저장합니다.</dd></div><div><dt>판단</dt><dd>선생님이 근거를 확인하고 확정합니다.</dd></div></dl></li>
-  </ol>
-</section>
-
-<section class="scene full" data-part="end">
+<section class="scene full" data-part="12-3">
   <p>내 수업에 필요한 앱을 가장 잘 설계할 사람은<br>수업을 직접 하는 선생님입니다.</p>
   <h2 class="genko">기록은 간편하게|피드백은 구체적으로</h2>
+</section>
+
+<section class="scene done" data-part="12-3">
+  <svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg>
+  <h2>학습내용 3이 끝났습니다.</h2>
+  <p>AI 피드백 기능 넣기</p>
 </section>
 
 <section class="scene full" data-part="end">
