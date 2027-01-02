@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="11-1">1. 피드백 기준 정하기</button><button data-part="11-2">2. AI 피드백 연결하기</button><button data-part="11-3">3. 피드백 다듬기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="11-1">1. 피드백 기준 정하기</button><button data-part="11-2">2. AI 피드백 연결하기</button><button data-part="11-3">3. 피드백 다듬기</button><button data-part="end">다음 차시</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -20,27 +20,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 11차시</p>
   <h1 class="genko">AI 피드백|웹앱 만들기</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div>
-      <h2>학습목표</h2>
-      <ol>
-        <li><b>1</b><span>학생의 활동과 학습목표에 적합한 피드백 기준을 설정할 수 있다.</span></li>
-        <li><b>2</b><span>생성형 AI API를 활용하여 학생의 입력 내용에 따른 맞춤형 피드백을 웹앱에 구현할 수 있다.</span></li>
-        <li><b>3</b><span>AI의 응답 결과를 비교·분석하고 피드백 형식과 사용자 안내 기능을 개선할 수 있다.</span></li>
-      </ol>
-    </div>
-    <div>
-      <h2>학습내용</h2>
-      <ol class="parts">
-        <li><b>1</b><span>피드백 기준 정하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg></li>
-        <li><b>2</b><span>AI 피드백 연결하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-robot"/></svg></li>
-        <li><b>3</b><span>피드백 다듬기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg></li>
-      </ol>
-    </div>
-  </div>
 </section>
 
 <section class="scene full" data-part="11-1">
@@ -684,19 +663,7 @@ strength, improvement, nextStep의
   </div>
 </section>
 
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><h3><b>1</b>피드백 기준 정하기</h3>
-      <dl><div><dt>잘한 점</dt><dd>학생 글에서 근거를 찾아 칭찬합니다.</dd></div><div><dt>보완할 점</dt><dd>목표와 견주어 부족한 것을 알려 줍니다.</dd></div><div><dt>다음 할 일</dt><dd>바로 할 수 있는 한 가지를 정해 줍니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-plug"/></svg><h3><b>2</b>AI 피드백 연결하기</h3>
-      <dl><div><dt>만드는 프롬프트</dt><dd>웹앱의 화면과 기능을 만듭니다.</dd></div><div><dt>안에 넣는 프롬프트</dt><dd>피드백의 내용을 정합니다.</dd></div><div><dt>code.gs</dt><dd>피드백 기준을 두고, 키는 보관함에서 꺼냅니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><h3><b>3</b>피드백 다듬기</h3>
-      <dl><div><dt>시험</dt><dd>여러 학생 글로 써 보고 약한 곳을 찾습니다.</dd></div><div><dt>고치기</dt><dd>문제에 맞는 한 줄을 기준에 더합니다.</dd></div><div><dt>답의 모양</dt><dd>JSON으로 정하면 카드가 비지 않습니다.</dd></div><div><dt>마지막 확인</dt><dd>선생님이 읽고 고친 뒤 학생에게 전합니다.</dd></div></dl></li>
-  </ol>
-</section>
-
-<section class="scene full" data-part="end">
+<section class="scene full" data-part="11-3">
   <p>교사가 설계한 기준이 AI의 피드백을 만들고,<br>학생의 성찰과 재도전이 학습의 성장을 만듭니다.</p>
   <h2 class="genko">기준은 교사가|성장은 학생이</h2>
 </section>

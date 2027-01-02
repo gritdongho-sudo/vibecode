@@ -19,7 +19,7 @@
 </svg>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="8-1">1. 구글 문서 준비하기</button><button data-part="8-2">2. 문서 내용 불러오기</button><button data-part="8-3">3. 바뀐 내용 확인하기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="8-1">1. 구글 문서 준비하기</button><button data-part="8-2">2. 문서 내용 불러오기</button><button data-part="8-3">3. 바뀐 내용 확인하기</button><button data-part="end">다음 차시</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -28,27 +28,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 8차시</p>
   <h1 class="genko">구글 문서 내용을|웹앱에 보여주기</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div>
-      <h2>학습목표</h2>
-      <ol>
-        <li><b>1</b><span>구글 드라이브 파일의 번호와 공유 범위를 확인할 수 있다.</span></li>
-        <li><b>2</b><span>구글 문서의 내용을 웹앱에 불러올 수 있다.</span></li>
-        <li><b>3</b><span>원본 문서를 고치면 웹앱에도 바뀌는 것을 확인할 수 있다.</span></li>
-      </ol>
-    </div>
-    <div>
-      <h2>학습내용</h2>
-      <ol class="parts">
-        <li><b>1</b><span>구글 문서 준비하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg></li>
-        <li><b>2</b><span>문서 내용 불러오기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg></li>
-        <li><b>3</b><span>바뀐 내용 확인하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg></li>
-      </ol>
-    </div>
-  </div>
 </section>
 
 <section class="scene full" data-part="8-1">
@@ -416,18 +395,6 @@ text: doc.getBody().<mark>getText()</mark></pre><p><svg class="pic" viewBox="0 0
     <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg>휴대폰에서 글자가 잘 보입니다.</span><b></b><em>확인했습니다</em></button>
     <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg>개인정보와 메모가 남아 있지 않습니다.</span><b></b><em>확인했습니다</em></button>
   </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><h3><b>1</b>구글 문서 준비하기</h3>
-      <dl><div><dt>시트</dt><dd>명단처럼 줄마다 반복되는 자료를 적습니다.</dd></div><div><dt>문서</dt><dd>문장으로 이어지는 글을 적습니다.</dd></div><div><dt>파일 번호</dt><dd>주소의 /d/ 뒤부터 /edit 앞까지입니다.</dd></div><div><dt>공유 범위</dt><dd>제한됨으로 두어도 웹앱에서는 내용이 보입니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-copylink"/></svg><h3><b>2</b>문서 내용 불러오기</h3>
-      <dl><div><dt>DocumentApp</dt><dd>구글 문서를 여는 도구입니다.</dd></div><div><dt>getText</dt><dd>본문의 글자를 가져옵니다.</dd></div><div><dt>안 나올 때</dt><dd>파일 번호, 계정, 권한, 배포를 차례로 확인합니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><h3><b>3</b>바뀐 내용 확인하기</h3>
-      <dl><div><dt>문서를 고치면</dt><dd>웹앱을 새로고침합니다.</dd></div><div><dt>코드를 고치면</dt><dd>배포 관리에서 새 버전으로 배포합니다.</dd></div><div><dt>보내기 전</dt><dd>개인정보와 남은 메모가 없는지 봅니다.</dd></div></dl></li>
-  </ol>
 </section>
 
 <section class="scene full" data-part="end">

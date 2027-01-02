@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="7-1">1. 시트의 파일 번호 찾기</button><button data-part="7-2">2. 학생 명단 불러오기</button><button data-part="7-3">3. 웹앱에서 내용 추가하기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="7-1">1. 시트의 파일 번호 찾기</button><button data-part="7-2">2. 학생 명단 불러오기</button><button data-part="7-3">3. 웹앱에서 내용 추가하기</button><button data-part="end">다음 차시</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -20,27 +20,6 @@
 <section class="scene full" data-part="start">
   <p>바이브 코딩으로 나만의 웹앱 만들기, 7차시</p>
   <h1 class="genko">구글 시트와|웹앱 연결하기</h1>
-</section>
-
-<section class="scene" data-part="start">
-  <div class="aims body">
-    <div>
-      <h2>학습목표</h2>
-      <ol>
-        <li><b>1</b><span>시트 링크에서 파일 번호(ID)를 찾을 수 있다.</span></li>
-        <li><b>2</b><span>시트의 가상 학생 명단을 웹앱 화면에 불러올 수 있다.</span></li>
-        <li><b>3</b><span>웹앱에서 입력한 내용을 시트에 추가하고 확인할 수 있다.</span></li>
-      </ol>
-    </div>
-    <div>
-      <h2>학습내용</h2>
-      <ol class="parts">
-        <li><b>1</b><span>시트의 파일 번호 찾기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg></li>
-        <li><b>2</b><span>학생 명단 불러오기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg></li>
-        <li><b>3</b><span>웹앱에서 내용 추가하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg></li>
-      </ol>
-    </div>
-  </div>
 </section>
 
 <section class="scene full" data-part="7-1">
@@ -197,18 +176,6 @@
     <i data-step hidden></i><i data-step hidden></i>
     <p class="define" data-step>'저장했습니다'가 나와도 <b>시트까지 확인</b>합니다.</p>
   </div>
-</section>
-
-<section class="scene" data-part="end">
-  <h2>학습정리</h2>
-  <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><h3><b>1</b>시트의 파일 번호 찾기</h3>
-      <dl><div><dt>파일 번호</dt><dd>주소의 /d/ 뒤부터 /edit 앞까지입니다.</dd></div><div><dt>탭 이름</dt><dd>파일 안에서 어느 탭인지 알려 줍니다.</dd></div><div><dt>볼 수 있는 사람</dt><dd>'제한됨'으로 두어도 웹앱이 읽을 수 있습니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><h3><b>2</b>학생 명단 불러오기</h3>
-      <dl><div><dt>요청하기</dt><dd>파일 번호와 탭 이름을 알려 주고 시트 연결을 요청합니다.</dd></div><div><dt>권한 허용</dt><dd>코드가 내 시트를 읽고 써도 되는지 묻는 것입니다.</dd></div><div><dt>배포</dt><dd>학생 이름이 나오는 앱은 '나만'으로 배포합니다.</dd></div></dl></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><h3><b>3</b>웹앱에서 내용 추가하기</h3>
-      <dl><div><dt>입력하기</dt><dd>웹앱에서 적으면 시트 맨 아래에 새 줄이 생깁니다.</dd></div><div><dt>코드를 바꾸면</dt><dd>새 버전으로 배포합니다.</dd></div><div><dt>확인하기</dt><dd>웹앱과 시트 양쪽에서 확인합니다.</dd></div></dl></li>
-  </ol>
 </section>
 
 <section class="scene full" data-part="end">
