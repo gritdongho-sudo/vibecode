@@ -766,5 +766,5 @@ table:not(.matrix) td:has(>.pic){padding-left:40px;white-space:normal}table:not(
 .last:has([data-step]:not(.on)) .endmark{visibility:hidden}
 @media(min-width:1101px),(min-width:901px) and (min-aspect-ratio:1001/1000){
 .scene.last:not(.full){padding-bottom:3.4rem}.scene.last>.fill{margin-bottom:0}
-.scene.last .endmark{position:fixed;left:max(4.5rem,calc(50vw - 35.5rem));bottom:calc(var(--caption) + .6rem);font-size:1.7rem;gap:.6rem}
+.scene.last .endmark{position:fixed;left:max(4.5rem,calc(50vw - 35.5rem));bottom:calc(var(--caption) + .1rem);font-size:1.5rem;gap:.5rem}
 }
