@@ -3,6 +3,14 @@ const partButtons = [...document.querySelectorAll('.bar nav button')];
 const counter = document.querySelector('.bar output');
 let now = 0;
 
+// 학습내용마다 마지막 화면에 END 표시를 단다. 내용이 다 나오면 보인다(style.css의 .endmark)
+scenes.forEach((s, i) => {
+  const { part } = s.dataset;
+  if (['start', 'end', scenes[i + 1]?.dataset.part].includes(part)) return;
+  s.classList.add('last');
+  s.insertAdjacentHTML('beforeend', '<p class="endmark">END</p>');
+});
+
 const steps = () => [...scenes[now].querySelectorAll('[data-step]')];
 const changed = () => scenes[now].dispatchEvent(new CustomEvent('steps', {
   detail: steps().filter(s => s.classList.contains('on')).length
