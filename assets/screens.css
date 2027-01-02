@@ -121,3 +121,16 @@ mark.k1,mark.k2,mark.k3,mark.k4{color:inherit;border-radius:.25rem;padding:0 .2e
 .kway ul{display:grid;gap:.7rem;text-align:center;font-size:1.45rem;font-weight:700;color:var(--green)}
 .kway li{border-bottom:.2rem solid var(--green);padding-bottom:.15rem}
 @media(max-width:900px),(max-width:1100px) and (max-aspect-ratio:1/1){.kway>div{grid-template-columns:minmax(0,1fr);gap:10px}.kway figure,.kway ul,.kway h3 small{font-size:16px}}
+.kname{display:inline-block;width:6.4em}
+.kown{display:grid;grid-template-columns:1fr 1fr auto;gap:1rem;align-items:end}
+@media(max-width:900px),(max-width:1100px) and (max-aspect-ratio:1/1){
+.kmenu{overflow:visible;flex-wrap:wrap}.kdrop{top:calc(100% + 4px)}
+.ked{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.ked>ul{display:flex;padding:0;border-right:0;border-bottom:1px solid var(--line);font-size:15px}.ked>ul li{padding:8px 16px}
+.ked .kcode{font-size:14px!important}.scene td code{font-size:15px}
+.kcards>.kcard{min-height:0!important}.krow>.kph:has(.khome){min-height:470px}
+}
+@media(max-width:600px){.kmenu .mine{flex-basis:100%}.kdrop{left:0;right:auto}.kown{grid-template-columns:minmax(0,1fr)}.kown .go{justify-self:start}}
+@media(pointer:coarse),(max-width:900px){
+.kcl li button,.kdrop button,.kmenu .mine>button{min-height:44px}.kcl li button{min-width:56px;font-size:16px}
+.scene .window>b:has(.cp){display:flow-root;line-height:44px;padding-block:4px}.scene .window>b>.cp{min-height:44px;padding:0 16px;font-size:16px;line-height:1.2}
+}

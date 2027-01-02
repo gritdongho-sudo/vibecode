@@ -1,6 +1,6 @@
 /* 8차시에서만 쓰는 모양 */
 #guide8 .paper p{font-size:1.3rem;line-height:1.5}#guide8 .paper .red{color:var(--red)}#guide8 .paper img{height:5rem;width:auto;justify-self:start;display:block}#guide8 .go{display:inline-block}
 .flat8 li+li:before{display:none}
-.way8 figure{position:relative}.way8 figure+figure:before{content:"→";position:absolute;left:-1.6rem;top:50%;transform:translate(-5%,-50%);font-size:1.7rem;font-weight:700;color:var(--green)}.way8 .two-way figure+figure:before{content:"⇄"}
+.way8 figure{position:relative}.way8 figure+figure:before{content:"→";position:absolute;left:-1.6rem;top:50%;transform:translate(-5%,-50%);font-size:1.7rem;font-weight:700;color:var(--green)}.way8 .two-way figure+figure:before{content:"⇄";font-size:1.35rem}
 .asks li:has(#ask8){align-items:center}
-@media(max-width:900px),(max-width:1100px) and (max-aspect-ratio:1/1){#guide8 .paper p{font-size:16px}.way8 figure+figure:before{display:none}}
+@media(max-width:900px),(max-width:1100px) and (max-aspect-ratio:1/1){#guide8 .paper p{font-size:16px}.way8.relay>div{gap:32px}.way8 figure+figure:before{content:"↓";left:50%;top:-18px;transform:translate(-50%,-50%);font-size:20px}.way8 .two-way figure+figure:before{content:"⇅";font-size:20px}}
