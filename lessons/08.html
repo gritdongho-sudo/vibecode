@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/lesson08.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -18,7 +19,7 @@
 </svg>
 <header class="bar">
   <a href="../index.html">차시 목록</a>
-  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="8-1">1. 쓸 문서 고르기</button><button data-part="8-2">2. 문서 내용 불러오기</button><button data-part="8-3">3. 바뀐 내용 확인하기</button><button data-part="end">학습정리</button></nav>
+  <nav aria-label="강의 구간"><button data-part="start">시작</button><button data-part="8-1">1. 구글 문서 준비하기</button><button data-part="8-2">2. 문서 내용 불러오기</button><button data-part="8-3">3. 바뀐 내용 확인하기</button><button data-part="end">학습정리</button></nav>
   <button id="prev">이전</button><output></output><button id="next">다음</button>
   <button id="full">전체 화면</button>
 </header>
@@ -42,7 +43,7 @@
     <div>
       <h2>학습내용</h2>
       <ol class="parts">
-        <li><b>1</b><span>쓸 문서 고르기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg></li>
+        <li><b>1</b><span>구글 문서 준비하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg></li>
         <li><b>2</b><span>문서 내용 불러오기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-radio"/></svg></li>
         <li><b>3</b><span>바뀐 내용 확인하기</span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg></li>
       </ol>
@@ -52,11 +53,11 @@
 
 <section class="scene full" data-part="8-1">
   <p>학습내용 1</p>
-  <h2 class="genko">쓸 문서|고르기</h2>
+  <h2 class="genko">구글 문서|준비하기</h2>
 </section>
 
 <section class="scene" data-part="8-1">
-  <h2>날짜 하나를 바꾸려면 무엇을 해야 할까요?</h2>
+  <h2>안내문에서 요일 하나를 바꾸려면 무엇을 해야 할까요?</h2>
   <div class="stack body">
     <div class="vs">
       <div class=""><h3>글이 코드 안에 있을 때</h3>
@@ -74,7 +75,7 @@
     </ol>
       </div>
     </div>
-    <p class="define" data-step>자주 바뀌는 글은 <b>구글 문서에 써 두고 웹앱이 읽어 오게</b> 합니다.</p>
+    <p class="define" data-step>자주 바뀌는 글은 <b>구글 문서에 써 두고, 웹앱에서 불러와</b> 보여 줍니다.</p>
   </div>
 </section>
 
@@ -82,10 +83,10 @@
   <h2>같은 안내문을 시트와 문서에 넣어 봅시다.</h2>
   <div class="stack body">
     <div class="same">
-      <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>구글 시트에 넣으면</b><table class="cells"><tr><td></td><td>A</td><td>B</td></tr><tr><td>1</td><td>요일</td><td>내용</td></tr><tr><td>2</td><td>월</td><td>교과서 나누어 주기</td></tr><tr><td>3</td><td>수</td><td>체육복 입고 등교합니다. 비가 오면 체육관에서...</td></tr></table></div>
-      <div class="window" data-step><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg>구글 문서에 넣으면</b><div class="paper"><p>월요일에는 교과서를 나누어 줍니다.</p><p>수요일에는 체육복을 입고 등교합니다. 비가 오면 체육관에서 수업하니 실내화를 가져옵니다.</p></div></div>
+      <div class="window"><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>구글 시트에 넣으면</b><table class="cells"><tr><td></td><td>A</td><td>B</td></tr><tr><td>1</td><td>요일</td><td>내용</td></tr><tr><td>2</td><td>월</td><td>새 교과서를 나누어 줍니다. 교과서에 이름을...</td></tr><tr><td>3</td><td>수</td><td>체육복을 입고 등교합니다. 비가 오면 체육관...</td></tr></table></div>
+      <div class="window" data-step><b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg>구글 문서에 넣으면</b><div class="paper"><p>월요일: 새 교과서를 나누어 줍니다. 교과서에 이름을 쓰고 사물함에 넣어 둡니다.</p><p>수요일: 체육복을 입고 등교합니다. 비가 오면 체육관에서 수업하니 실내화를 가져옵니다.</p></div></div>
     </div>
-    <p class="define" data-step><b>같은 항목이 되풀이되면 시트</b>, <b>문장으로 된 글이면 문서</b>가 알맞습니다.</p>
+    <p class="define" data-step><b>명단처럼 줄마다 반복되면 시트</b>, <b>문장으로 이어지는 글이면 문서</b>가 알맞습니다.</p>
   </div>
 </section>
 
@@ -101,17 +102,21 @@
   </div>
 </section>
 
-<section class="scene" data-part="8-1">
-  <h2>1학년 주간 안내 문서를 하나 만듭니다.</h2>
+<section class="scene" data-part="8-1" id="guide8">
+  <h2>1학년 주간 안내 문서를 준비합니다.</h2>
   <div class="two body">
-    <div class="window docbox"><b>구글 문서</b><div class="paper"><h3 id="sampleTitle">1학년 주간 안내</h3><p id="sampleBody"></p></div></div>
+    <div class="window docbox"><b>구글 문서 (일부)</b><div class="paper"><h3>1학년 주간 안내</h3>
+      <p>1학년 학생 여러분, 이번 주 일정을 안내합니다.</p>
+      <p>■ 이번 주 일정<br>수요일: <span class="red">체육복을 입고 등교합니다.</span> 비가 오면 체육관에서 수업하니 실내화를 가져옵니다.<br>금요일: 5, 6교시는 <b>동아리 활동</b> 시간입니다.</p>
+      <p>■ 준비물<br>필기도구, 학생증, 농구공</p><img src="../assets/ball.jpg" alt="농구공">
+    </div></div>
     <div>
       <ol class="steps">
-        <li>구글 드라이브에서 새 문서를 만듭니다.</li>
-        <li>문서 제목을 '1학년 주간 안내'로 씁니다.</li>
-        <li>본문을 붙여 넣습니다.</li>
+        <li>아래 단추를 누르고 '사본 만들기'를 누릅니다.</li>
+        <li>제목에서 '의 사본'을 지웁니다.</li>
+        <li>빨간 글씨, 굵은 글씨, 그림이 있는지 봅니다.</li>
       </ol>
-      <button class="go" id="copySample">본문 예시 복사</button>
+      <a class="go" href="https://docs.google.com/document/d/1Cws8NtJLrkIhMcODqs9k6riUf47KAEte0C6JdUbm-Oc/copy" target="_blank" rel="noopener">예시 문서 사본 만들기</a>
       <p class="vague" data-step>왼쪽 위에 쓰는 <b>문서 제목이 웹앱의 제목</b>으로 나옵니다.</p>
     </div>
   </div>
@@ -169,13 +174,13 @@
 </section>
 
 <section class="scene" data-part="8-2">
-  <h2>7차시 요청문에서 몇 낱말만 바꿉니다.</h2>
+  <h2>7차시 프롬프트에서 두 군데만 바꿉니다.</h2>
   <div class="stack body">
     <div class="duo">
       <div><h3><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg>7차시: 시트의 명단</h3><p class="quote">내 <mark>구글 시트</mark>의 <mark>학생 명단</mark>을 웹앱 화면에 보여 줘. 파일 번호는 [파일 번호]야.</p></div>
       <div data-step><h3><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg>8차시: 문서의 글</h3><p class="quote">내 <mark>구글 문서</mark>의 <mark>제목과 본문</mark>을 웹앱 화면에 보여 줘. 파일 번호는 [파일 번호]야.</p></div>
     </div>
-    <p class="define" data-step>방법은 같고 <b>읽어 올 곳만</b> 다릅니다. 한 번 만든 요청문은 모아 두고 고쳐 씁니다.</p>
+    <p class="define" data-step>방법은 같고 <b>어디에서 가져올지만</b> 다릅니다. 한 번 잘된 프롬프트는 모아 두고 고쳐 씁니다.</p>
   </div>
 </section>
 
@@ -183,11 +188,10 @@
   <h2>Gemini에 이렇게 요청합니다.</h2>
   <div class="stack body">
     <ul class="asks">
-      <li><b>기본 요청</b><q>앱스크립트 웹앱을 만들어 줘. 내 구글 문서의 제목과 본문을 화면에 보여 줘. 파일 번호는 [파일 번호]야. 줄바꿈도 문서와 똑같이 보여 줘. code.gs와 index.html로 나누어 전체 코드를 줘.</q><button class="go">복사</button></li>
-      <li data-step><b>서식도 보이기</b><q>문서에 넣은 글자 색, 굵은 글씨, 그림도 웹앱에 나오게 고쳐 줘. 지금 되는 기능은 그대로 둬.</q><button class="go">복사</button></li>
-      <li data-step><b>오류 안내 넣기</b><q>문서를 불러오지 못하면 빈 화면 대신 이유를 알려 주는 글이 나오게 해 줘.</q><button class="go">복사</button></li>
+      <li><b>기본 요청</b><q id="ask8">앱스크립트 웹앱을 만들어 줘. 내 구글 문서의 제목과 본문을 화면에 보여 줘. 파일 번호는 [파일 번호]야. 파일 번호는 code.gs 맨 위에 따로 적고, 문서를 읽는 함수 이름은 readDoc으로 해 줘. 줄바꿈도 문서와 똑같이 보여 줘. 문서를 불러오지 못하면 빈 화면 대신 이유를 알려 주는 글이 나오게 해 줘. code.gs와 index.html로 나누어 전체 코드를 줘.</q><button class="go">복사</button></li>
+      <li data-step><b>글자 색과 그림도 나오게 하기</b><q>문서에 넣은 글자 색, 굵은 글씨, 그림도 웹앱에 나오게 고쳐 줘. 지금 되는 기능은 그대로 둬. code.gs와 index.html의 전체 코드를 줘.</q><button class="go">복사</button></li>
     </ul>
-    <p class="define" data-step>[파일 번호] 자리에 내 문서의 번호를 넣습니다. 기본 요청이 되는 것을 확인한 뒤 나머지를 <b>하나씩</b> 더합니다.</p>
+    <p class="define" data-step>[파일 번호] 자리에 내 문서의 번호를 넣습니다. 기본 요청이 잘되는 것을 확인한 뒤, <b>같은 대화에 이어서</b> 두 번째를 보냅니다.</p>
   </div>
 </section>
 
@@ -198,30 +202,33 @@
     <div data-step><pre class="code">const doc = <mark>DocumentApp</mark>.openById(DOC_ID);</pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><b>DocumentApp</b>구글 문서를 여는 도구입니다.</p></div>
     <div data-step><pre class="code">title: doc.getName(),
 text: doc.getBody().<mark>getText()</mark></pre><p><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-text"/></svg><b>getText</b>본문의 글자를 가져옵니다.</p></div>
-    <p class="define" data-step>7차시의 SpreadsheetApp이 <b>DocumentApp으로</b> 바뀌었습니다. AI의 코드는 이름이 조금 다를 수 있지만 이 세 가지는 있습니다.</p>
-  </div>
-</section>
-
-<section class="scene" data-part="8-2" id="maker">
-  <h2>파일 번호를 넣으면 코드가 완성됩니다.</h2>
-  <div class="maker fill">
-    <div class="fill-in"><label for="myId">문서 주소나 파일 번호</label><input id="myId" placeholder="여기에 붙여 넣으세요" autocomplete="off"><span id="idState" aria-live="polite"></span></div>
-    <div class="window"><b>code.gs: 일하는 파일 <button class="reset" data-copy="gs">복사</button></b><pre class="code plain" id="gs"></pre></div>
-    <div class="window"><b>index.html: 보이는 파일 <button class="reset" data-copy="page">복사</button></b><pre class="code plain" id="page"></pre></div>
+    <p class="define" data-step>7차시의 SpreadsheetApp이 <b>DocumentApp으로</b> 바뀌었습니다. AI의 코드는 조금씩 다를 수 있지만 이 세 가지는 대부분 들어 있습니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="8-2">
-  <h2>코드를 붙여 넣고 배포합니다.</h2>
+  <h2>앱스크립트에 코드를 넣고 저장합니다.</h2>
   <div class="stack body">
-    <ol class="chain" style="--n:5">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>code.gs</b><span>붙여 넣습니다.</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-fileplus"/></svg><b>index</b><span>HTML 파일을 더합니다.</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><b>readDoc</b><span>한 번 실행합니다.</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><b>권한</b><span>읽고 허용합니다.</span></li>
-      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg><b>새 배포</b><span>웹 앱을 고릅니다.</span></li>
+    <ol class="chain" style="--n:4">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-browser"/></svg><b>새 프로젝트</b><span>script.new로 열고 이름을 적습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-paste"/></svg><b>code.gs</b><span>원래 글자를 지우고 붙여 넣습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-fileplus"/></svg><b>index</b><span>HTML 파일을 더하고 붙여 넣습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><b>저장</b><span>Ctrl+S를 누릅니다.</span></li>
+    </ol>
+    <p class="define" data-step>HTML 파일 이름은 <b>index</b>만 적습니다. 뒤의 .html은 저절로 붙습니다.</p>
+  </div>
+</section>
+
+<section class="scene" data-part="8-2">
+  <h2>권한을 허용하고 배포합니다.</h2>
+  <div class="stack body">
+    <ol class="chain" style="--n:3">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><b>readDoc</b><span>골라서 한 번 실행합니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><b>권한 허용</b><span>권한 검토, 계정, 고급, 이동, 허용을 차례로 누릅니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg><b>새 배포</b><span>웹 앱을 고르고 배포합니다.</span></li>
     </ol>
     <ul class="say3" data-step><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg>실행하는 사람: '나'</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-crowd"/></svg>열어 볼 사람: '모든 사용자'</li><li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-alert"/></svg>학교 계정은 막혀 있을 수 있습니다.</li></ul>
+    <p class="note" data-step>권한 창이 영어로 나오면 Advanced, Go to, Continue(또는 Allow)를 차례로 누릅니다.</p>
   </div>
 </section>
 
@@ -236,30 +243,29 @@ text: doc.getBody().<mark>getText()</mark></pre><p><svg class="pic" viewBox="0 0
         <tr data-step><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><b>학생 휴대폰</b></td><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cross"/></svg><span class="sr">안 열립니다.</span></td><td><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-check"/></svg><span class="sr">열립니다.</span></td></tr>
       </tbody>
     </table>
-    <p class="define" data-step><b>시크릿 창</b>은 로그인하지 않은 사람의 눈입니다. (문서는 '제한됨'일 때)</p>
+    <p class="define" data-step><b>시크릿 창</b>(Ctrl+Shift+N)에서는 로그인하지 않은 사람에게 보이는 화면을 볼 수 있습니다.</p>
   </div>
 </section>
 
-<section class="scene" data-part="8-2" id="diff">
-  <h2>문서와 웹앱을 나란히 놓고 다른 점을 찾습니다.</h2>
-  <div class="layers even fill">
-    <div class="window"><b>구글 문서: 다른 곳을 눌러 보세요.</b><div class="paper spots">
-      <button class="pick big" data-step>1학년 주간 안내</button>
-      <p>수요일: <button class="pick red" data-step>체육복 입고 등교</button></p>
-      <p>금요일: <button class="pick bold" data-step>동아리 활동</button></p>
-      <p>준비물: 실내화 <button class="pick" data-step aria-label="실내화 그림"><svg viewBox="0 0 120 60" aria-hidden="true"><path d="M8 14h26c6 14 20 18 40 20 22 2 36 6 36 18H8z" fill="#0f5a3c"/><path d="M6 50h106v6H6z" fill="#17211c"/><path d="M40 24l8-7M49 29l8-7M59 32l7-7" stroke="#fff" stroke-width="4"/></svg></button></p>
-    </div></div>
-    <div class="window"><b>웹앱: 다른 점 <span id="spots">0</span> / 4</b><div class="paper plain"><p>1학년 주간 안내</p><p>수요일: 체육복 입고 등교</p><p>금요일: 동아리 활동</p><p>준비물: 실내화</p></div></div>
-    <p class="note both"><b>getText는 글자만 가져옵니다.</b> 크기, 색, 굵기, 그림까지 보이게 하려면 '서식도 보이기' 요청을 더합니다.</p>
+<section class="scene" data-part="8-2">
+  <h2>실제 문서와 웹앱을 나란히 띄우고 비교합니다.</h2>
+  <div class="stack body">
+    <p class="vague">웹앱에서 달라진 곳이 <b>세 군데</b> 있습니다. 먼저 찾아봅니다.</p>
+    <ol class="chain flat8" style="--n:3">
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-palette"/></svg><b>글자 색</b><span>빨간색이 없어졌습니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-text"/></svg><b>굵은 글씨</b><span>보통 글씨로 나옵니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-image"/></svg><b>그림</b><span>농구공이 안 나옵니다.</span></li>
+    </ol>
+    <p class="define" data-step><b>getText는 글자만 가져옵니다.</b> '글자 색과 그림도 나오게 하기'를 보내고, 받은 코드로 바꾼 뒤 <b>저장하고 새 버전으로 배포</b>합니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="8-2" id="wrong">
-  <h2>파일 번호를 일부러 틀려 봅시다.</h2>
+  <h2>파일 번호를 일부러 틀리게 넣어 봅시다.</h2>
   <div class="layers even fill">
     <div class="window"><b>code.gs</b><div class="paper"><pre class="code" id="tryCode"></pre><div class="seg" id="tryId"><button data-v="0">맞는 번호</button><button data-v="1">한 글자 틀린 번호</button></div><p class="note">번호가 한 글자만 달라도 다른 파일을 찾습니다.</p></div></div>
     <div class="window"><b>웹앱 (연습 화면)</b><div class="paper" id="tryApp" aria-live="polite"></div></div>
-    <p class="note both">실제 오류 문구는 상황에 따라 영어로 나올 수 있습니다. 그대로 복사해 AI에게 전합니다.</p>
+    <p class="note both">이 연습 화면에서만 해 봅니다. 내 코드는 바꾸지 않습니다. 실제 오류 문구가 영어로 나오면 그대로 복사해 AI에게 전합니다.</p>
     <i data-step hidden></i><i data-step hidden></i>
   </div>
 </section>
@@ -268,9 +274,9 @@ text: doc.getBody().<mark>getText()</mark></pre><p><svg class="pic" viewBox="0 0
   <h2>내용이 안 나오면 이 순서로 확인합니다.</h2>
   <ul class="remedy body">
     <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>파일 번호</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-eye"/></svg><span>/d/ 뒤부터 /edit 앞까지 맞는지 봅니다.</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><b>로그인한 계정</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><span>문서를 만든 계정과 같은지 봅니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-id"/></svg><b>로그인한 계정</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-teacher"/></svg><span>문서를 만든 계정 하나만 로그인하고 다시 엽니다.</span></li>
     <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-shield"/></svg><b>권한 허용</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-play"/></svg><span>readDoc을 실행해 허용합니다.</span></li>
-    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg><b>다시 배포</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-version"/></svg><span>새 버전으로 올렸는지 봅니다.</span></li>
+    <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg><b>다시 배포</b><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-version"/></svg><span>새 버전으로 배포했는지 봅니다.</span></li>
   </ul>
 </section>
 
@@ -280,29 +286,31 @@ text: doc.getBody().<mark>getText()</mark></pre><p><svg class="pic" viewBox="0 0
 </section>
 
 <section class="scene" data-part="8-3">
-  <h2>7차시의 기록과 8차시의 글은 가는 방향이 다릅니다.</h2>
-  <div class="relay body">
-    <div>
-      <figure class="teacher"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><figcaption><b>웹앱에 입력</b>새 학생을 적습니다.</figcaption></figure>
-      <figure class="ai"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg><figcaption><b>앱스크립트</b>받아서 옮깁니다.</figcaption></figure>
-      <figure class=""><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheetnew"/></svg><figcaption><b>구글 시트</b>한 줄이 늘어납니다.</figcaption></figure>
+  <h2>이번에는 문서에서만 고칩니다.</h2>
+  <div class="relay way8 body">
+    <div class="two-way">
+      <figure class="teacher"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-sheet"/></svg><figcaption><b>구글 시트</b>명단을 적습니다.</figcaption></figure>
+      <figure class="ai"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg><figcaption><b>앱스크립트</b>양쪽으로 옮깁니다.</figcaption></figure>
+      <figure class="teacher"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><figcaption><b>웹앱</b>활동 기록을 적습니다.</figcaption></figure>
     </div>
     <div data-step>
-      <figure class="teacher"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><figcaption><b>구글 문서를 고침</b>안내문을 바꿉니다.</figcaption></figure>
-      <figure class="ai"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg><figcaption><b>앱스크립트</b>새로 읽어 옵니다.</figcaption></figure>
-      <figure class=""><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><figcaption><b>웹앱</b>바뀐 글이 나옵니다.</figcaption></figure>
+      <figure class="teacher"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><figcaption><b>구글 문서</b>안내문을 고칩니다.</figcaption></figure>
+      <figure class="ai"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-gear"/></svg><figcaption><b>앱스크립트</b>문서를 읽어 옵니다.</figcaption></figure>
+      <figure class=""><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phone"/></svg><figcaption><b>웹앱</b>고친 글을 보여 줍니다.</figcaption></figure>
     </div>
-    <p class="define" data-step>7차시의 기록은 <b>웹앱에서 시트로</b>, 8차시의 글은 <b>문서에서 웹앱으로</b> 갑니다.</p>
+    <p class="define" data-step>7차시는 <b>시트와 웹앱 어느 쪽에서든</b> 적었습니다. 8차시는 <b>문서 한 곳에서만</b> 고치고, 웹앱은 보여 주기만 합니다.</p>
   </div>
 </section>
 
-<section class="scene" data-part="8-3" id="sync">
-  <h2>문서를 고치고 새로고침해 봅시다.</h2>
-  <div class="layers even fill">
-    <div class="window"><b>구글 문서: 직접 고쳐 보세요.</b><div class="paper edit"><input id="docTitle" aria-label="문서 제목" autocomplete="off"><textarea id="docBody" aria-label="문서 본문" spellcheck="false"></textarea></div></div>
-    <div class="window"><b>웹앱 <button class="go refresh" id="refresh">새로고침</button></b><div class="paper"><h3 id="appTitle"></h3><p id="appBody" class="lines"></p></div></div>
-    <p class="both state" id="syncState" aria-live="polite"></p>
-    <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
+<section class="scene" data-part="8-3">
+  <h2>실제 문서를 고치고 새로고침해 봅시다.</h2>
+  <div class="stack body">
+    <ol class="chain" style="--n:3">
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>한 줄 더하기</b><span>준비물 끝에 '물통'을 씁니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cross"/></svg><b>지난 내용 지우기</b><span>월요일 줄을 지웁니다.</span></li>
+      <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg><b>제목 바꾸기</b><span>'1학년 3월 둘째 주 안내'로 씁니다.</span></li>
+    </ol>
+    <p class="define" data-step>하나 고칠 때마다 웹앱에서 <b>새로고침</b>합니다. 코드와 주소는 그대로입니다.</p>
   </div>
 </section>
 
@@ -321,11 +329,11 @@ text: doc.getBody().<mark>getText()</mark></pre><p><svg class="pic" viewBox="0 0
 
 <section class="scene" data-part="8-3">
   <h2>새로고침이면 될까요, 다시 배포해야 할까요?</h2>
-  <div class="sort fill" data-items="r~문서에 준비물 한 줄을 더했습니다~doc|p~웹앱의 배경색을 바꿨습니다~palette|r~문서 제목을 바꿨습니다~title|p~다른 문서의 파일 번호를 넣었습니다~link|p~새 버튼을 하나 넣었습니다~button|r~지난주 안내를 지웠습니다~cross">
+  <div class="sort fill" data-items="r~문서에 준비물 한 줄을 더했습니다.~doc|p~웹앱의 배경색을 바꿨습니다.~palette|r~문서 제목을 바꿨습니다.~title|p~다른 문서의 파일 번호를 넣었습니다.~link|p~새 버튼을 하나 넣었습니다.~button|r~지난주 안내를 지웠습니다.~cross">
     <div class="card"><small>바꾼 것 <span class="left"></span></small><p aria-live="polite"></p></div>
     <div class="bins pair">
-      <div><button data-bin="r"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg>새로고침만 하면 됩니다</button><ul></ul></div>
-      <div><button data-bin="p"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg>다시 배포해야 합니다</button><ul></ul></div>
+      <div><button data-bin="r"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg>새로고침만 하면 됩니다.</button><ul></ul></div>
+      <div><button data-bin="p"><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-cloudup"/></svg>다시 배포해야 합니다.</button><ul></ul></div>
     </div>
     <i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i><i data-step hidden></i>
   </div>
@@ -345,14 +353,14 @@ text: doc.getBody().<mark>getText()</mark></pre><p><svg class="pic" viewBox="0 0
       </div>
       <div class="" data-step><h3>'새 배포'를 누르면</h3>
     <ol class="chain mini" style="--n:3">
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>주소가 둘</b></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><b>옛 주소</b></li>
-      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneno"/></svg><b>옛 화면</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-link"/></svg><b>주소가 두 개</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-student"/></svg><b>처음 보낸 주소</b></li>
+      <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-phoneno"/></svg><b>고치기 전 화면</b></li>
     </ol>
       <p class="cap">학생은 고친 화면을 보지 못합니다.</p>
       </div>
     </div>
-    <p class="define" data-step>이미 보낸 주소가 있으면 <b>배포, 배포 관리, 수정</b>을 차례로 누릅니다.</p>
+    <p class="define" data-step>이미 보낸 주소가 있으면 <b>배포, 배포 관리, 연필, 새 버전, 배포</b>를 차례로 누릅니다.</p>
   </div>
 </section>
 
@@ -386,21 +394,21 @@ text: doc.getBody().<mark>getText()</mark></pre><p><svg class="pic" viewBox="0 0
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-pencil"/></svg><b>수행평가 안내</b><span>방법, 날짜, 채점 기준</span></li>
       <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-bell"/></svg><b>행사 일정</b><span>시간표, 모이는 곳</span></li>
     </ol>
-    <p class="define" data-step><b>파일 번호만</b> 바꾸고, 배포 관리에서 새 버전으로 배포합니다.</p>
+    <p class="define" data-step>새 프로젝트에 같은 코드를 넣고 <b>파일 번호만</b> 바꿔 새로 배포합니다. 주간 안내는 원래 주소에 그대로 남습니다. 워드 파일은 구글 문서로 바꿔서 씁니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="8-3" id="leak">
   <h2>보내기 전에 남은 메모와 개인정보를 찾습니다.</h2>
   <div class="stack body">
-    <p class="letter">수요일에는 체육복을 입고 등교합니다. <button class="pick" data-step>(메모: 금요일 일정은 아직 미정)</button> 문의는 담임 휴대폰 <button class="pick" data-step>010-0000-0000</button>으로 주세요. <button class="pick" data-step>지난주 상담 학생: 김가상, 이가상</button></p>
+    <p class="letter">수요일에는 체육복을 입고 등교합니다.<br><button class="pick" data-step>(메모: 아직 결재 전, 학생들에게 보내지 말 것)</button><br><button class="pick" data-step>문의는 담임 휴대폰 010-0000-0000으로 주세요.</button><br><button class="pick" data-step>지난주 상담 학생: 김가상, 이가상</button></p>
     <p class="count">찾은 것 <b id="leaks">0</b> / 3 <span class="note">(설명을 위해 지어낸 예시입니다)</span></p>
     <p class="define" data-step>문서에 쓴 글은 모두 웹앱에 나옵니다. <b>메모는 다른 문서에</b> 적고, 이름과 연락처는 넣지 않습니다.</p>
   </div>
 </section>
 
 <section class="scene" data-part="8-3">
-  <h2>내 웹앱을 마지막으로 확인합니다.</h2>
+  <h2>학생들에게 보내기 전에 확인합니다.</h2>
   <div class="check body">
     <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-title"/></svg>문서 제목과 본문이 웹앱에 나옵니다.</span><b></b><em>확인했습니다</em></button>
     <button class="pick" data-step><span><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg>문서를 고치고 새로고침하면 바뀝니다.</span><b></b><em>확인했습니다</em></button>
@@ -413,8 +421,8 @@ text: doc.getBody().<mark>getText()</mark></pre><p><svg class="pic" viewBox="0 0
 <section class="scene" data-part="end">
   <h2>학습정리</h2>
   <ol class="recap body">
-    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><h3><b>1</b>쓸 문서 고르기</h3>
-      <dl><div><dt>시트</dt><dd>되풀이되는 항목을 담습니다.</dd></div><div><dt>문서</dt><dd>문장으로 된 안내문을 담습니다.</dd></div><div><dt>파일 번호</dt><dd>주소의 /d/ 뒤부터 /edit 앞까지입니다.</dd></div><div><dt>공유 범위</dt><dd>제한됨으로 두어도 웹앱에서는 내용이 보입니다.</dd></div></dl></li>
+    <li><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-doc"/></svg><h3><b>1</b>구글 문서 준비하기</h3>
+      <dl><div><dt>시트</dt><dd>명단처럼 줄마다 반복되는 자료를 적습니다.</dd></div><div><dt>문서</dt><dd>문장으로 이어지는 글을 적습니다.</dd></div><div><dt>파일 번호</dt><dd>주소의 /d/ 뒤부터 /edit 앞까지입니다.</dd></div><div><dt>공유 범위</dt><dd>제한됨으로 두어도 웹앱에서는 내용이 보입니다.</dd></div></dl></li>
     <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-copylink"/></svg><h3><b>2</b>문서 내용 불러오기</h3>
       <dl><div><dt>DocumentApp</dt><dd>구글 문서를 여는 도구입니다.</dd></div><div><dt>getText</dt><dd>본문의 글자를 가져옵니다.</dd></div><div><dt>안 나올 때</dt><dd>파일 번호, 계정, 권한, 배포를 차례로 확인합니다.</dd></div></dl></li>
     <li data-step><svg class="pic" viewBox="0 0 120 120" aria-hidden="true"><use href="#p-refresh"/></svg><h3><b>3</b>바뀐 내용 확인하기</h3>
