@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>영상 끊는 곳 미리 보기</title>
+<meta name="claude:search" content="바이브 코딩 강의 사이트 15개 차시의 미리 보기입니다. 차시를 고르고 학습내용 1, 2, 3의 끝 화면을 눌러 봅니다. 아래에 강의 화면이 그대로 나오고 방향키와 버튼으로 넘깁니다.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);background:#17211c;color:#fff;font:16px/1.4 "IBM Plex Sans KR","Malgun Gothic",sans-serif;color-scheme:light}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 16px}
+h1{font-size:16px;font-weight:600;margin:0 16px 0 0}
+select,button{font:inherit;min-height:44px;padding:0 12px;border:0;border-radius:8px;background:#33443b;color:#fff;cursor:pointer}
+select{max-width:100%;text-overflow:ellipsis}
+button[aria-pressed=true]{background:#fff;color:#0f5a3c;font-weight:600}
+:focus-visible{outline:3px solid #7fbd97;outline-offset:2px}
+iframe{width:100%;height:100%;border:0;background:#fff}
+@media(max-width:600px){h1{width:100%}select{width:100%}button{flex:1;padding:0 4px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>영상 끊는 곳 미리 보기</h1>
+  <select id="lesson" aria-label="차시"></select>
+  <button data-k="0">1의 끝</button><button data-k="1">2의 끝</button><button data-k="2">3의 끝</button><button data-k="first">처음부터</button>
+</header>
+<iframe id="view" title="강의 화면" allow="fullscreen; clipboard-write"></iframe>
+<script>
+{
+  const base = '';
+  const lessons = [["AI와 대화하며 앱 만들기", [10, 18, 26]], ["웹페이지 파일은 무엇일까?", [9, 21, 30]], ["웹페이지의 골격, 옷, 움직임", [10, 18, 28]], ["AI와 함께 오류 고치기", [10, 21, 32]], ["항상 켜진 컴퓨터, 구글 앱스크립트", [14, 23, 37]], ["내 퀴즈를 인터넷에 올리기", [8, 21, 32]], ["구글 시트와 웹앱 연결하기", [8, 13, 18]], ["구글 문서 내용을 웹앱에 보여주기", [10, 21, 32]], ["시트에 나만의 업무 버튼 만들기", [5, 11, 16]], ["AI에게 부탁하는 창구 연결하기", [11, 18, 35]], ["AI 피드백 웹앱 만들기", [10, 21, 36]], ["나만의 수업 활용 앱 만들기", [13, 26, 42]], ["행정업무가 편해지는 나만의 설문지 웹앱 만들기", [9, 18, 34]], ["나만의 움직이는 홈페이지 만들기", [5, 10, 18]], ["Q&amp;A로 정리하기: 많이 하는 실수 바로잡기", [6, 12, 19]]];
+  const pick = document.querySelector('#lesson'), view = document.querySelector('#view'), keys = [...document.querySelectorAll('button')];
+  pick.innerHTML = lessons.map(([name], i) => `<option value="${i}">${i + 1}차시 ${name}</option>`).join('');
+  const go = k => {
+    const i = +pick.value;
+    keys.forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
+    view.src = `${base}lessons/${String(i + 1).padStart(2, '0')}.html#${k === 'first' ? 1 : lessons[i][1][k]}`;
+  };
+  keys.forEach(b => b.addEventListener('click', () => go(b.dataset.k)));
+  pick.addEventListener('change', () => go('0'));
+  go('0');
+}
+</script>
+</body>
+</html>
