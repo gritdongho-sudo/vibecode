@@ -17,7 +17,7 @@ document.querySelectorAll('.sort').forEach(sort => {
   const bins = [...sort.querySelectorAll('[data-bin]')];
   let done = 0;
   sort.closest('.scene').addEventListener('steps', e => {
-    done = e.detail;
+    done = Math.min(e.detail, items.length);
     bins.forEach(bin => bin.nextElementSibling.replaceChildren(...items.slice(0, done)
       .filter(([kind]) => kind === bin.dataset.bin)
       .map(([, text, pic]) => {
